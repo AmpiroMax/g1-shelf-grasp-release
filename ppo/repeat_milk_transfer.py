@@ -60,6 +60,7 @@ if __name__ == "__main__":
     source.add_argument("--parent", type=Path, help="Verified full Barilla model_1000.pt.")
     source.add_argument("--resume-barilla", type=Path, help="Checkpoint from the same Barilla friction-3 phase.")
     parser.add_argument("--parent-evaluation", type=Path, help="Existing 55-start evaluation of the exact model_1000.pt.")
-    parser.add_argument("--archive", required=True, type=Path, help="Original scene437 logs with both milk experiment.json files.")
+    parser.add_argument("--archive", type=Path, default=RECIPES.parent / "archive",
+                        help="Directory with the archived milk configurations (bundled by default).")
     parser.add_argument("--output", required=True, type=Path)
     main(parser.parse_args())
