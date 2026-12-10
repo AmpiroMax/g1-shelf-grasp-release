@@ -1,11 +1,11 @@
-"""Reproduce the archived milk transfer from Barilla 1000 and check both training phases."""
+"""Reproduce the archived milk transfer from a specified Barilla checkpoint and check both training phases."""
 import argparse
 import hashlib
 from pathlib import Path
 import shutil
 
 from native_runner import RECIPES, read, score, train, verified_score, verify_parent, with_runtime_paths, write
-from run_native_expert import run_phases
+from run_native_expert import run_phases, shift_phases
 from run_recorded import check_gpu
 
 
@@ -45,21 +45,23 @@ def main(args):
         parent = train(RECIPES / "barilla_fr3", stage / "barilla_fr3", env, parent, 400, 1000, resume_index=index)
     else:
         parent = args.parent.resolve()
-    verify_parent(parent, 1000)
+    parent_index = int(parent.stem.removeprefix("model_"))
+    verify_parent(parent, parent_index)
     if args.parent_evaluation:
         baseline = verified_score(parent, args.parent_evaluation, "barilla")
     else:
         baseline = score(parent, RECIPES / "barilla_fr3", stage / "baseline_barilla", "barilla", env)
-    run_phases("milk", (("milk_soft", 1000, 1500), ("milk_strict", 1500, 1900)),
+    phases = shift_phases((("milk_soft", 1000, 1500), ("milk_strict", 1500, 1900)), parent_index)
+    run_phases("milk", phases,
                stage, parent, env, barilla=baseline, recipes=recipes)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--parent", type=Path, help="Verified full Barilla model_1000.pt.")
+    source.add_argument("--parent", type=Path, help="Full Barilla checkpoint; both phase budgets are relative to its index.")
     source.add_argument("--resume-barilla", type=Path, help="Checkpoint from the same Barilla friction-3 phase.")
-    parser.add_argument("--parent-evaluation", type=Path, help="Existing 55-start evaluation of the exact model_1000.pt.")
+    parser.add_argument("--parent-evaluation", type=Path, help="Existing 55-start evaluation of the selected parent.")
     parser.add_argument("--archive", type=Path, default=RECIPES.parent / "archive",
                         help="Directory with the archived milk configurations (bundled by default).")
     parser.add_argument("--output", required=True, type=Path)
