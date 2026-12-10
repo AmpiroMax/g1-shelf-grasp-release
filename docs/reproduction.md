@@ -99,7 +99,9 @@ jq -s '{evaluations: add}' cola.json barilla.json > snapshot.json
 python ppo/plot_milestones.py snapshot.json ppo-milestones.png
 ```
 
-При восстановлении родительского чекпоинта Barilla в очереди Oreo опция `watch_oreo_milestones.py --parent-only` ждёт индекс 500 и измеряет его на Barilla. Основная очередь оценивает `model_1000.pt` на Barilla и Oreo перед первой фазой.
+При восстановлении родительского чекпоинта Barilla в очереди Oreo опция `watch_oreo_milestones.py --parent-only` ждёт индекс 500 и измеряет его на Barilla. Основная очередь оценивает `model_1000.pt` на Barilla и Oreo перед первой фазой. На Декартесе обеим очередям передаётся `UNITREE_SIM_ROOT="$HOME/dexterious/unitree_sim_isaaclab"`. Этот путь нужен архивному оценщику при импорте конфигурации робота.
+
+Восстановленный `model_500.pt` дал 55 подводов, 49 захватов, 49 подъёмов и 46 удержаний из 55 на исходной полке Barilla с порогом подъёма 4 см. [Попытки и SHA-256 весов](barilla-recovery-500.json)
 
 ## SFT
 

@@ -3,6 +3,7 @@
 import argparse
 import importlib.util
 import json
+import os
 from pathlib import Path
 import subprocess
 import time
@@ -63,4 +64,7 @@ if __name__ == "__main__":
     parser.add_argument("pid", type=int)
     parser.add_argument("--parent-only", action="store_true", help="Score recovery index 500 on Barilla.")
     args = parser.parse_args()
+    unitree = Path(os.environ.get("UNITREE_SIM_ROOT", Path.home() / "unitree_sim_isaaclab")).expanduser()
+    if not (unitree / "tasks/common_config/__init__.py").is_file():
+        parser.error("Set UNITREE_SIM_ROOT to the Unitree checkout used by the archive evaluator")
     main(args.root.resolve(), args.pid, parent_only=args.parent_only)
