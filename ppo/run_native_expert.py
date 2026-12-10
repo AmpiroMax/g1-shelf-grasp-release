@@ -13,7 +13,7 @@ def shift_phases(phases, parent_index):
     return tuple((recipe, start + offset, end + offset) for recipe, start, end in phases)
 
 
-def run_phases(product, phases, output, parent, env, *, barilla=None, phase_checkpoint=None, steps_per_env=None):
+def run_phases(product, phases, output, parent, env, *, barilla=None, phase_checkpoint=None, steps_per_env=None, recipes=RECIPES):
     output.mkdir(parents=True, exist_ok=True)
     status_path = output / "status.json"
     scores = {}
@@ -34,11 +34,11 @@ def run_phases(product, phases, output, parent, env, *, barilla=None, phase_chec
         verify_parent(phase_checkpoint, resume_index)
         state["phase_checkpoint"] = str(phase_checkpoint)
         parent = phase_checkpoint
-    evaluation_recipe = RECIPES / phases[-1][0]
+    evaluation_recipe = recipes / phases[-1][0]
     for recipe, start, end in phases:
         first_update = start if resume_index is None else resume_index + 1
         write(status_path, {**state, "stage": recipe, "start_index": first_update, "export_index": end})
-        parent = train(RECIPES / recipe, output / recipe, env, parent, start, end, resume_index=resume_index,
+        parent = train(recipes / recipe, output / recipe, env, parent, start, end, resume_index=resume_index,
                        steps_per_env=steps_per_env)
         indices = sorted({end, *(index for index in range(500, end, 500)
                                  if index > start and index >= first_update)})
