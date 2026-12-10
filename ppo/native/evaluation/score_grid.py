@@ -162,6 +162,8 @@ def main():
 
 
     env.reset()
+    from read_physics import scene_physics
+    (out / "physics.json").write_text(json.dumps(scene_physics(env), indent=2) + "\n")
     repeats = args_cli.repeats
     n = len(SWEEP) * repeats
     angles = torch.tensor([z[0] for z in SWEEP],device=env.device).repeat_interleave(repeats)
