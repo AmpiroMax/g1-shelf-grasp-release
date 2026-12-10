@@ -7,6 +7,7 @@ import argparse
 import json
 import hashlib
 import os
+import sys
 import tempfile
 from pathlib import Path
 
@@ -23,6 +24,7 @@ parser.add_argument("--logger", type=str, default="tensorboard")
 parser.add_argument("--run_name", type=str, default="")
 parser.add_argument("--config", type=str, default="C1")
 parser.add_argument("--rnn", type=int, default=384)
+parser.add_argument("--reward-trace", action="store_true", help="Record native training reward terms on every evaluation tick.")
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 args_cli.enable_cameras = False
@@ -35,6 +37,9 @@ import torch  # noqa: E402
 from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper  # noqa: E402
 from isaaclab.utils.math import quat_mul as _qm  # noqa: E402
 
+if args_cli.reward_trace:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "training"))
+
 from grasp_policy import GraspActorCriticRecurrent, GraspPPO, GraspRunner  # noqa: E402
 from scene_env import SceneGraspEnv, SceneGraspEnvCfg  # noqa: E402
 from train_cfg import make_train_cfg  # noqa: E402
@@ -44,6 +49,8 @@ _opr.GraspPPO = GraspPPO
 
 
 class GridStartEnv(SceneGraspEnv):
+    record_reward_trace = args_cli.reward_trace
+
     def _settle_scene(self):
         super()._settle_scene()
         # One canonical post-settle layout per product and manifest, shared by all reward variants.
@@ -194,6 +201,7 @@ def main():
     steps = torch.zeros(n,device=env.device,dtype=torch.long)
     hold = torch.zeros_like(steps)
     best = torch.zeros_like(steps)
+    trace = []
     with torch.inference_mode():
         for _ in range(args_cli.max_steps):
             obs, _, dones, _ = wrapped.step(policy(obs.to(args_cli.device)))
@@ -201,10 +209,20 @@ def main():
             lift=g['valid_grasp'] & g['in_air'] & g['lift_above_lo']
             hold=torch.where(lift & active, hold+1, 0)
             best=torch.maximum(best,hold)
-            total |= active[:,None] & torch.stack([env._aps_reach,g['valid_grasp'],lift,hold>=10],dim=-1)
+            if args_cli.reward_trace:
+                audit = env.reward_audit
+                trace.append(torch.stack([active.float(), *(item.float() for item in audit.values())], dim=1))
+                reach = audit["surface_min"] <= 0.02
+            else:
+                reach = env._aps_reach
+            total |= active[:,None] & torch.stack([reach,g['valid_grasp'],lift,hold>=10],dim=-1)
             steps+=active
             active &= ~dones.flatten().bool()
             if not active.any():break
+    if trace:
+        np.savez_compressed(out / "reward_trace.npz", fields=["active", *audit],
+                            trace=torch.stack(trace).cpu().numpy(), approach_coeff=float(cfg.rew_approach),
+                            approach_new_minimum=bool(cfg.approach_new_minimum))
     rows=[]
     for i,values in enumerate(total.cpu().tolist()):
         pose=i//repeats

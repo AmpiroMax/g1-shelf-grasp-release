@@ -272,6 +272,7 @@ class SceneGraspEnvCfg(G1GraspEnvCfg):
 
 class SceneGraspEnv(G1GraspEnv):
     cfg: SceneGraspEnvCfg
+    record_reward_trace = False
 
     # ------------------------------------------------------------------
     # init helpers (перекрывают грид-логику базовой среды)
@@ -1141,6 +1142,19 @@ class SceneGraspEnv(G1GraspEnv):
             self.extras["log"]["Metrics/lifted_rate"] = float(arr[:, 2].mean())
             if arr.shape[1] > 3:
                 self.extras["log"]["Metrics/success_rate_strict"] = float(arr[:, 3].mean())
+        if self.record_reward_trace:
+            names = ("approach first contact wrap grasp lift stable settle careful freehold success "
+                     "drop push action time tip neighbor early thumb armshelf five horizontal lost").split()
+            self.reward_audit = {name: fin(term) for name, term in zip(names, terms, strict=True)}
+            self.reward_audit.update(
+                actual=reward, grip_penalty=r_grip, pregrasp=approach_gate, bad=bad,
+                surface_min=surf.min(dim=-1).values, surface=surf_mean, obj_speed=lin_vel,
+                palm_distance=obj_hand_dist, delta=approach_delta, n_contacts=n_contacts,
+                valid_grasp=valid_grasp, in_air=in_air, free_of_neighbors=free_of_nbrs,
+                neighbor_failed=self._nbr_failed, arm_on_shelf=arm_touch, height=lift_eff,
+                raw_height=lift, tilt=tilt, contact_budget=in_budget, thumb_touch=contacts[:, 0],
+                five_contacts=contacts.all(dim=-1), strict_ready=strict_ready,
+            )
         return reward
 
     # ------------------------------------------------------------------
