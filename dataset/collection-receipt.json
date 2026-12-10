@@ -1,0 +1,90 @@
+{
+  "at_moscow": "2026-12-09T11:28:12.811014+03:00",
+  "manifest_sha256": "6edf0f72f0c240a9055ade681a7f22cf0d2b642e3d7dac5570a2a5bf2cb6f9dd",
+  "distinct_starts": 3000,
+  "episodes": 9000,
+  "unique_source_bytes": 11474702218,
+  "holdout_overlap": 0,
+  "local_sha256_verified": 9000,
+  "loader_count": {
+    "crowded": 3000,
+    "loose": 3000,
+    "single": 3000,
+    "mix": 9000
+  },
+  "collection_by_product": {
+    "barilla": {
+      "matched_original": 500
+    },
+    "nutella": {
+      "matched_original": 500
+    },
+    "milk": {
+      "matched_original": 493,
+      "archived_matched_expert_commands": 7
+    },
+    "cola": {
+      "matched_original": 484,
+      "september_policy_command_transfer": 16
+    },
+    "havregryn": {
+      "matched_original": 476,
+      "archived_matched_expert_commands": 24
+    },
+    "oreo": {
+      "matched_original": 403,
+      "archived_matched_expert_commands": 11,
+      "expert_command_replay_new_base_pose": 6,
+      "archived_dense_fresh_replays": 52,
+      "physically_verified_expert_action_replay": 28
+    }
+  },
+  "additional_vs_original": {
+    "havregryn": 24,
+    "oreo": 97,
+    "milk": 7,
+    "cola": 16
+  },
+  "actions_in_added_triples": [
+    {
+      "method": "archived_matched_expert_commands",
+      "comparison": "exact",
+      "count": 42
+    },
+    {
+      "method": "expert_command_replay_new_base_pose",
+      "comparison": "exact",
+      "count": 6
+    },
+    {
+      "method": "archived_dense_fresh_replays",
+      "comparison": "exact",
+      "count": 52
+    },
+    {
+      "method": "physically_verified_expert_action_replay",
+      "comparison": "exact",
+      "count": 28
+    },
+    {
+      "method": "september_policy_command_transfer",
+      "comparison": "common_prefix",
+      "count": 1
+    },
+    {
+      "method": "september_policy_command_transfer",
+      "comparison": "exact",
+      "count": 6
+    },
+    {
+      "method": "september_policy_command_transfer",
+      "comparison": "independent_commands",
+      "count": 9
+    }
+  ],
+  "new_episode_frames25": {
+    "crowded": 19687,
+    "loose": 19857,
+    "single": 19673
+  }
+}

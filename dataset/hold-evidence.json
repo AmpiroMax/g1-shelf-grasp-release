@@ -1,0 +1,99 @@
+{
+  "manifest_sha256": "6edf0f72f0c240a9055ade681a7f22cf0d2b642e3d7dac5570a2a5bf2cb6f9dd",
+  "per_product_layout": {
+    "barilla/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "barilla/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "barilla/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "nutella/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "nutella/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "nutella/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "milk/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "milk/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "milk/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "cola/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 484,
+      "legacy_strict_and_clean_metadata": 484,
+      "september_hold10_from_gate_trace": 16
+    },
+    "cola/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 484,
+      "legacy_strict_and_clean_metadata": 484,
+      "september_hold10_from_gate_trace": 16
+    },
+    "cola/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 484,
+      "legacy_strict_and_clean_metadata": 484,
+      "september_hold10_from_gate_trace": 16
+    },
+    "havregryn/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "havregryn/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "havregryn/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "oreo/loose": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "oreo/single": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    },
+    "oreo/crowded": {
+      "episodes": 500,
+      "legacy_recorded_peak_at_least_10": 500,
+      "legacy_strict_and_clean_metadata": 500
+    }
+  },
+  "failed": {}
+}
