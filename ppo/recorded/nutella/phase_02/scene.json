@@ -1,0 +1,573 @@
+{
+  "seed": 502,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_SWEET_Nutella_2_0_0",
+    "prefix": "food.SWEET.Nutella",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+    "pos": [
+      0.36473993261952425,
+      -0.2558111315890595,
+      0.981
+    ],
+    "yaw": -1.5978853897488745,
+    "dims": [
+      0.09218369424343109,
+      0.06559230759739876,
+      0.1030000001192094
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_drinks_pgTipsTeaBox_2_0_0",
+      "prefix": "food.drinks.pgTipsTeaBox",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pgTipsTeaBox/pgTipsTeaBox.usd",
+      "pos": [
+        0.40076435398712273,
+        0.5522105242185724,
+        0.981
+      ],
+      "yaw": 0.5737733731913037,
+      "dims": [
+        0.13812501728534698,
+        0.13000000268220901,
+        0.13000001013270385
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_drinks_pgTipsTeaBox_2_0_1",
+      "prefix": "food.drinks.pgTipsTeaBox",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pgTipsTeaBox/pgTipsTeaBox.usd",
+      "pos": [
+        0.5494038512939342,
+        0.5496826921163256,
+        0.981
+      ],
+      "yaw": -4.419203049747656,
+      "dims": [
+        0.13812501728534698,
+        0.13000000268220901,
+        0.13000001013270385
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_drinks_pgTipsTeaBox_2_0_2",
+      "prefix": "food.drinks.pgTipsTeaBox",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pgTipsTeaBox/pgTipsTeaBox.usd",
+      "pos": [
+        0.6975482595468847,
+        0.5499652166925164,
+        0.981
+      ],
+      "yaw": -4.252058399852804,
+      "dims": [
+        0.13812501728534698,
+        0.13000000268220901,
+        0.13000001013270385
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_STRONG_ALCO_LeCoqCognac_2_0_0",
+      "prefix": "food.STRONG_ALCO.LeCoqCognac",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/le_coq_-_cognac_extract/le_coq_-_cognac_extract.usd",
+      "pos": [
+        0.3655546041275074,
+        0.3736578126139693,
+        0.981
+      ],
+      "yaw": -2.2237320964301444,
+      "dims": [
+        0.08359472081065178,
+        0.08252860233187675,
+        0.21999999873889156
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_STRONG_ALCO_LeCoqCognac_2_0_1",
+      "prefix": "food.STRONG_ALCO.LeCoqCognac",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/le_coq_-_cognac_extract/le_coq_-_cognac_extract.usd",
+      "pos": [
+        0.4715006694558741,
+        0.3690683212278543,
+        0.981
+      ],
+      "yaw": -2.6890464395368627,
+      "dims": [
+        0.08359472081065178,
+        0.08252860233187675,
+        0.21999999873889156
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_STRONG_ALCO_LeCoqCognac_2_0_2",
+      "prefix": "food.STRONG_ALCO.LeCoqCognac",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/le_coq_-_cognac_extract/le_coq_-_cognac_extract.usd",
+      "pos": [
+        0.5740486342210664,
+        0.365936439457611,
+        0.981
+      ],
+      "yaw": 1.4315713172142326,
+      "dims": [
+        0.08359472081065178,
+        0.08252860233187675,
+        0.21999999873889156
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_STRONG_ALCO_LeCoqCognac_2_0_3",
+      "prefix": "food.STRONG_ALCO.LeCoqCognac",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/le_coq_-_cognac_extract/le_coq_-_cognac_extract.usd",
+      "pos": [
+        0.6808733514170302,
+        0.371053876371244,
+        0.981
+      ],
+      "yaw": 0.46833504908188495,
+      "dims": [
+        0.08359472081065178,
+        0.08252860233187675,
+        0.21999999873889156
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_CANNED_TunaCan_2_0_0",
+      "prefix": "food.CANNED.TunaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/tuna_can/tuna_can.usd",
+      "pos": [
+        0.3716901820869589,
+        0.1659488560696789,
+        0.981
+      ],
+      "yaw": -3.3878865654861934,
+      "dims": [
+        0.08851988613605499,
+        0.0885198786854744,
+        0.02999999947545988
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_CANNED_TunaCan_2_0_1",
+      "prefix": "food.CANNED.TunaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/tuna_can/tuna_can.usd",
+      "pos": [
+        0.4780375025190448,
+        0.15999115085465007,
+        0.981
+      ],
+      "yaw": -1.1288452345095301,
+      "dims": [
+        0.08851988613605499,
+        0.0885198786854744,
+        0.02999999947545988
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_CANNED_TunaCan_2_0_2",
+      "prefix": "food.CANNED.TunaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/tuna_can/tuna_can.usd",
+      "pos": [
+        0.5885168787258548,
+        0.16298260662125755,
+        0.981
+      ],
+      "yaw": 0.10277362016216163,
+      "dims": [
+        0.08851988613605499,
+        0.0885198786854744,
+        0.02999999947545988
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_CANNED_TunaCan_2_0_3",
+      "prefix": "food.CANNED.TunaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/tuna_can/tuna_can.usd",
+      "pos": [
+        0.7028971833592557,
+        0.1674982495615825,
+        0.981
+      ],
+      "yaw": -0.4414591797686196,
+      "dims": [
+        0.08851988613605499,
+        0.0885198786854744,
+        0.02999999947545988
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_SAUCES_GreyPouponMustard_2_0_0",
+      "prefix": "food.SAUCES.GreyPouponMustard",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/glass_bottle_3d_scan_rotated/glass_bottle_3d_scan_rotated.usd",
+      "pos": [
+        0.36266641508361347,
+        -0.041826839978095616,
+        0.981
+      ],
+      "yaw": 0.367835267580344,
+      "dims": [
+        0.07711129635572433,
+        0.0771145448088646,
+        0.10999999936571246
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_SAUCES_GreyPouponMustard_2_0_1",
+      "prefix": "food.SAUCES.GreyPouponMustard",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/glass_bottle_3d_scan_rotated/glass_bottle_3d_scan_rotated.usd",
+      "pos": [
+        0.46805430706165324,
+        -0.039364303529533476,
+        0.981
+      ],
+      "yaw": -1.3462368314777464,
+      "dims": [
+        0.07711129635572433,
+        0.0771145448088646,
+        0.10999999936571246
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_SAUCES_GreyPouponMustard_2_0_2",
+      "prefix": "food.SAUCES.GreyPouponMustard",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/glass_bottle_3d_scan_rotated/glass_bottle_3d_scan_rotated.usd",
+      "pos": [
+        0.5685099653530608,
+        -0.03341980460627514,
+        0.981
+      ],
+      "yaw": -4.2186124465184776,
+      "dims": [
+        0.07711129635572433,
+        0.0771145448088646,
+        0.10999999936571246
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_SAUCES_GreyPouponMustard_2_0_3",
+      "prefix": "food.SAUCES.GreyPouponMustard",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/glass_bottle_3d_scan_rotated/glass_bottle_3d_scan_rotated.usd",
+      "pos": [
+        0.6624842054165165,
+        -0.04126341290469977,
+        0.981
+      ],
+      "yaw": -4.459236988930556,
+      "dims": [
+        0.07711129635572433,
+        0.0771145448088646,
+        0.10999999936571246
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_1",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.4488317893833506,
+        -0.2476809656026538,
+        0.981
+      ],
+      "yaw": -1.5820613421206295,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_2",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.5289150128737552,
+        -0.25355569818261525,
+        0.981
+      ],
+      "yaw": -1.6200600177535418,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_3",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.6154784612352651,
+        -0.248799322763401,
+        0.981
+      ],
+      "yaw": -1.6197760543547493,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_4",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.7053603421604029,
+        -0.2528191799043979,
+        0.981
+      ],
+      "yaw": -1.5566604137328897,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 4
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_0",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.3644982200229123,
+        -0.40106487914488353,
+        0.981
+      ],
+      "yaw": -1.5367774313642992,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_1",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.4439285595336733,
+        -0.4028356065930241,
+        0.981
+      ],
+      "yaw": -1.5889627434184337,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_2",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.5343071766113412,
+        -0.40269416288884485,
+        0.981
+      ],
+      "yaw": -1.5918091917607449,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_3",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.6254602684088848,
+        -0.39620849770137523,
+        0.981
+      ],
+      "yaw": -1.5687159989165484,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_4",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.7098097689166363,
+        -0.402227673339284,
+        0.981
+      ],
+      "yaw": -1.607422757415091,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 4
+    },
+    {
+      "entity": "food_SWEET_SakumaDropsCandies_2_0_0",
+      "prefix": "food.SWEET.SakumaDropsCandies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/sakuma_drops_candy/sakuma_drops_candy.usd",
+      "pos": [
+        0.4000752151250961,
+        -0.4457393463062907,
+        0.981
+      ],
+      "yaw": -1.5931761572634326,
+      "dims": [
+        0.058706009760499,
+        0.1429571434855461,
+        0.14599999785508058
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_SakumaDropsCandies_2_0_1",
+      "prefix": "food.SWEET.SakumaDropsCandies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/sakuma_drops_candy/sakuma_drops_candy.usd",
+      "pos": [
+        0.5590293638250811,
+        -0.4397955465221397,
+        0.981
+      ],
+      "yaw": -1.511435555899214,
+      "dims": [
+        0.058706009760499,
+        0.1429571434855461,
+        0.14599999785508058
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_SakumaDropsCandies_2_1_0",
+      "prefix": "food.SWEET.SakumaDropsCandies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/sakuma_drops_candy/sakuma_drops_candy.usd",
+      "pos": [
+        0.406030376892929,
+        -0.5576535213196134,
+        0.981
+      ],
+      "yaw": -1.4475344217305166,
+      "dims": [
+        0.058706009760499,
+        0.1429571434855461,
+        0.14599999785508058
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_SakumaDropsCandies_2_1_1",
+      "prefix": "food.SWEET.SakumaDropsCandies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/sakuma_drops_candy/sakuma_drops_candy.usd",
+      "pos": [
+        0.5653688587624778,
+        -0.5552751065561827,
+        0.981
+      ],
+      "yaw": -1.5375459640195708,
+      "dims": [
+        0.058706009760499,
+        0.1429571434855461,
+        0.14599999785508058
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

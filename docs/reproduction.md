@@ -14,11 +14,17 @@ python assets/prepare_robobench.py \
   --manifest ppo/runtime/scenes/milk/scene.json \
   --manifest ppo/runtime/scenes/havregryn/scene.json \
   --manifest ppo/runtime/scenes/oreo/scene.json \
-  --manifest ppo/runtime/scenes/nutella/scene.json
+  --manifest ppo/runtime/scenes/nutella/scene.json \
+  $(find ppo/recorded -name scene.json -exec printf '%s %s\n' --manifest {} \;)
 export RBM_ROOT="$PWD/assets/local/robobench"
 ```
 
 Запуски трёхсоседней ветки описаны в `ppo/runtime/plan.json`. Для Barilla, молока, HavreGryn и Oreo в `ppo/` есть отдельные входные скрипты. Для веток с переносом требуется проверенный `ppo/runtime/parents/barilla_2500.pt`; Barilla стартует со случайных весов. Ветка Oreo в этой серии дала 0/55. Исправленная двухфазная ветка использует собственную очередь и веса Barilla с индекса 1000.
+
+Запуски Coca-Cola и Nutella используют параметры из сохранённых журналов в `ppo/recorded/`. `--dry-run` выводит команды по фазам и SHA-256 исходника наград.
+
+- `python ppo/train_cola.py --output runs/cola` начинает с нуля. На второй фазе бюджет в 80 контактных тактов начинает покрывать бонус пяти пальцев. После индекса 767 полка переключается на три соседних предмета. Основная последовательность сохраняет индексы 255, 511, 767, 1023 и 2023.
+- `python ppo/train_nutella.py --output runs/nutella --parent /path/to/cola/model_511.pt` переносит модель и оптимизатор Coca-Cola. Мягкая фаза заканчивается на 661, строгая продолжается до 768. Переход на три соседних предмета происходит после 768, следующие чекпоинты — 893 и 1893.
 
 Метрики промежуточного чекпоинта воспроизводятся на 11 позах корпуса и 5 стартах руки на позу. Оценка сохраняет SHA-256 весов и счётчики R, G, L, hold10 и удержания без нарушений допуска соседей.
 

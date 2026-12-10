@@ -374,7 +374,7 @@ class SceneGraspEnv(G1GraspEnv):
             view.set_masses(masses, torch.arange(view.count))
             self._obj_mass = masses.sum(dim=-1).to(self.device)
             self._obj_friction = torch.full(
-                (self.num_envs,), fr, device=self.device)
+                (self.num_envs,), float(fr), device=self.device)
         except Exception as e:  # noqa: BLE001
             print(f"[scene_env] could not set target physics: {e}")
         try:

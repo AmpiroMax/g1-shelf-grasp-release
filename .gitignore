@@ -4,4 +4,7 @@ __pycache__/
 checkpoints/
 runs/
 assets/local/
+ppo/runtime/logs/
+ppo/runtime/parents/
+ppo/results/
 *.partial
