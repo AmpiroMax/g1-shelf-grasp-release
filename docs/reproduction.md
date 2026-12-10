@@ -6,6 +6,14 @@
 
 Проверочные запуски PPO и исполнение хватов прошли на Linux x86-64 с Python 3.11.15, Isaac Sim 5.1.0, Isaac Lab 2.3.2.post1, `rsl-rl-lib` 3.0.1, PyTorch 2.7.0+cu128 и NumPy 1.26.0. В проверенном каталоге Unitree зафиксирована ревизия `e30c25b1dffdf92ada1d6c8c1fe9a47bdde0fecc`.
 
+Для контрольного замера используйте тот же интерпретатор Python и те же пути к Unitree и расширению `isaaclab_rl`, что и для обучения. При отдельном запуске в tmux эти пути задаются заново. В проверенной установке расширение находится внутри `site-packages/isaaclab/source/isaaclab_rl`. Доступность файлов и Python-модуля можно проверить до загрузки Isaac и CUDA.
+
+```sh
+export UNITREE_SIM_ROOT=/path/to/unitree_sim_isaaclab
+export PYTHONPATH="$UNITREE_SIM_ROOT:/path/to/isaaclab/source/isaaclab_rl${PYTHONPATH:+:$PYTHONPATH}"
+python -c 'from pathlib import Path; import os, importlib.util; assert Path(os.environ["UNITREE_SIM_ROOT"], "tasks").is_dir() and importlib.util.find_spec("isaaclab_rl")'
+```
+
 Скопируйте ассеты из своей копии RoboBenchMart. По умолчанию скрипт берёт 131 файл из релизного манифеста, проверяет их SHA-256 и создаёт каталог для автономной загрузки сцен. Для этого достаточно Python 3.11 или новее. Для другой версии сцены передайте один или несколько `--manifest путь/scene.json`: в этом режиме требуется OpenUSD, а список зависимостей вычисляется по USD и повторно проверяется после копирования.
 
 ```sh
