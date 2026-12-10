@@ -385,6 +385,17 @@
             "L_2cm": 3,
             "SR_2cm": 1
           }
+        },
+        "return_audit": {
+          "tape_sha256": "a3de8f71d4b1438e7021ae270a7b1059c304f082c4d51bc5bbc527a7a0fffd6e",
+          "top_10_by_total_reward": {
+            "SR_2cm": 9,
+            "no_qualified_lift": 0
+          },
+          "five_finger_reward": {
+            "sum": 59.0,
+            "sum_outside_air_and_2cm": 58.0
+          }
         }
       },
       "strict_pairs_at_2cm": {
@@ -654,6 +665,17 @@
             "G": 5,
             "L_2cm": 1,
             "SR_2cm": 0
+          }
+        },
+        "return_audit": {
+          "tape_sha256": "fc3da1c79c7f9c7551bb6d842d9c8dc72de4470a622733f2efeb303c79ae0a02",
+          "top_10_by_total_reward": {
+            "SR_2cm": 2,
+            "no_qualified_lift": 5
+          },
+          "five_finger_reward": {
+            "sum": 1346.0,
+            "sum_outside_air_and_2cm": 1194.0
           }
         }
       },
