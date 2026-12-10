@@ -31,13 +31,14 @@ python dataset/extract_release.py --product oreo --layout crowded
 
 ![Удержания по контрольным точкам PPO для шести товаров](docs/media/ppo-milestones.png)
 
-В дополнительной серии с оплатой нового минимума расстояния Oreo достиг 41 удержания из 55 на чекпоинте с индексом 750. Для молока и HavreGryn та же формула включена в обеих фазах их рецептов.
+В дополнительной серии с оплатой нового минимума расстояния Oreo достиг 41 удержания из 55 на чекпоинте с индексом 750. Для молока и HavreGryn та же формула включена в обеих фазах их рецептов. После 251 обновления от Barilla оба эксперта подвели кисть в 50 из 55 попыток. Для молока мягкий профиль засчитал 48 хватов и 5 удержаний на высоте от 2 см, строгий — 1 хват и 0 удержаний. Для HavreGryn соответствующие результаты составили 46 и 17 в мягком профиле, 2 и 0 в строгом. [Замеры тех же весов и стартов в двух профилях](docs/native-transfer-750.json)
 
 ## Демонстрации
 
 | Coca-Cola | Nutella | Oreo |
 |---|---|---|
 | ![Извлечение Coca-Cola](docs/media/cola-crowded.gif) | ![Извлечение Nutella](docs/media/nutella-crowded.gif) | ![Извлечение Oreo](docs/media/oreo-crowded.gif) |
+| `/Users/ampiro/programs/GeneralVibeCoding/g1-shelf-grasp-release/docs/media/cola-crowded.gif` | `/Users/ampiro/programs/GeneralVibeCoding/g1-shelf-grasp-release/docs/media/nutella-crowded.gif` | `/Users/ampiro/programs/GeneralVibeCoding/g1-shelf-grasp-release/docs/media/oreo-crowded.gif` |
 
 Точные идентификаторы эпизодов и SHA-256 исходных записей приведены в [реестре примеров](docs/media/examples.json).
 

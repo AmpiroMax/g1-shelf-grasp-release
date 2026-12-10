@@ -1,0 +1,283 @@
+{
+  "parent_sha256": "f29bc6dc7da831467b64a2476e028538f7087caf5d9112f77877d78c449596e1",
+  "parent_optimizer_step": 20080,
+  "hold_ticks": 10,
+  "grid": [
+    11,
+    5
+  ],
+  "checkpoints": [
+    {
+      "product": "milk",
+      "checkpoint_index": 500,
+      "server": "Descartes",
+      "own_updates": 1,
+      "optimizer_step": 20120,
+      "checkpoint_sha256": "e43e98256e91034cbc5cab1b63f18ac58da0bb87b70010bfcfab39911e763ec3",
+      "initial_sha256": "1032ad0b4c6adfad31dae7d609d10340ceeb1c6825e033a66f8360a651d3fc11",
+      "layout_sha256": "4aba81db51fb749969388c9801f657dbf009f12da039cad1c98bb22c972ba3cb",
+      "trials": 55,
+      "strict_profile": {
+        "R": 17,
+        "G": 3,
+        "L_2cm": 2,
+        "SR_2cm": 2,
+        "L_4cm": 1,
+        "SR_4cm": 1
+      }
+    },
+    {
+      "product": "havregryn",
+      "checkpoint_index": 500,
+      "server": "Bohr",
+      "own_updates": 1,
+      "optimizer_step": 20120,
+      "checkpoint_sha256": "7a4cfec45e09e8f50a031840059af3c8fa81592a2ea206b67b4e5e9bc324945c",
+      "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+      "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+      "trials": 55,
+      "strict_profile": {
+        "R": 5,
+        "G": 0,
+        "L_2cm": 0,
+        "SR_2cm": 0,
+        "L_4cm": 0,
+        "SR_4cm": 0
+      }
+    },
+    {
+      "product": "havregryn",
+      "checkpoint_index": 750,
+      "server": "Bohr",
+      "own_updates": 251,
+      "optimizer_step": 30120,
+      "checkpoint_sha256": "030377ad5597ef555bec0320d95a69b234b239b70f3c40006aac787e02f2075d",
+      "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+      "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+      "trials": 55,
+      "strict_profile": {
+        "R": 50,
+        "G": 2,
+        "L_2cm": 0,
+        "SR_2cm": 0,
+        "L_4cm": 0,
+        "SR_4cm": 0
+      },
+      "soft_profile": {
+        "R": 50,
+        "G": 46,
+        "L_2cm": 31,
+        "SR_2cm": 17,
+        "L_4cm": 21,
+        "SR_4cm": 12
+      },
+      "strict_pairs_at_2cm": {
+        "product": "havregryn",
+        "from_sha256": "7a4cfec45e09e8f50a031840059af3c8fa81592a2ea206b67b4e5e9bc324945c",
+        "to_sha256": "030377ad5597ef555bec0320d95a69b234b239b70f3c40006aac787e02f2075d",
+        "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+        "threshold_m": 0.02,
+        "hold_ticks": 10,
+        "pairs": {
+          "R": {
+            "gained": [
+              "1:1",
+              "1:2",
+              "1:3",
+              "1:4",
+              "1:5",
+              "2:1",
+              "2:2",
+              "2:3",
+              "2:4",
+              "2:5",
+              "3:1",
+              "3:2",
+              "3:3",
+              "3:4",
+              "3:5",
+              "4:4",
+              "5:2",
+              "5:5",
+              "6:3",
+              "6:4",
+              "6:5",
+              "7:1",
+              "7:2",
+              "7:3",
+              "7:4",
+              "7:5",
+              "8:1",
+              "8:2",
+              "8:3",
+              "8:4",
+              "8:5",
+              "9:1",
+              "9:2",
+              "9:3",
+              "9:4",
+              "9:5",
+              "10:1",
+              "10:2",
+              "10:3",
+              "10:4",
+              "10:5",
+              "11:1",
+              "11:2",
+              "11:3",
+              "11:4"
+            ],
+            "lost": [],
+            "retained": [
+              "4:1",
+              "4:2",
+              "4:3",
+              "4:5",
+              "5:1"
+            ]
+          },
+          "G": {
+            "gained": [
+              "5:1",
+              "10:2"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "L": {
+            "gained": [],
+            "lost": [],
+            "retained": []
+          },
+          "SR": {
+            "gained": [],
+            "lost": [],
+            "retained": []
+          }
+        }
+      }
+    },
+    {
+      "product": "milk",
+      "checkpoint_index": 750,
+      "server": "Descartes",
+      "own_updates": 251,
+      "optimizer_step": 30120,
+      "checkpoint_sha256": "e48a881f91859faad88763ad4d7712b3ecfaf2724b3af6a16c9e05187967617a",
+      "initial_sha256": "1032ad0b4c6adfad31dae7d609d10340ceeb1c6825e033a66f8360a651d3fc11",
+      "layout_sha256": "4aba81db51fb749969388c9801f657dbf009f12da039cad1c98bb22c972ba3cb",
+      "trials": 55,
+      "strict_profile": {
+        "R": 50,
+        "G": 1,
+        "L_2cm": 0,
+        "SR_2cm": 0,
+        "L_4cm": 0,
+        "SR_4cm": 0
+      },
+      "soft_profile": {
+        "R": 50,
+        "G": 48,
+        "L_2cm": 9,
+        "SR_2cm": 5,
+        "L_4cm": 1,
+        "SR_4cm": 1
+      },
+      "strict_pairs_at_2cm": {
+        "product": "milk",
+        "from_sha256": "e43e98256e91034cbc5cab1b63f18ac58da0bb87b70010bfcfab39911e763ec3",
+        "to_sha256": "e48a881f91859faad88763ad4d7712b3ecfaf2724b3af6a16c9e05187967617a",
+        "initial_sha256": "1032ad0b4c6adfad31dae7d609d10340ceeb1c6825e033a66f8360a651d3fc11",
+        "threshold_m": 0.02,
+        "hold_ticks": 10,
+        "pairs": {
+          "R": {
+            "gained": [
+              "1:1",
+              "1:3",
+              "1:4",
+              "1:5",
+              "2:1",
+              "2:4",
+              "2:5",
+              "3:1",
+              "3:2",
+              "3:3",
+              "3:4",
+              "3:5",
+              "4:4",
+              "6:3",
+              "6:4",
+              "6:5",
+              "7:1",
+              "8:2",
+              "8:3",
+              "8:4",
+              "8:5",
+              "9:1",
+              "9:2",
+              "9:3",
+              "9:4",
+              "10:1",
+              "10:2",
+              "10:3",
+              "10:4",
+              "10:5",
+              "11:3",
+              "11:4",
+              "11:5"
+            ],
+            "lost": [],
+            "retained": [
+              "1:2",
+              "2:2",
+              "2:3",
+              "4:1",
+              "4:2",
+              "4:3",
+              "4:5",
+              "5:4",
+              "6:1",
+              "6:2",
+              "7:2",
+              "7:3",
+              "7:5",
+              "8:1",
+              "9:5",
+              "11:1",
+              "11:2"
+            ]
+          },
+          "G": {
+            "gained": [
+              "10:3"
+            ],
+            "lost": [
+              "7:2",
+              "7:3",
+              "9:5"
+            ],
+            "retained": []
+          },
+          "L": {
+            "gained": [],
+            "lost": [
+              "7:3",
+              "9:5"
+            ],
+            "retained": []
+          },
+          "SR": {
+            "gained": [],
+            "lost": [
+              "7:3",
+              "9:5"
+            ],
+            "retained": []
+          }
+        }
+      }
+    }
+  ],
+  "paired_trial_id": "pose:rep (pose 1–11, replicate 1–5); both failures are the complement of gained, lost, retained."
+}
