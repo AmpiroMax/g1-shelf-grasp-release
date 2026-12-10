@@ -1155,6 +1155,12 @@ class SceneGraspEnv(G1GraspEnv):
                 raw_height=lift, tilt=tilt, contact_budget=in_budget, thumb_touch=contacts[:, 0],
                 five_contacts=contacts.all(dim=-1), strict_ready=strict_ready,
             )
+            if cfg.require_opposition:
+                # The two signed products and apertures explain failed opposition on replay.
+                self.reward_audit["thumb_side_dot"] = (v_t * v_o).sum(dim=-1)
+                self.reward_audit["thumb_span_m"] = span
+                self.reward_audit["palm_side_dot"] = (v_p * (p_all - c)).sum(dim=-1)
+                self.reward_audit["palm_span_m"] = (self._hand_pos() - p_all).norm(dim=-1)
         return reward
 
     # ------------------------------------------------------------------

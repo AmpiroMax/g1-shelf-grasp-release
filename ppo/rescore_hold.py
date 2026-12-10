@@ -14,12 +14,31 @@ def score(trace, fields, height_m):
 
     lift = (column("active").astype(bool) & column("valid_grasp").astype(bool)
             & column("in_air").astype(bool) & (column("height") >= height_m))
-    streak = np.zeros(lift.shape[1], dtype=int)
+    return longest_streak(lift)
+
+
+def longest_streak(mask):
+    """Longest continuous interval per rollout column."""
+    streak = np.zeros(mask.shape[1], dtype=int)
     longest = np.zeros_like(streak)
-    for lifted in lift:
-        streak = np.where(lifted, streak + 1, 0)
+    for present in mask:
+        streak = np.where(present, streak + 1, 0)
         longest = np.maximum(longest, streak)
     return longest
+
+
+def contact_diagnostics(trace, fields, height_m):
+    """Compare clearance, contact count and confirmed grip on the same recorded ticks."""
+    v = dict(zip(fields, trace.transpose(2, 0, 1), strict=True))
+    clear = v["active"].astype(bool) & v["in_air"].astype(bool) & (v["height"] >= height_m)
+    three = clear & v["thumb_touch"].astype(bool) & (v["n_contacts"] >= 3)
+    confirmed = clear & v["valid_grasp"].astype(bool)
+    result = {}
+    for name, mask in (("clear", clear), ("clear_thumb_plus_two", three), ("clear_valid_grasp", confirmed)):
+        ticks = longest_streak(mask)
+        result[name] = {"ticks": int(mask.sum()), "attempts": int((ticks > 0).sum()),
+                        "attempts_10_consecutive": int((ticks >= 10).sum())}
+    return result
 
 
 def rescore(directory, height_m, *, per_attempt=False, rewards=False):
@@ -55,6 +74,7 @@ def rescore(directory, height_m, *, per_attempt=False, rewards=False):
                "SR": int((best >= 10).sum())}
     if rewards:
         summary["rewards"] = audit_rewards(trace, fields, best, height_m, approach_new_minimum)
+        summary["grasp_contacts"] = contact_diagnostics(trace, fields, height_m)
     if per_attempt:
         summary["attempts"] = [
             {"pose": row["pose"], "rep": row["rep"], "tag": row["tag"], "R": row["R"], "G": row["G"],

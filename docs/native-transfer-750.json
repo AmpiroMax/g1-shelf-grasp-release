@@ -102,6 +102,23 @@
             "L_2cm": 0,
             "SR_2cm": 0
           }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 134,
+            "attempts": 7,
+            "attempts_10_consecutive": 4
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 94,
+            "attempts": 4,
+            "attempts_10_consecutive": 3
+          },
+          "clear_valid_grasp": {
+            "ticks": 69,
+            "attempts": 2,
+            "attempts_10_consecutive": 2
+          }
         }
       }
     },
@@ -199,6 +216,23 @@
             "G": 0,
             "L_2cm": 0,
             "SR_2cm": 0
+          }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 0,
+            "attempts": 0,
+            "attempts_10_consecutive": 0
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 0,
+            "attempts": 0,
+            "attempts_10_consecutive": 0
+          },
+          "clear_valid_grasp": {
+            "ticks": 0,
+            "attempts": 0,
+            "attempts_10_consecutive": 0
           }
         }
       }
@@ -298,6 +332,23 @@
             "L_2cm": 0,
             "SR_2cm": 0
           }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 636,
+            "attempts": 32,
+            "attempts_10_consecutive": 20
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 421,
+            "attempts": 27,
+            "attempts_10_consecutive": 13
+          },
+          "clear_valid_grasp": {
+            "ticks": 0,
+            "attempts": 0,
+            "attempts_10_consecutive": 0
+          }
         }
       },
       "soft_profile": {
@@ -395,6 +446,23 @@
           "five_finger_reward": {
             "sum": 59.0,
             "sum_outside_air_and_2cm": 58.0
+          }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 780,
+            "attempts": 36,
+            "attempts_10_consecutive": 25
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 570,
+            "attempts": 31,
+            "attempts_10_consecutive": 17
+          },
+          "clear_valid_grasp": {
+            "ticks": 570,
+            "attempts": 31,
+            "attempts_10_consecutive": 17
           }
         }
       },
@@ -579,6 +647,23 @@
             "L_2cm": 0,
             "SR_2cm": 0
           }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 294,
+            "attempts": 12,
+            "attempts_10_consecutive": 6
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 257,
+            "attempts": 11,
+            "attempts_10_consecutive": 6
+          },
+          "clear_valid_grasp": {
+            "ticks": 0,
+            "attempts": 0,
+            "attempts_10_consecutive": 0
+          }
         }
       },
       "soft_profile": {
@@ -676,6 +761,23 @@
           "five_finger_reward": {
             "sum": 1346.0,
             "sum_outside_air_and_2cm": 1194.0
+          }
+        },
+        "grasp_contacts_at_2cm": {
+          "clear": {
+            "ticks": 245,
+            "attempts": 11,
+            "attempts_10_consecutive": 6
+          },
+          "clear_thumb_plus_two": {
+            "ticks": 208,
+            "attempts": 9,
+            "attempts_10_consecutive": 5
+          },
+          "clear_valid_grasp": {
+            "ticks": 208,
+            "attempts": 9,
+            "attempts_10_consecutive": 5
           }
         }
       },
