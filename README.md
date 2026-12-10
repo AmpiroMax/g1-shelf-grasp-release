@@ -29,6 +29,8 @@ python dataset/extract_release.py --product oreo --layout crowded
 
 ![Удержания по контрольным точкам PPO для шести товаров](docs/media/ppo-milestones.png)
 
+В дополнительной серии с оплатой нового минимума расстояния Oreo достиг 41 удержания из 55 на чекпоинте с индексом 750. Для молока и HavreGryn та же формула включена в обеих фазах их рецептов.
+
 ## Демонстрации
 
 | Coca-Cola | Nutella | Oreo |

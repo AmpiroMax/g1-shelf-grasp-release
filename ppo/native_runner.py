@@ -75,29 +75,34 @@ def score(checkpoint, recipe, destination, product, env):
          "--object", product, "--checkpoint", str(local_checkpoint), "--out", str(destination)],
         destination / "eval.log", env,
     )
-    result = read(destination / "results.json")
-    with checkpoint.open("rb") as stream:
-        checksum = hashlib.file_digest(stream, "sha256").hexdigest()
-    rows = result["rows"]
-    if result["checkpoint_sha256"] != checksum or len(rows) != 55:
-        raise RuntimeError(f"Unverified native evaluation: {destination}")
-    if not all(sum(row["pose"] == pose for row in rows) == 5 for pose in range(1, 12)):
-        raise RuntimeError(f"Native evaluation has an incomplete 11-pose grid: {destination}")
-    summary = {"checkpoint_sha256": checksum, "trials": 55,
-               "counts": {key: sum(row[key] for row in rows) for key in METRICS}}
+    summary = verified_score(checkpoint, destination / "results.json", product)
     write(destination / "summary.json", summary)
     return summary
 
 
-def build_train_command(recipe, output, parent, start, end, *, smoke=False):
+def verified_score(checkpoint, path, product):
+    result = read(path)
+    with checkpoint.open("rb") as stream:
+        checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+    rows = result["rows"]
+    if result["checkpoint_sha256"] != checksum or result["product"] != product or len(rows) != 55:
+        raise RuntimeError(f"Unverified native evaluation: {path}")
+    if {(row["pose"], row["rep"]) for row in rows} != {(pose, rep) for pose in range(1, 12) for rep in range(1, 6)}:
+        raise RuntimeError(f"Native evaluation has an incomplete 11-pose grid: {path}")
+    return {"checkpoint_sha256": checksum, "trials": 55,
+            "counts": {key: sum(row[key] for row in rows) for key in METRICS}}
+
+
+def build_train_command(recipe, output, parent, start, end, *, smoke=False, resume_index=None, steps_per_env=None):
     exp = read(recipe / "experiment.json")
     obj = exp.get("object", "boxmid" if recipe.name.startswith("barilla") else "boxnarrow")
+    first_update = start if resume_index is None else resume_index + 1
     command = [
         sys.executable, "-Bu", str(output / "runtime/train_scene.py"), "--headless", "--device", "cuda:0",
         "--object", obj,
         "--config", exp["config"], "--rnn", str(exp["rnn_hidden_dim"]), "--seed", str(exp["seed"]),
         "--num_envs", str(8 if smoke else exp["num_envs"]), "--run_name", recipe.name,
-        "--max_iterations", str(end - start + 1), "--manifest", str(output / "inputs/scene.json"),
+        "--max_iterations", str(end - first_update + 1), "--manifest", str(output / "inputs/scene.json"),
         "--pose", str(output / "inputs/pose.json"),
     ]
     for option in exp["env_overrides"]:
@@ -107,20 +112,25 @@ def build_train_command(recipe, output, parent, start, end, *, smoke=False):
         command.extend(("--env", f"{key}={value}"))
     if parent is not None:
         command.extend(("--resume", str(parent), "--require-full-resume"))
+    if resume_index is not None:
+        command.extend(("--continue-phase-from", str(start)))
     if exp.get("mlp") is not None:
         command.extend(("--mlp", exp["mlp"]))
+    if steps_per_env is not None:
+        command.extend(("--ppo", f"num_steps_per_env={steps_per_env}"))
     if smoke:
         command.extend(("--ppo", "num_learning_epochs=1", "--ppo", "num_mini_batches=2"))
     return command
 
 
-def train(recipe, output, env, parent, start, end, *, smoke=False):
+def train(recipe, output, env, parent, start, end, *, smoke=False, resume_index=None, steps_per_env=None):
     runtime = output / "runtime"
     runtime.mkdir(parents=True)
     for path in (NATIVE / "training").glob("*.py"):
         shutil.copyfile(path, runtime / path.name)
     materialize(recipe, output / "inputs", Path(env["RBM_ROOT"]).expanduser().resolve())
-    command = build_train_command(recipe, output, parent, start, end, smoke=smoke)
+    command = build_train_command(recipe, output, parent, start, end, smoke=smoke, resume_index=resume_index,
+                                  steps_per_env=steps_per_env)
     run_logged(command, output / "train.log", env)
     checkpoints = list((runtime / "logs/scene437").glob(f"*_{recipe.name}/model_{end}.pt"))
     if len(checkpoints) != 1:

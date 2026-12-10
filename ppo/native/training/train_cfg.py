@@ -12,7 +12,7 @@ def make_train_cfg(args) -> dict:
         # flow at most this many steps back, i.e. the learnable memory horizon.
         # 96 steps @ 50 Hz ~= 2 s of interaction the LSTM can learn to use.
         "num_steps_per_env": 96,
-        "save_interval": 100,
+        "save_interval": 250,
         "logger": getattr(args, "logger", "tensorboard"),
         "wandb_project": "g1_shelf_grasp",
         "experiment_name": f"grasp_{args.object}",

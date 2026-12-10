@@ -19,7 +19,7 @@ def main(args):
         "--dataset-root", str(args.release / "data"), "--products", *PRODUCTS, "--frozen-release",
         "--initialization", str(args.initialization), "--processor", str(args.processor),
         "--output-root", str(args.output), "--steps", str(args.steps), "--batch", "32",
-        "--workers", "2", "--resume-every", "2500", "--bf16",
+        "--workers", "2", "--resume-every", "250", "--bf16",
     ]
     if args.smoke:
         command.append("--smoke")

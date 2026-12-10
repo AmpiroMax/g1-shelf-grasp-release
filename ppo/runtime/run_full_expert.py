@@ -37,7 +37,7 @@ def train(args, out, status):
     settings = spec['env'] | spec['full_reward']
     for key, value in settings.items():
         command.extend(('--env', f'{key}={ROOT/value if key == "curr_anchor" else value}'))
-    for value in ('num_steps_per_env=24', 'save_interval=256', 'aux_fwd_coef=0.0', 'aux_sysid_coef=0.0'):
+    for value in ('num_steps_per_env=24', 'aux_fwd_coef=0.0', 'aux_sysid_coef=0.0'):
         command.extend(('--ppo', value))
     env = dict(os.environ, PHYSICS_RECEIPT=str(out/'physics.json'))
     path = out / 'train.log'

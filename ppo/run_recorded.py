@@ -109,6 +109,8 @@ def stage_command(sku, phase, runtime, exp, receipt, parent):
     for flag, values in (("--env", exp["env_overrides"]), ("--ppo", exp["ppo_overrides"])):
         for term in values:
             key, value = term.split("=", 1)
+            if flag == "--ppo" and key == "save_interval":
+                continue
             if key in {"curr_anchor", "base_pose_grid"}:
                 value = str(phase / value)
             command.extend((flag, f"{key}={value}"))

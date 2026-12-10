@@ -197,7 +197,7 @@ def train(args):
         norm=torch.nn.utils.clip_grad_norm_(params,model.config.optimizer_grad_clip_norm,error_if_nonfinite=True)
         opt.step()
         if i%50==0:print(i+1,float(loss.detach()),float(norm),flush=True)
-        if not args.smoke and (i+1)%getattr(args,'resume_every',2500)==0:
+        if not args.smoke and (i+1)%args.resume_every==0:
             tmp=state_file.with_suffix('.partial')
             torch.save(dict(manifest_id=manifest_id,step=i+1,episodes=len(ds.paths),frames=len(ds),batch=args.batch,
                 weights={k:v.detach().cpu() for k,v in named.items()}, optimizer=opt.state_dict(),
@@ -217,7 +217,7 @@ if __name__=='__main__':
     p.add_argument('--processor',type=Path)
     p.add_argument('--products',nargs='+',choices=PRODUCTS)
     p.add_argument('--bf16',action='store_true')
-    p.add_argument('--resume-every',type=int,default=2500)
+    p.add_argument('--resume-every',type=int,default=250)
     p.add_argument('--state-dir',type=Path)
     p.add_argument('--output-root',type=Path)
     p.add_argument('--stream',action='store_true')

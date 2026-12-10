@@ -119,7 +119,7 @@ def main():
                 if (i+1)%accum==0:
                     step=(i+1)//accum
                     if step==1 or step%20==0:print('STEP',step,'loss',v,flush=True)
-                    if step%1000==0:
+                    if step%250==0:
                         temp=resume.with_suffix('.tmp')
                         temp.write_bytes(serialization.to_bytes((i+1,params,opt_state)));temp.replace(resume)
     finally:

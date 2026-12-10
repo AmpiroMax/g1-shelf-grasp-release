@@ -21,7 +21,8 @@
     "curr_anchor=anchor.json",
     "curr_frac=0.25",
     "robot_yaw_range=0.35",
-    "robot_pos_range=0.04"
+    "robot_pos_range=0.04",
+    "approach_new_minimum=1"
   ],
   "scene_manifest": "scene.json",
   "start_pose": "pose.json",

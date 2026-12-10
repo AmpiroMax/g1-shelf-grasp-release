@@ -211,7 +211,7 @@ def smol_args(config, corpus, layout, output, job):
             "--initialization", absolute(paths["smol_initialization"]),
             "--processor", absolute(paths["smol_processor"]), "--output-root", output,
             "--steps", str(job.get("steps", STEPS["smol"])), "--batch", str(job.get("batch", 32)),
-            "--workers", "2", "--resume-every", "2500", *(["--bf16"] if job.get("bf16", True) else [])]
+            "--workers", "2", "--resume-every", "250", *(["--bf16"] if job.get("bf16", True) else [])]
 
 
 def safetensors_complete(path):
@@ -849,7 +849,7 @@ def run_groot(config, work, job, folder, corpus, selection, paths):
         await_gpu(config, work, job)
         argv = [python, "-Bu", ft / "groot/launch_finetune_local.py", *dataset_cli,
                 "--base-model-path", paths["groot_base"], "--output-dir", output,
-                "--max-steps", str(step), "--save-steps", "2000", "--save-total-limit", "2",
+                "--max-steps", str(step), "--save-steps", "250", "--save-total-limit", "2",
                 "--global-batch-size", "16", "--gradient-accumulation-steps", "2",
                 "--learning-rate", "1e-4", "--dataloader-num-workers", "4",
                 "--color-jitter-params", "brightness", "0.3", "contrast", "0.4",

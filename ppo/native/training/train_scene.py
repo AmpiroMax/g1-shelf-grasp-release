@@ -29,6 +29,7 @@ parser.add_argument("--max_iterations", type=int, default=3000)
 parser.add_argument("--run_name", type=str, default="")
 parser.add_argument("--resume", type=str, default=None)
 parser.add_argument("--require-full-resume", action="store_true")
+parser.add_argument("--continue-phase-from", type=int, help="First index of an interrupted training phase.")
 parser.add_argument("--logger", type=str, default="tensorboard")
 parser.add_argument("--seed", type=int, default=42)
 parser.add_argument("--object", type=str, default="cola_can")   # для train_cfg
@@ -153,7 +154,10 @@ def main():
           f"MLP {train_cfg['policy']['actor_hidden_dims']}")
     for kv in args_cli.ppo:
         k, v = kv.split("=", 1)
-        train_cfg["algorithm"][k] = _parse_value(v)
+        if k in {"num_steps_per_env", "save_interval"}:
+            train_cfg[k] = _parse_value(v)
+        else:
+            train_cfg["algorithm"][k] = _parse_value(v)
         print(f"[train] ppo override: {k} = {v}")
 
     runner = GraspRunner(env, train_cfg, log_dir=str(log_dir),
@@ -172,6 +176,15 @@ def main():
             _sd = _d["model_state_dict"]
             runner.alg.policy.load_state_dict(_sd, strict=False)
             print("[train] частичная загрузка BC: перенесено", len(_sd), "тензоров")
+
+    if args_cli.continue_phase_from is not None:
+        if not (args_cli.resume and args_cli.require_full_resume):
+            raise ValueError("Continuing a phase requires a full checkpoint")
+        runner.current_learning_iteration += 1
+        step = runner.current_learning_iteration
+        env.unwrapped.common_step_counter = (step - args_cli.continue_phase_from) * train_cfg["num_steps_per_env"]
+        runner.alg.learning_rate = runner.alg.optimizer.param_groups[0]["lr"]
+        print(f"[resume] next update {step}, optimizer lr {runner.alg.learning_rate}", flush=True)
 
     runner.learn(num_learning_iterations=args_cli.max_iterations,
                  init_at_random_ep_len=True)

@@ -39,7 +39,7 @@ def run(sku, variant, spec, work):
     for k, v in (spec['env'] | spec['variants'][variant]).items():
         value = ROOT / v if k == 'curr_anchor' else v
         cmd.extend(('--env', f'{k}={value}'))
-    for option in ('num_steps_per_env=24', 'save_interval=512', 'aux_fwd_coef=0.0', 'aux_sysid_coef=0.0'):
+    for option in ('num_steps_per_env=24', 'aux_fwd_coef=0.0', 'aux_sysid_coef=0.0'):
         cmd.extend(('--ppo', option))
     env = dict(os.environ, PHYSICS_RECEIPT=str(work/'physics.json'))
     try:

@@ -37,7 +37,7 @@ def main(args):
     command = [
         sys.executable, "-Bu", str(ROOT / "groot/launch_finetune_local.py"), *launch,
         "--base-model-path", str(args.base), "--output-dir", str(args.output), "--max-steps", str(budget),
-        "--save-steps", str(1 if args.smoke else 2000), "--save-total-limit", "2", "--global-batch-size", "16",
+        "--save-steps", "250", "--save-total-limit", "2", "--global-batch-size", "16",
         "--gradient-accumulation-steps", "2", "--learning-rate", "1e-4", "--dataloader-num-workers", "4",
         "--color-jitter-params", "brightness", "0.3", "contrast", "0.4",
         "saturation", "0.5", "hue", "0.08",

@@ -4,7 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
-from native_runner import RECIPES, score, train, verify_parent, with_runtime_paths, write
+from native_runner import RECIPES, score, train, verified_score, verify_parent, with_runtime_paths
+from run_native_expert import run_phases, shift_phases
 from run_recorded import check_gpu
 
 
@@ -24,30 +25,14 @@ def main(args):
         print(train(RECIPES / "barilla_fr3", args.output, env, args.checkpoint, 400, 1000))
         return
 
-    verify_parent(args.checkpoint, 1000)
-    barilla = score(args.checkpoint, RECIPES / "barilla_fr3", args.output / "baseline_barilla", "barilla", env)
-    oreo = score(args.checkpoint, RECIPES / "oreo_soft", args.output / "baseline_oreo", "oreo", env)
-    status = args.output / "status.json"
-    baseline = {"barilla": barilla, "oreo": oreo}
-    if not any(oreo["counts"].values()):
-        write(status, {"stage": "blocked_all_zero", "baseline": baseline})
-        return
-    write(status, {"stage": "training_soft", "baseline": baseline})
-    soft = train(RECIPES / "oreo_soft", args.output / "soft", env, args.checkpoint, 1000, 1800)
-    strict_config = RECIPES / "oreo_strict"
-    soft_checks = {}
-    for index in (1500, 1800):
-        soft_checks[str(index)] = score(
-            soft.with_name(f"model_{index}.pt"), strict_config, args.output / f"oreo_{index}", "oreo", env
-        )
-    write(status, {"stage": "training_strict", "baseline": baseline, "soft": soft_checks})
-    strict = train(strict_config, args.output / "strict", env, soft, 1800, 2500)
-    strict_checks = {}
-    for index in (2000, 2500):
-        strict_checks[str(index)] = score(
-            strict.with_name(f"model_{index}.pt"), strict_config, args.output / f"oreo_{index}", "oreo", env
-        )
-    write(status, {"stage": "complete", "baseline": baseline, "soft": soft_checks, "strict": strict_checks})
+    verify_parent(args.checkpoint, args.parent_index)
+    if args.parent_evaluation:
+        barilla = verified_score(args.checkpoint, args.parent_evaluation, "barilla")
+    else:
+        barilla = score(args.checkpoint, RECIPES / "barilla_fr3", args.output / "baseline_barilla", "barilla", env)
+    phases = shift_phases((("oreo_soft", 1000, 1800), ("oreo_strict", 1800, 2500)), args.parent_index)
+    run_phases("oreo", phases, args.output, args.checkpoint, env, barilla=barilla,
+               phase_checkpoint=args.phase_checkpoint)
 
 
 if __name__ == "__main__":
@@ -56,6 +41,10 @@ if __name__ == "__main__":
     parser.add_argument("--checkpoint", type=lambda value: Path(value).expanduser().resolve())
     parser.add_argument("--output", type=lambda value: Path(value).expanduser().resolve(), required=True)
     parser.add_argument("--profile", choices=("barilla_fr3", "oreo_soft", "oreo_strict"), default="oreo_strict")
+    parser.add_argument("--parent-index", type=int, choices=(500, 1000), default=1000)
+    parser.add_argument("--parent-evaluation", type=Path, help="Verified Barilla results.json for this parent")
+    parser.add_argument("--phase-checkpoint", type=lambda value: Path(value).expanduser().resolve(),
+                        help="Full checkpoint from the interrupted first phase.")
     args = parser.parse_args()
     if args.action != "smoke" and (args.checkpoint is None or not args.checkpoint.is_file()):
         parser.error("--checkpoint must point to a readable checkpoint")
