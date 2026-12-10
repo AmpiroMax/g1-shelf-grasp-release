@@ -565,7 +565,16 @@
         "SR": 0,
         "best_lift_ticks": 0
       }
-    ]
+    ],
+    "tape_sha256": "4d0f1802bb6e0cfcddc63536bc9fcef0c9c0c646008e0fae08d2ce237f8792b3",
+    "counts_by_condition": {
+      "grasp_once": 2,
+      "grasp_10": 0,
+      "air_height_once": 31,
+      "air_height_10": 17,
+      "lift_once": 0,
+      "hold_10": 0
+    }
   },
   {
     "product": "havregryn",
@@ -1133,7 +1142,16 @@
         "SR": 0,
         "best_lift_ticks": 0
       }
-    ]
+    ],
+    "tape_sha256": "3056518c54ab149173b5c36a590a8b5fed763406773a2ca0917ed4025a3f08ef",
+    "counts_by_condition": {
+      "grasp_once": 5,
+      "grasp_10": 2,
+      "air_height_once": 49,
+      "air_height_10": 40,
+      "lift_once": 1,
+      "hold_10": 1
+    }
   },
   {
     "product": "havregryn",
@@ -1701,6 +1719,15 @@
         "SR": 0,
         "best_lift_ticks": 0
       }
-    ]
+    ],
+    "tape_sha256": "d5b036cbe4cb2d15d548b96baed8acda8a77dc15f504f9eed6af962e97f42990",
+    "counts_by_condition": {
+      "grasp_once": 7,
+      "grasp_10": 4,
+      "air_height_once": 54,
+      "air_height_10": 49,
+      "lift_once": 4,
+      "hold_10": 4
+    }
   }
 ]
