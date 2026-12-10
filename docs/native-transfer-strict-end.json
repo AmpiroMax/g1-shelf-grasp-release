@@ -1,0 +1,2507 @@
+{
+  "havregryn": {
+    "parent_sha256": "f29bc6dc7da831467b64a2476e028538f7087caf5d9112f77877d78c449596e1",
+    "soft_end_index": 1100,
+    "strict_checkpoints": [
+      {
+        "product": "havregryn",
+        "phase": "strict",
+        "evaluation_profile": "havregryn_strict",
+        "checkpoint_index": 1250,
+        "checkpoint_sha256": "e79bf108130b9e5701cdfc6f4f637a5846242ca9ae7450bf31d9834666f6803c",
+        "own_updates": 752,
+        "optimizer_step": 50160,
+        "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+        "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+        "trials": 55,
+        "height_m": 0.02,
+        "hold_ticks": 10,
+        "counts": {
+          "R": 55,
+          "G": 52,
+          "L": 50,
+          "SR": 49
+        },
+        "attempts": [
+          {
+            "pose": 1,
+            "rep": 1,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 36
+          },
+          {
+            "pose": 1,
+            "rep": 2,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 18
+          },
+          {
+            "pose": 1,
+            "rep": 3,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 16
+          },
+          {
+            "pose": 1,
+            "rep": 4,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 65
+          },
+          {
+            "pose": 1,
+            "rep": 5,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 51
+          },
+          {
+            "pose": 2,
+            "rep": 1,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 2,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 3,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 4,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 5,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 3,
+            "rep": 1,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 29
+          },
+          {
+            "pose": 3,
+            "rep": 2,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 34
+          },
+          {
+            "pose": 3,
+            "rep": 3,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 47
+          },
+          {
+            "pose": 3,
+            "rep": 4,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 28
+          },
+          {
+            "pose": 3,
+            "rep": 5,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 19
+          },
+          {
+            "pose": 4,
+            "rep": 1,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 23
+          },
+          {
+            "pose": 4,
+            "rep": 2,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 17
+          },
+          {
+            "pose": 4,
+            "rep": 3,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 157
+          },
+          {
+            "pose": 4,
+            "rep": 4,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 60
+          },
+          {
+            "pose": 4,
+            "rep": 5,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 15
+          },
+          {
+            "pose": 5,
+            "rep": 1,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 128
+          },
+          {
+            "pose": 5,
+            "rep": 2,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 15
+          },
+          {
+            "pose": 5,
+            "rep": 3,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 17
+          },
+          {
+            "pose": 5,
+            "rep": 4,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 21
+          },
+          {
+            "pose": 5,
+            "rep": 5,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 53
+          },
+          {
+            "pose": 6,
+            "rep": 1,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 7
+          },
+          {
+            "pose": 6,
+            "rep": 2,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 37
+          },
+          {
+            "pose": 6,
+            "rep": 3,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 21
+          },
+          {
+            "pose": 6,
+            "rep": 4,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 32
+          },
+          {
+            "pose": 6,
+            "rep": 5,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 53
+          },
+          {
+            "pose": 7,
+            "rep": 1,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 149
+          },
+          {
+            "pose": 7,
+            "rep": 2,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 58
+          },
+          {
+            "pose": 7,
+            "rep": 3,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 88
+          },
+          {
+            "pose": 7,
+            "rep": 4,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 53
+          },
+          {
+            "pose": 7,
+            "rep": 5,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 89
+          },
+          {
+            "pose": 8,
+            "rep": 1,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 99
+          },
+          {
+            "pose": 8,
+            "rep": 2,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 50
+          },
+          {
+            "pose": 8,
+            "rep": 3,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 59
+          },
+          {
+            "pose": 8,
+            "rep": 4,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 43
+          },
+          {
+            "pose": 8,
+            "rep": 5,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 24
+          },
+          {
+            "pose": 9,
+            "rep": 1,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 39
+          },
+          {
+            "pose": 9,
+            "rep": 2,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 71
+          },
+          {
+            "pose": 9,
+            "rep": 3,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 48
+          },
+          {
+            "pose": 9,
+            "rep": 4,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 31
+          },
+          {
+            "pose": 9,
+            "rep": 5,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 34
+          },
+          {
+            "pose": 10,
+            "rep": 1,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 55
+          },
+          {
+            "pose": 10,
+            "rep": 2,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 32
+          },
+          {
+            "pose": 10,
+            "rep": 3,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 12
+          },
+          {
+            "pose": 10,
+            "rep": 4,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 21
+          },
+          {
+            "pose": 10,
+            "rep": 5,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 32
+          },
+          {
+            "pose": 11,
+            "rep": 1,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 78
+          },
+          {
+            "pose": 11,
+            "rep": 2,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 64
+          },
+          {
+            "pose": 11,
+            "rep": 3,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 30
+          },
+          {
+            "pose": 11,
+            "rep": 4,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 31
+          },
+          {
+            "pose": 11,
+            "rep": 5,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 59
+          }
+        ],
+        "paired_with_previous": {
+          "index": 1100,
+          "metrics": {
+            "R": {
+              "before": 54,
+              "after": 55,
+              "retained": 54,
+              "gained": 1,
+              "lost": 0
+            },
+            "G": {
+              "before": 7,
+              "after": 52,
+              "retained": 7,
+              "gained": 45,
+              "lost": 0
+            },
+            "L": {
+              "before": 4,
+              "after": 50,
+              "retained": 4,
+              "gained": 46,
+              "lost": 0
+            },
+            "SR": {
+              "before": 4,
+              "after": 49,
+              "retained": 4,
+              "gained": 45,
+              "lost": 0
+            }
+          }
+        },
+        "reward_audit": {
+          "grasp_contacts": {
+            "clear": {
+              "ticks": 4752,
+              "attempts": 55,
+              "attempts_10_consecutive": 54
+            },
+            "clear_thumb_plus_two": {
+              "ticks": 4440,
+              "attempts": 55,
+              "attempts_10_consecutive": 53
+            },
+            "clear_valid_grasp": {
+              "ticks": 3712,
+              "attempts": 50,
+              "attempts_10_consecutive": 49
+            }
+          },
+          "geometry": {
+            "span_threshold_m": 0.04,
+            "eligible_ticks": 4440,
+            "same_side_both_paths": 728,
+            "opposite_but_insufficient_aperture": 0,
+            "confirmed": 3712
+          },
+          "rewards": {
+            "approach_new_minimum": true,
+            "positive_approach_ticks_without_new_minimum": 0,
+            "approach_reward_from_revisits": 0.0,
+            "median_approach_return": 27.486377716064453,
+            "top_by_total_reward": {
+              "n": 10,
+              "held_10": 10,
+              "no_qualified_lift": 0
+            },
+            "five_finger_reward": {
+              "sum": 4749.0,
+              "sum_without_shelf_clearance_or_height": 1306.5
+            }
+          },
+          "tape_sha256": "8435cb28f0d0cc93841fda5f95b81bb913b1ba3dd696d506338ae0df39e10875",
+          "counts_2cm": {
+            "L": 50,
+            "SR": 49
+          },
+          "checkpoint_sha256": "e79bf108130b9e5701cdfc6f4f637a5846242ca9ae7450bf31d9834666f6803c",
+          "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+          "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+          "sample": "primary"
+        }
+      },
+      {
+        "product": "havregryn",
+        "phase": "strict",
+        "evaluation_profile": "havregryn_strict",
+        "checkpoint_index": 1500,
+        "checkpoint_sha256": "989d4d066ef326242e7d94fa9340b9c232f9bd51f8e29b8f1de5ab0c98d5bc2d",
+        "own_updates": 1002,
+        "optimizer_step": 60160,
+        "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+        "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+        "trials": 55,
+        "height_m": 0.02,
+        "hold_ticks": 10,
+        "counts": {
+          "R": 55,
+          "G": 53,
+          "L": 51,
+          "SR": 48
+        },
+        "attempts": [
+          {
+            "pose": 1,
+            "rep": 1,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 300
+          },
+          {
+            "pose": 1,
+            "rep": 2,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 46
+          },
+          {
+            "pose": 1,
+            "rep": 3,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 42
+          },
+          {
+            "pose": 1,
+            "rep": 4,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 91
+          },
+          {
+            "pose": 1,
+            "rep": 5,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 56
+          },
+          {
+            "pose": 2,
+            "rep": 1,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 31
+          },
+          {
+            "pose": 2,
+            "rep": 2,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 3,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 47
+          },
+          {
+            "pose": 2,
+            "rep": 4,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 26
+          },
+          {
+            "pose": 2,
+            "rep": 5,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 3,
+            "rep": 1,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 108
+          },
+          {
+            "pose": 3,
+            "rep": 2,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 27
+          },
+          {
+            "pose": 3,
+            "rep": 3,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 20
+          },
+          {
+            "pose": 3,
+            "rep": 4,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 8
+          },
+          {
+            "pose": 3,
+            "rep": 5,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 35
+          },
+          {
+            "pose": 4,
+            "rep": 1,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 63
+          },
+          {
+            "pose": 4,
+            "rep": 2,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 248
+          },
+          {
+            "pose": 4,
+            "rep": 3,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 224
+          },
+          {
+            "pose": 4,
+            "rep": 4,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 237
+          },
+          {
+            "pose": 4,
+            "rep": 5,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 172
+          },
+          {
+            "pose": 5,
+            "rep": 1,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 16
+          },
+          {
+            "pose": 5,
+            "rep": 2,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 187
+          },
+          {
+            "pose": 5,
+            "rep": 3,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 63
+          },
+          {
+            "pose": 5,
+            "rep": 4,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 111
+          },
+          {
+            "pose": 5,
+            "rep": 5,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 79
+          },
+          {
+            "pose": 6,
+            "rep": 1,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 46
+          },
+          {
+            "pose": 6,
+            "rep": 2,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 4
+          },
+          {
+            "pose": 6,
+            "rep": 3,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 6,
+            "rep": 4,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 6,
+            "rep": 5,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 3
+          },
+          {
+            "pose": 7,
+            "rep": 1,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 118
+          },
+          {
+            "pose": 7,
+            "rep": 2,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 301
+          },
+          {
+            "pose": 7,
+            "rep": 3,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 300
+          },
+          {
+            "pose": 7,
+            "rep": 4,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 254
+          },
+          {
+            "pose": 7,
+            "rep": 5,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 310
+          },
+          {
+            "pose": 8,
+            "rep": 1,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 136
+          },
+          {
+            "pose": 8,
+            "rep": 2,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 92
+          },
+          {
+            "pose": 8,
+            "rep": 3,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 107
+          },
+          {
+            "pose": 8,
+            "rep": 4,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 54
+          },
+          {
+            "pose": 8,
+            "rep": 5,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 172
+          },
+          {
+            "pose": 9,
+            "rep": 1,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 73
+          },
+          {
+            "pose": 9,
+            "rep": 2,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 203
+          },
+          {
+            "pose": 9,
+            "rep": 3,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 67
+          },
+          {
+            "pose": 9,
+            "rep": 4,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 245
+          },
+          {
+            "pose": 9,
+            "rep": 5,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 34
+          },
+          {
+            "pose": 10,
+            "rep": 1,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 52
+          },
+          {
+            "pose": 10,
+            "rep": 2,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 43
+          },
+          {
+            "pose": 10,
+            "rep": 3,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 48
+          },
+          {
+            "pose": 10,
+            "rep": 4,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 81
+          },
+          {
+            "pose": 10,
+            "rep": 5,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 109
+          },
+          {
+            "pose": 11,
+            "rep": 1,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 150
+          },
+          {
+            "pose": 11,
+            "rep": 2,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 60
+          },
+          {
+            "pose": 11,
+            "rep": 3,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 63
+          },
+          {
+            "pose": 11,
+            "rep": 4,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 84
+          },
+          {
+            "pose": 11,
+            "rep": 5,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 191
+          }
+        ],
+        "paired_with_previous": {
+          "index": 1250,
+          "metrics": {
+            "R": {
+              "before": 55,
+              "after": 55,
+              "retained": 55,
+              "gained": 0,
+              "lost": 0
+            },
+            "G": {
+              "before": 52,
+              "after": 53,
+              "retained": 51,
+              "gained": 2,
+              "lost": 1
+            },
+            "L": {
+              "before": 50,
+              "after": 51,
+              "retained": 48,
+              "gained": 3,
+              "lost": 2
+            },
+            "SR": {
+              "before": 49,
+              "after": 48,
+              "retained": 44,
+              "gained": 4,
+              "lost": 5
+            }
+          }
+        },
+        "hold_trace_sha256": "73a594cdcb566f9ff8513765f7522fba34246c866dac296f9e87dba9e6a45363"
+      },
+      {
+        "product": "havregryn",
+        "phase": "strict",
+        "evaluation_profile": "havregryn_strict",
+        "checkpoint_index": 1600,
+        "checkpoint_sha256": "46951cd68ba18ca09a87f59872a1f4c103f55b8ac4934e0e65549246d7a2189f",
+        "own_updates": 1102,
+        "optimizer_step": 64160,
+        "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+        "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+        "trials": 55,
+        "height_m": 0.02,
+        "hold_ticks": 10,
+        "counts": {
+          "R": 54,
+          "G": 54,
+          "L": 53,
+          "SR": 48
+        },
+        "attempts": [
+          {
+            "pose": 1,
+            "rep": 1,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 70
+          },
+          {
+            "pose": 1,
+            "rep": 2,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 45
+          },
+          {
+            "pose": 1,
+            "rep": 3,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 186
+          },
+          {
+            "pose": 1,
+            "rep": 4,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 111
+          },
+          {
+            "pose": 1,
+            "rep": 5,
+            "tag": "прямо",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 105
+          },
+          {
+            "pose": 2,
+            "rep": 1,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 2,
+            "rep": 2,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 16
+          },
+          {
+            "pose": 2,
+            "rep": 3,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 24
+          },
+          {
+            "pose": 2,
+            "rep": 4,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 6
+          },
+          {
+            "pose": 2,
+            "rep": 5,
+            "tag": "угол-30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 22
+          },
+          {
+            "pose": 3,
+            "rep": 1,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 12
+          },
+          {
+            "pose": 3,
+            "rep": 2,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 24
+          },
+          {
+            "pose": 3,
+            "rep": 3,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 39
+          },
+          {
+            "pose": 3,
+            "rep": 4,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 25
+          },
+          {
+            "pose": 3,
+            "rep": 5,
+            "tag": "угол-15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 26
+          },
+          {
+            "pose": 4,
+            "rep": 1,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 232
+          },
+          {
+            "pose": 4,
+            "rep": 2,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 13
+          },
+          {
+            "pose": 4,
+            "rep": 3,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 57
+          },
+          {
+            "pose": 4,
+            "rep": 4,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 114
+          },
+          {
+            "pose": 4,
+            "rep": 5,
+            "tag": "угол+15",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 98
+          },
+          {
+            "pose": 5,
+            "rep": 1,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 232
+          },
+          {
+            "pose": 5,
+            "rep": 2,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 13
+          },
+          {
+            "pose": 5,
+            "rep": 3,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 134
+          },
+          {
+            "pose": 5,
+            "rep": 4,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 57
+          },
+          {
+            "pose": 5,
+            "rep": 5,
+            "tag": "угол+30",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 11
+          },
+          {
+            "pose": 6,
+            "rep": 1,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 2
+          },
+          {
+            "pose": 6,
+            "rep": 2,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 13
+          },
+          {
+            "pose": 6,
+            "rep": 3,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 3
+          },
+          {
+            "pose": 6,
+            "rep": 4,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 7
+          },
+          {
+            "pose": 6,
+            "rep": 5,
+            "tag": "ближе5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 24
+          },
+          {
+            "pose": 7,
+            "rep": 1,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 67
+          },
+          {
+            "pose": 7,
+            "rep": 2,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 0,
+            "best_lift_ticks": 2
+          },
+          {
+            "pose": 7,
+            "rep": 3,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 279
+          },
+          {
+            "pose": 7,
+            "rep": 4,
+            "tag": "дальше5см",
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "SR": 0,
+            "best_lift_ticks": 0
+          },
+          {
+            "pose": 7,
+            "rep": 5,
+            "tag": "дальше5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 313
+          },
+          {
+            "pose": 8,
+            "rep": 1,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 111
+          },
+          {
+            "pose": 8,
+            "rep": 2,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 145
+          },
+          {
+            "pose": 8,
+            "rep": 3,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 154
+          },
+          {
+            "pose": 8,
+            "rep": 4,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 34
+          },
+          {
+            "pose": 8,
+            "rep": 5,
+            "tag": "вбок-5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 115
+          },
+          {
+            "pose": 9,
+            "rep": 1,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 17
+          },
+          {
+            "pose": 9,
+            "rep": 2,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 56
+          },
+          {
+            "pose": 9,
+            "rep": 3,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 19
+          },
+          {
+            "pose": 9,
+            "rep": 4,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 77
+          },
+          {
+            "pose": 9,
+            "rep": 5,
+            "tag": "вбок+5см",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 119
+          },
+          {
+            "pose": 10,
+            "rep": 1,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 125
+          },
+          {
+            "pose": 10,
+            "rep": 2,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 35
+          },
+          {
+            "pose": 10,
+            "rep": 3,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 59
+          },
+          {
+            "pose": 10,
+            "rep": 4,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 147
+          },
+          {
+            "pose": 10,
+            "rep": 5,
+            "tag": "угол-20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 122
+          },
+          {
+            "pose": 11,
+            "rep": 1,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 79
+          },
+          {
+            "pose": 11,
+            "rep": 2,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 172
+          },
+          {
+            "pose": 11,
+            "rep": 3,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 77
+          },
+          {
+            "pose": 11,
+            "rep": 4,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 121
+          },
+          {
+            "pose": 11,
+            "rep": 5,
+            "tag": "угол+20+сдвиг",
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "SR": 1,
+            "best_lift_ticks": 119
+          }
+        ],
+        "paired_with_previous": {
+          "index": 1500,
+          "metrics": {
+            "R": {
+              "before": 55,
+              "after": 54,
+              "retained": 54,
+              "gained": 0,
+              "lost": 1
+            },
+            "G": {
+              "before": 53,
+              "after": 54,
+              "retained": 52,
+              "gained": 2,
+              "lost": 1
+            },
+            "L": {
+              "before": 51,
+              "after": 53,
+              "retained": 49,
+              "gained": 4,
+              "lost": 2
+            },
+            "SR": {
+              "before": 48,
+              "after": 48,
+              "retained": 43,
+              "gained": 5,
+              "lost": 5
+            }
+          }
+        },
+        "hold_trace_sha256": "842001b16c8b5a7e7059c7cefc4e2566d0bc16e9574be99fe1e95f00a3530b7b",
+        "reward_audit": {
+          "grasp_contacts": {
+            "clear": {
+              "ticks": 9452,
+              "attempts": 55,
+              "attempts_10_consecutive": 53
+            },
+            "clear_thumb_plus_two": {
+              "ticks": 9214,
+              "attempts": 54,
+              "attempts_10_consecutive": 53
+            },
+            "clear_valid_grasp": {
+              "ticks": 8481,
+              "attempts": 52,
+              "attempts_10_consecutive": 49
+            }
+          },
+          "geometry": {
+            "span_threshold_m": 0.04,
+            "eligible_ticks": 9214,
+            "same_side_both_paths": 733,
+            "opposite_but_insufficient_aperture": 0,
+            "confirmed": 8481
+          },
+          "rewards": {
+            "approach_new_minimum": true,
+            "positive_approach_ticks_without_new_minimum": 0,
+            "approach_reward_from_revisits": 0.0,
+            "median_approach_return": 28.043567657470703,
+            "top_by_total_reward": {
+              "n": 10,
+              "held_10": 10,
+              "no_qualified_lift": 0
+            },
+            "five_finger_reward": {
+              "sum": 10903.5,
+              "sum_without_shelf_clearance_or_height": 1603.5
+            }
+          },
+          "tape_sha256": "61c6f31b319559a7a3a160c5ac87d0e8bd6aca2e846aae5919142bab174f48ae",
+          "counts_2cm": {
+            "L": 52,
+            "SR": 49
+          },
+          "checkpoint_sha256": "46951cd68ba18ca09a87f59872a1f4c103f55b8ac4934e0e65549246d7a2189f",
+          "initial_sha256": "f7c62e0e65020b364d9b27c5bfc2e33b471bc6a4829cf420637f45e1dc41a1b4",
+          "layout_sha256": "b339220e9ac79aefbd6d0bae0165d19a96a37987f0e4744c3d2e62a68712ddf1",
+          "sample": "paired_repeat",
+          "paired_with_primary": {
+            "R": {
+              "before": 54,
+              "after": 54,
+              "retained": 54,
+              "gained": 0,
+              "lost": 0
+            },
+            "G": {
+              "before": 54,
+              "after": 54,
+              "retained": 54,
+              "gained": 0,
+              "lost": 0
+            },
+            "L": {
+              "before": 53,
+              "after": 52,
+              "retained": 52,
+              "gained": 0,
+              "lost": 1
+            },
+            "SR": {
+              "before": 48,
+              "after": 49,
+              "retained": 46,
+              "gained": 3,
+              "lost": 2
+            }
+          },
+          "repeat_attempts": [
+            {
+              "pose": 1,
+              "rep": 1,
+              "tag": "прямо",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 52
+            },
+            {
+              "pose": 1,
+              "rep": 2,
+              "tag": "прямо",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 66
+            },
+            {
+              "pose": 1,
+              "rep": 3,
+              "tag": "прямо",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 62
+            },
+            {
+              "pose": 1,
+              "rep": 4,
+              "tag": "прямо",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 111
+            },
+            {
+              "pose": 1,
+              "rep": 5,
+              "tag": "прямо",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 113
+            },
+            {
+              "pose": 2,
+              "rep": 1,
+              "tag": "угол-30",
+              "R": 1,
+              "G": 1,
+              "L": 0,
+              "SR": 0,
+              "best_lift_ticks": 0
+            },
+            {
+              "pose": 2,
+              "rep": 2,
+              "tag": "угол-30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 0,
+              "best_lift_ticks": 2
+            },
+            {
+              "pose": 2,
+              "rep": 3,
+              "tag": "угол-30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 33
+            },
+            {
+              "pose": 2,
+              "rep": 4,
+              "tag": "угол-30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 19
+            },
+            {
+              "pose": 2,
+              "rep": 5,
+              "tag": "угол-30",
+              "R": 1,
+              "G": 1,
+              "L": 0,
+              "SR": 0,
+              "best_lift_ticks": 0
+            },
+            {
+              "pose": 3,
+              "rep": 1,
+              "tag": "угол-15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 35
+            },
+            {
+              "pose": 3,
+              "rep": 2,
+              "tag": "угол-15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 22
+            },
+            {
+              "pose": 3,
+              "rep": 3,
+              "tag": "угол-15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 26
+            },
+            {
+              "pose": 3,
+              "rep": 4,
+              "tag": "угол-15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 22
+            },
+            {
+              "pose": 3,
+              "rep": 5,
+              "tag": "угол-15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 26
+            },
+            {
+              "pose": 4,
+              "rep": 1,
+              "tag": "угол+15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 241
+            },
+            {
+              "pose": 4,
+              "rep": 2,
+              "tag": "угол+15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 140
+            },
+            {
+              "pose": 4,
+              "rep": 3,
+              "tag": "угол+15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 110
+            },
+            {
+              "pose": 4,
+              "rep": 4,
+              "tag": "угол+15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 119
+            },
+            {
+              "pose": 4,
+              "rep": 5,
+              "tag": "угол+15",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 192
+            },
+            {
+              "pose": 5,
+              "rep": 1,
+              "tag": "угол+30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 260
+            },
+            {
+              "pose": 5,
+              "rep": 2,
+              "tag": "угол+30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 96
+            },
+            {
+              "pose": 5,
+              "rep": 3,
+              "tag": "угол+30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 107
+            },
+            {
+              "pose": 5,
+              "rep": 4,
+              "tag": "угол+30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 102
+            },
+            {
+              "pose": 5,
+              "rep": 5,
+              "tag": "угол+30",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 165
+            },
+            {
+              "pose": 6,
+              "rep": 1,
+              "tag": "ближе5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 23
+            },
+            {
+              "pose": 6,
+              "rep": 2,
+              "tag": "ближе5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 15
+            },
+            {
+              "pose": 6,
+              "rep": 3,
+              "tag": "ближе5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 0,
+              "best_lift_ticks": 2
+            },
+            {
+              "pose": 6,
+              "rep": 4,
+              "tag": "ближе5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 66
+            },
+            {
+              "pose": 6,
+              "rep": 5,
+              "tag": "ближе5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 34
+            },
+            {
+              "pose": 7,
+              "rep": 1,
+              "tag": "дальше5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 300
+            },
+            {
+              "pose": 7,
+              "rep": 2,
+              "tag": "дальше5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 0,
+              "best_lift_ticks": 2
+            },
+            {
+              "pose": 7,
+              "rep": 3,
+              "tag": "дальше5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 279
+            },
+            {
+              "pose": 7,
+              "rep": 4,
+              "tag": "дальше5см",
+              "R": 0,
+              "G": 0,
+              "L": 0,
+              "SR": 0,
+              "best_lift_ticks": 0
+            },
+            {
+              "pose": 7,
+              "rep": 5,
+              "tag": "дальше5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 313
+            },
+            {
+              "pose": 8,
+              "rep": 1,
+              "tag": "вбок-5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 111
+            },
+            {
+              "pose": 8,
+              "rep": 2,
+              "tag": "вбок-5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 145
+            },
+            {
+              "pose": 8,
+              "rep": 3,
+              "tag": "вбок-5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 154
+            },
+            {
+              "pose": 8,
+              "rep": 4,
+              "tag": "вбок-5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 40
+            },
+            {
+              "pose": 8,
+              "rep": 5,
+              "tag": "вбок-5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 35
+            },
+            {
+              "pose": 9,
+              "rep": 1,
+              "tag": "вбок+5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 146
+            },
+            {
+              "pose": 9,
+              "rep": 2,
+              "tag": "вбок+5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 258
+            },
+            {
+              "pose": 9,
+              "rep": 3,
+              "tag": "вбок+5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 40
+            },
+            {
+              "pose": 9,
+              "rep": 4,
+              "tag": "вбок+5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 107
+            },
+            {
+              "pose": 9,
+              "rep": 5,
+              "tag": "вбок+5см",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 142
+            },
+            {
+              "pose": 10,
+              "rep": 1,
+              "tag": "угол-20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 177
+            },
+            {
+              "pose": 10,
+              "rep": 2,
+              "tag": "угол-20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 146
+            },
+            {
+              "pose": 10,
+              "rep": 3,
+              "tag": "угол-20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 86
+            },
+            {
+              "pose": 10,
+              "rep": 4,
+              "tag": "угол-20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 31
+            },
+            {
+              "pose": 10,
+              "rep": 5,
+              "tag": "угол-20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 116
+            },
+            {
+              "pose": 11,
+              "rep": 1,
+              "tag": "угол+20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 132
+            },
+            {
+              "pose": 11,
+              "rep": 2,
+              "tag": "угол+20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 193
+            },
+            {
+              "pose": 11,
+              "rep": 3,
+              "tag": "угол+20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 47
+            },
+            {
+              "pose": 11,
+              "rep": 4,
+              "tag": "угол+20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 116
+            },
+            {
+              "pose": 11,
+              "rep": 5,
+              "tag": "угол+20+сдвиг",
+              "R": 1,
+              "G": 1,
+              "L": 1,
+              "SR": 1,
+              "best_lift_ticks": 143
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
