@@ -202,6 +202,7 @@ def main():
     hold = torch.zeros_like(steps)
     best = torch.zeros_like(steps)
     trace = []
+    hold_fields = ("active", "valid_grasp", "in_air", "height")
     with torch.inference_mode():
         for _ in range(args_cli.max_steps):
             obs, _, dones, _ = wrapped.step(policy(obs.to(args_cli.device)))
@@ -215,22 +216,27 @@ def main():
                 reach = audit["surface_min"] <= 0.02
             else:
                 reach = env._aps_reach
+                trace.append(torch.stack((active, g["valid_grasp"], g["in_air"], env._gate_num["lift_eff"]), dim=1))
             total |= active[:,None] & torch.stack([reach,g['valid_grasp'],lift,hold>=10],dim=-1)
             steps+=active
             active &= ~dones.flatten().bool()
             if not active.any():break
-    if trace:
-        np.savez_compressed(out / "reward_trace.npz", fields=["active", *audit],
-                            trace=torch.stack(trace).cpu().numpy(), approach_coeff=float(cfg.rew_approach),
-                            approach_new_minimum=bool(cfg.approach_new_minimum))
+    checkpoint_hash = hashlib.sha256(ckpt.read_bytes()).hexdigest()
+    initial_hash = hashlib.sha256((out / "initial.npz").read_bytes()).hexdigest()
+    tape = dict(trace=torch.stack(trace).cpu().numpy(), original_height_m=float(cfg.success_lift_lo),
+                checkpoint_sha256=checkpoint_hash, initial_sha256=initial_hash)
+    if args_cli.reward_trace:
+        np.savez_compressed(out / "reward_trace.npz", fields=["active", *audit], **tape,
+                            approach_coeff=float(cfg.rew_approach), approach_new_minimum=bool(cfg.approach_new_minimum))
+    else:
+        np.savez_compressed(out / "hold_trace.npz", fields=hold_fields, **tape)
     rows=[]
     for i,values in enumerate(total.cpu().tolist()):
         pose=i//repeats
         rows.append(dict(pose=pose+1,rep=i%repeats+1,tag=SWEEP[pose][3],
                          steps=int(steps[i]),best_lift_ticks=int(best[i]),**dict(zip(('R','G','L','SRw'),map(int,values)))))
     result=dict(product=args_cli.object,checkpoint=str(ckpt),
-                checkpoint_sha256=hashlib.sha256(ckpt.read_bytes()).hexdigest(),
-                layout_sha256=env.layout_hash,initial_sha256=hashlib.sha256((out/'initial.npz').read_bytes()).hexdigest(),
+                checkpoint_sha256=checkpoint_hash, layout_sha256=env.layout_hash,initial_sha256=initial_hash,
                 rows=rows)
     tmp=out/'results.partial';tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2));tmp.replace(out/'results.json')
     print('SCORED',args_cli.object,total.sum(dim=0).tolist(),flush=True)
