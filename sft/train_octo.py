@@ -36,9 +36,16 @@ def main(args):
             raise ValueError(f"Different initialization from existing runtime: {link}")
         if not link.exists():
             link.symlink_to(source)
-    for path in (ROOT / "octo").iterdir():
-        if path.suffix in {".json", ".py"}:
-            shutil.copyfile(path, runtime / path.name)
+    code = ROOT / "octo"
+    for path in code.glob("*.py"):
+        shutil.copyfile(path, runtime / path.name)
+    references = ("g1_model_config.json", "g1_accelerator_cpu.json")
+    supplied = [name for name in references if (args.initialization / name).is_file()]
+    if supplied and tuple(supplied) != references:
+        raise ValueError("Supply both matching Octo reference JSON files")
+    reference_dir = args.initialization if supplied else code
+    for name in references:
+        shutil.copyfile(reference_dir / name, runtime / name)
     shutil.copyfile(ROOT / "components/octo_input.py", runtime / "octo_matched_input.py")
     normalizer = snapshot(work, view)
     (work / "normalizer_receipt.json").write_text(json.dumps(normalizer))

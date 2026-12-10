@@ -10,8 +10,9 @@ from flax.traverse_util import unflatten_dict
 
 parser = argparse.ArgumentParser()
 parser.add_argument('device', choices=['cpu', 'gpu'])
+parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parent)
 args = parser.parse_args()
-root = Path(__file__).resolve().parent
+root = args.root.resolve()
 assert jax.devices()[0].platform == args.device
 # Octo 1.5 uses two historical public JAX names.
 if not hasattr(jax.random, 'KeyArray'):
