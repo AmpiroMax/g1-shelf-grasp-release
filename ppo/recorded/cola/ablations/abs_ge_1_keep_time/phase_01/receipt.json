@@ -1,0 +1,23 @@
+{
+  "run": "20261209_210412_C1_cola_ablate_zero_20261209_abs_ge_1_keep_time",
+  "source_variant": "capped",
+  "training_source_variant": "base",
+  "resume_index": null,
+  "final_index": 999,
+  "experiment_sha256": "65663383fde9d862f2bd5f1a78acfa187870113d6136dd588d1ed6a9a32b1c53",
+  "scene_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+  "pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+  "anchor_sha256": "14ecdad8d22eac086527638e7fda363d5f58ef0889d6c25d5647221b95295eee",
+  "reward_source_sha256": "8aac72f639fb043afe7c7e6887e803a528db7ff02fee28e24c2e49da09edbd99",
+  "training_source_sha256": "5a309634588c7da37e1c3ce2c52482ef713138dbfd82719cfa34e592a07747a0",
+  "weights_sha256": "33957762fceb736cc02b73b0a1048da3360b51800074bda26de049aee9dce3ea",
+  "trials": 55,
+  "counts": {
+    "R": 9,
+    "G": 0,
+    "L": 0,
+    "hold10": 0,
+    "clean_hold10": 0,
+    "neighbor_violation": 10
+  }
+}

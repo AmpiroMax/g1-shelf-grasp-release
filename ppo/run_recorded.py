@@ -19,16 +19,21 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def launch(sku):
+def launch(sku, *, ablations=()):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=lambda value: Path(value).resolve(), required=True)
     parser.add_argument("--parent", type=lambda value: Path(value).resolve())
     parser.add_argument("--phase-from", type=int, default=1)
     parser.add_argument("--phase-through", type=int)
     parser.add_argument("--dry-run", action="store_true")
+    if ablations:
+        parser.add_argument("--ablation", choices=ablations, help="Run a recorded reward ablation from scratch")
     args = parser.parse_args()
     root = ROOT / "recorded"
-    phases = list(sorted((root / sku).glob("phase_*")))
+    recipe = root / sku
+    if ablation := getattr(args, "ablation", None):
+        recipe = recipe / "ablations" / ablation
+    phases = sorted(recipe.glob("phase_*"))
     stop = args.phase_through or len(phases)
     if not 1 <= args.phase_from <= stop <= len(phases):
         parser.error("Choose an existing, non-empty phase range")
@@ -52,9 +57,15 @@ def launch(sku):
         expected_digest = receipt.get("reward_source_sha256", exp.get("reward_source_sha256", digest))
         if digest != expected_digest:
             raise RuntimeError(f"Reward source checksum mismatch: {phase}")
+        trainer = sources / f"{receipt.get('training_source_variant', variant)}_train_scene.py"
+        with trainer.open("rb") as stream:
+            trainer_digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        if trainer_digest != receipt.get("training_source_sha256", trainer_digest):
+            raise RuntimeError(f"Training source checksum mismatch: {phase}")
         command = stage_command(sku, phase, runtime, exp, receipt, parent)
         if args.dry_run:
-            print(json.dumps({"phase": phase.name, "command": command, "reward_source_sha256": digest}))
+            print(json.dumps({"phase": phase.name, "command": command, "reward_source_sha256": digest,
+                              "training_source_sha256": trainer_digest}))
             parent = runtime / f"model_{receipt['final_index']}.pt"
             continue
         if parent is not None and not parent.is_file():
@@ -63,7 +74,7 @@ def launch(sku):
         for path in (ROOT / "runtime").glob("*.py"):
             shutil.copyfile(path, runtime / path.name)
         shutil.copyfile(original, runtime / "scene_env.py")
-        shutil.copyfile(sources / f"{variant}_train_scene.py", runtime / "train_scene.py")
+        shutil.copyfile(trainer, runtime / "train_scene.py")
         env = dict(os.environ, PHYSICS_RECEIPT=str(runtime.parent / "physics.json"))
         with (runtime.parent / "train.log").open("x") as log:
             print(json.dumps(command), file=log, flush=True)

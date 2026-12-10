@@ -30,6 +30,30 @@ export RBM_ROOT="$PWD/assets/local/robobench"
 
 Первые фазы Coca-Cola и Nutella прошли по одному проверочному обновлению в 64 средах на отделённых ассетах. Coca-Cola стартовала со случайных весов, Nutella загрузила полный `model_511.pt`. Оба запуска сохранили чекпоинты и замеры физических параметров.
 
+### Отключение слагаемых награды
+
+Два запуска Coca-Cola из статьи доступны через `--ablation`. Оба начинают со случайных весов при seed 42, используют 1 024 среды по 24 такта и завершаются чекпоинтом `model_999.pt` после 1 000 обновлений. `common_only` оставляет 16 общих слагаемых. `abs_ge_1_keep_time` оставляет 13 слагаемых с порогом модуля 1 и сохранённым штрафом за время. В рецептах записаны исходные коэффициенты, SHA-256 исходника наград, тренера и измеренных весов.
+
+```sh
+python ppo/train_cola.py --ablation common_only --output runs/cola-common
+python ppo/train_cola.py --ablation abs_ge_1_keep_time --output runs/cola-threshold
+```
+
+Для остальных пяти товаров те же два правила заданы в `ppo/runtime/plan.json`. Команда запускает оба варианта для перечисленных товаров. Выберите хост и физическую GPU перед запуском. На Боре действуют ограничения из раздела о среде PPO.
+
+```sh
+python ppo/runtime/run_night.py descartes --slots 1 --admit-free-mib 16000 nutella barilla milk oreo havregryn
+```
+
+Режим `--ablation` печатает путь к готовым весам. Для их оценки задайте `PHYSICS_RECEIPT` и `--out` внутри одного свежего каталога. Скрипт прочитает сохранённый `experiment.json` рядом с чекпоинтом и выполнит оценку на 55 стартах с порогом подъёма 2 см.
+
+```sh
+mkdir -p runs/cola-common/evaluation
+PHYSICS_RECEIPT="$PWD/runs/cola-common/evaluation/physics.json" \
+  python ppo/runtime/evaluate_final_no_grad.py --headless --device cuda:0 --object cola \
+    --checkpoint /path/to/cola-common/model_999.pt --out runs/cola-common/evaluation
+```
+
 ### Исходная полка сентября
 
 Фазы Barilla, молока и HavreGryn перенесены из сохранённых `experiment.json`. В `ppo/native/recipes` для каждой фазы сохранены сцена, стартовая поза руки, якорь и полный список переопределений. SHA-256 исходных файлов указаны в `receipt.json`. Все три политики используют LSTM из двух слоёв по 384 единицы и горизонт 96 тактов.
