@@ -25,6 +25,10 @@ tar -xf dataset/shards/oreo-crowded.tar -C dataset
 
 ![Поэтапные результаты до и после дообучения на плотной полке](docs/media/dense-finetuning.png)
 
+Динамика PPO на полке с тремя соседями измерена на 55 стартах для каждого чекпоинта. В выгрузке есть фактические номера обновлений, SHA-256 весов и счётчики по каждой позе. [Данные замеров](docs/ppo-milestones.json)
+
+![Удержания по контрольным точкам PPO для шести товаров](docs/media/ppo-milestones.png)
+
 ## Демонстрации
 
 | Coca-Cola | Nutella | Oreo |

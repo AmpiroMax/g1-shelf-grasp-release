@@ -1,4 +1,4 @@
-"""Use the live two-phase Oreo queue to score saved indices 1500 and 2000."""
+"""Score checkpoints from the live Oreo queue or its Barilla parent recovery."""
 
 import argparse
 import importlib.util
@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import subprocess
 import time
+import zipfile
 
 
 def load_queue(root):
@@ -15,28 +16,36 @@ def load_queue(root):
     return queue
 
 
-def main(root, pid):
+def main(root, pid, *, parent_only=False):
     queue = load_queue(root)
-    checkpoints = {1500: "soft", 2000: "strict"}
+    if parent_only:
+        checkpoints = {500: ("barilla_recovery_500", "logs/scene437/*_barilla_rebuilt_to_1000",
+                             queue.BARILLA_RUN, "barilla")}
+    else:
+        checkpoints = {
+            index: (f"oreo_milestone_{index}", f"runtime/logs/scene437/*_oreo_approach_fix_{phase}",
+                    queue.OREO_STRICT_RUN, "oreo")
+            for index, phase in ((1500, "soft"), (2000, "strict"))
+        }
     while checkpoints:
-        for index, phase in list(checkpoints.items()):
-            label = f"oreo_milestone_{index}"
+        for index, (label, run_glob, recipe, product) in list(checkpoints.items()):
             result = root / label / "results.json"
             if result.is_file():
                 del checkpoints[index]
                 continue
-            matches = list(
-                (root / "runtime/logs/scene437").glob(f"*_oreo_approach_fix_{phase}/model_{index}.pt")
-            )
+            matches = list(root.glob(f"{run_glob}/model_{index}.pt"))
             if not matches:
                 continue
             (checkpoint,) = matches
             size = checkpoint.stat().st_size
             time.sleep(2)
-            if not size or checkpoint.stat().st_size != size:
+            if not size or checkpoint.stat().st_size != size or not zipfile.is_zipfile(checkpoint):
                 continue
-            scores = queue.evaluate(label, checkpoint, queue.OREO_STRICT_RUN, "oreo")
-            print(json.dumps({"checkpoint_index": index, "counts": scores, "trials": 55}), flush=True)
+            scores = queue.evaluate(label, checkpoint, recipe, product)
+            receipt = json.loads(result.read_text())
+            print(json.dumps({"product": product, "checkpoint_index": index,
+                              "checkpoint_sha256": receipt["checkpoint_sha256"],
+                              "counts": scores, "trials": 55}), flush=True)
             del checkpoints[index]
         if not checkpoints:
             return
@@ -52,5 +61,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("pid", type=int)
+    parser.add_argument("--parent-only", action="store_true", help="Score recovery index 500 on Barilla.")
     args = parser.parse_args()
-    main(args.root.resolve(), args.pid)
+    main(args.root.resolve(), args.pid, parent_only=args.parent_only)

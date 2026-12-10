@@ -62,6 +62,21 @@ python ppo/train_oreo.py train --checkpoint /path/to/Barilla/model_1000.pt --out
 
 Метрики промежуточного чекпоинта воспроизводятся на 11 позах корпуса и 5 стартах руки на позу. Оценка сохраняет SHA-256 весов и счётчики R, G, L, hold10 и удержания без нарушений допуска соседей.
 
+### Выгрузка контрольных точек PPO
+
+`ppo/export_milestones.py` читает завершённые замеры трёхсоседней серии и проверяет контрольные суммы весов и записей по 11 позам. Для каждого чекпоинта он сверяет 55 попыток, счётчики метрик и фактическую физику. Во всех выгруженных замерах коэффициент трения равен 3 у робота, полки, цели и трёх соседей, масса каждого товара равна 200 г. Порог подъёма для удержания составляет 2 см.
+
+Передайте каталог продукта с промежуточными `requested_*/result.json` через `--milestones`. Для итоговой оценки ветки на 2 000 обновлений передайте `--final` с путём до `result.json`. Объедините выгруженные массивы в поле `evaluations` файла снимка. График строится по `actual_updates`.
+
+```sh
+python ppo/export_milestones.py --milestones cola /path/to/recorded_milestones/cola > cola.json
+python ppo/export_milestones.py --final barilla /path/to/results/barilla/result.json > barilla.json
+jq -s '{evaluations: add}' cola.json barilla.json > snapshot.json
+python ppo/plot_milestones.py snapshot.json ppo-milestones.png
+```
+
+При восстановлении родительского чекпоинта Barilla в очереди Oreo опция `watch_oreo_milestones.py --parent-only` ждёт индекс 500 и измеряет его на Barilla. Основная очередь оценивает `model_1000.pt` на Barilla и Oreo перед первой фазой.
+
 ## SFT
 
 Распакуйте требуемые шарды из `dataset/shards`. Тренеры принимают пути к исходным весам и установкам моделей. Варианты `crowded`, `loose` и `single` содержат по 3 000 эпизодов, `crowded_single` — 6 000, `mix` — 9 000.

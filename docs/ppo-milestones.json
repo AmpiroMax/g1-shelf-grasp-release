@@ -1,0 +1,5705 @@
+{
+  "exported_at": "2026-12-10T14:14:26+03:00",
+  "evaluations": [
+    {
+      "product": "barilla",
+      "requested_updates": 500,
+      "actual_updates": 513,
+      "checkpoint_index": 512,
+      "parent_index": -1,
+      "checkpoint_sha256": "ccc576c41c33201190510b680965f1d29825f794c9e765bd6177e4c40d44dfca",
+      "trials": 55,
+      "counts": {
+        "R": 53,
+        "G": 0,
+        "L": 0,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 35
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "d8c6a5ba4f197201002ba87b687be8073e9fcddc73d2d3446b525e84120209da",
+        "settled_sha256": "538a9c7597bc365a059b62f0e49eac5d7843f1af81689863f29811e1d17ab173",
+        "start_pose_sha256": "975fc2c4ea3845150d5a544e6edf17804e506fa3aaec5630a369b51543839d74",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "80106647cef4c27c6a3ca64a41e99fbdcb430504384c92e4168786145de5f49a"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "888cce294d15b398d273d91321d975ba84ffb0344098e97aacb3084613fc92b3"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "62214f9f6fe6fdf9df21916a2d0e0e1f55105f78cbb5c24c73b4bd300825c4e6"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "4e17b125166663cb1226c4074541989fa7dc8c8fccd719c4d60bab4f731ac6ec"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "5d6cd50d6aa201c14b11bf78ef3eb0fe89834770d126673d8354e2201c8b8bbd"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "c4fd49c0c73fc47d7a1b469d335db5a3aa18644f70f4c1700cb083fa671e6e93"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 3,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "7b21146c8209564795f7950f14028cb0875a668881334858fa3e09c373e8d9f7"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "790a8afa5201cb6979c1803176da523e0f29a216f01e5f64c0b61e9f62bf1603"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "10f64cdf81d40b569a157a639885c6abba28b4e23493d536e25eeaf6103aaf8d"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "9da341340edc98b74f9ac363ebd13747bca0ad41f0b323e56df54baeabf7ec26"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "e8995f2e637893774075e2bea9dc82c69eb861237afb6fcad3ea565301683e45"
+        }
+      ]
+    },
+    {
+      "product": "barilla",
+      "requested_updates": 1000,
+      "actual_updates": 1025,
+      "checkpoint_index": 1024,
+      "parent_index": -1,
+      "checkpoint_sha256": "a7e68633687452c7ae914f00daac6cffcf43a0e07081e6a4c90b556b0a3f3fbe",
+      "trials": 55,
+      "counts": {
+        "R": 52,
+        "G": 28,
+        "L": 28,
+        "hold10": 24,
+        "clean_hold10": 11,
+        "neighbor_violation": 43
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "d8c6a5ba4f197201002ba87b687be8073e9fcddc73d2d3446b525e84120209da",
+        "settled_sha256": "538a9c7597bc365a059b62f0e49eac5d7843f1af81689863f29811e1d17ab173",
+        "start_pose_sha256": "975fc2c4ea3845150d5a544e6edf17804e506fa3aaec5630a369b51543839d74",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "64e3a9d09aafb133f4dc3a57b473964a2a4121a76ae3271e4257dd442ee3391f"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "a854e23d3591c77c4a0c2a776e08c51e2ba519a271f4741b0f0ca1854f38a5cd"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "c9879a33284dde4b70397b1ac6c02250a738a302693a2216f5697365bbdafd7f"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 4,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "4ddf531c98b261ffa133401e6331bfbcad9b493e2078e23ecb4a6f9d0cee45d5"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "1fc1bf893865720c4e2345dfb94f733b1f80f067b8b90f2c2a9b55daaca88bbd"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "ecfaf6474556efac0f8f368f4fd262ec8dc984b97b70da5b4e44b7199b4472c4"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 3,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "ecfa3d063142a62f428f233ab811041404986064243c589fbd4c760a6e9255a6"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "e59c2f5fe9cbe1f240f1cc0ce27d268eb2566123dc7a68e6633f8d440f9ce941"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "a2cd625e38325009080f0c6c504c001c17f643fb93953a866ae14039911b859c"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "4562a3e2dd517c6ab3885c61646c80dd835e41c85344c1ff05444b2bca58cbe0"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "c48d0bc373f3781928151a7ff49298420c4c7e78ea0a246e6b2d213325639fb6"
+        }
+      ]
+    },
+    {
+      "product": "barilla",
+      "requested_updates": 1500,
+      "actual_updates": 1537,
+      "checkpoint_index": 1536,
+      "parent_index": -1,
+      "checkpoint_sha256": "33a3e029d4fb98ebdfb08129351fb791f0a9e9236828e9a4c167031d84d85ab1",
+      "trials": 55,
+      "counts": {
+        "R": 54,
+        "G": 41,
+        "L": 38,
+        "hold10": 37,
+        "clean_hold10": 17,
+        "neighbor_violation": 36
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "d8c6a5ba4f197201002ba87b687be8073e9fcddc73d2d3446b525e84120209da",
+        "settled_sha256": "538a9c7597bc365a059b62f0e49eac5d7843f1af81689863f29811e1d17ab173",
+        "start_pose_sha256": "975fc2c4ea3845150d5a544e6edf17804e506fa3aaec5630a369b51543839d74",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "386c1968f71bbe34a525380e7a92ad575b6f79f610090b25d64ea45e1583c9d8"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "73592c648ec6a287b6d856e1cac31ba8623504538cb68ced2ea3fd983e71ca9a"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 2,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "d98664fda38e7772aadf1afa45be96a132663bfd8bb2c76ef7592520e61fa743"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "0ebb038b36988e6159e003973fd3c095edccc74c0a7dc61ab762f199d3994b1d"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "6c67e037a5a1f0a7973ffe844abffd040776d2705eeaba011c6d4a4ac470ee50"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 4,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "1e41650a16b1f3cbc72574a7b06ef6f96903443e1a2d55c5cb7d8ab988dc3bf3"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 5,
+            "G": 2,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "c0fa664135667a24ee8b63482ede2e2a3aa1fc70a5ab3400e7819ef06d50dfc6"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "0c84fa66ed99a458101d93066e71b413709f8d95b58f49a724a7089c7d71a5c0"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "7b3c81d8bea84d2624d3c9747721875d9a601d50ffad2d95121277ed0b707103"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "9304d823cdc950e21b2bd51e1b12cbc11b2b79243f22c49e621161969f09e3f3"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "8db75dd7e15357c3317fd9b8c7638d36208dfc425902658b722f5a7c48aa1c10"
+        }
+      ]
+    },
+    {
+      "product": "barilla",
+      "requested_updates": 2000,
+      "actual_updates": 2000,
+      "checkpoint_index": 1999,
+      "parent_index": -1,
+      "checkpoint_sha256": "283cf7b6b716685a3bd1c38d55a6dd430d236123e7754a2ae8457423251d46be",
+      "trials": 55,
+      "counts": {
+        "R": 52,
+        "G": 42,
+        "L": 38,
+        "hold10": 35,
+        "clean_hold10": 22,
+        "neighbor_violation": 28
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "d8c6a5ba4f197201002ba87b687be8073e9fcddc73d2d3446b525e84120209da",
+        "settled_sha256": "538a9c7597bc365a059b62f0e49eac5d7843f1af81689863f29811e1d17ab173",
+        "start_pose_sha256": "975fc2c4ea3845150d5a544e6edf17804e506fa3aaec5630a369b51543839d74",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "fa00c95e4a3dbc409b4e227c46228d177922171672b1aee0d1431998746eb70f"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "b62c1801eede46f9bc1fc3555c7e0573e0db302fdafc1e5af5a1c31fcfc35203"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "081c1965980863710d6aa579e72f1038ef822a23874b33909aa9a9192a8c4abf"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "e7921ccabbd63af178d6aa047458e974f50b8b446a64240d61c54f9e5b36b020"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 3,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "026ba79f4fabfbbaea67fadbae051d85beec6fbdeded3072afcb662b4b8bd675"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "cba5380fc44e1e60ba18282931997d9ab6765e8d18b117c19710722427d55f3d"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "aab0310166d851de01b7c6207406b120512c086869d86a922540b24093784791"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "5e3f7e4f69eba4b9b0428c575d007b7b6e6984eeb87a12d7186eea0bf03cf9ad"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "4d187d2b8f2bbc4c32a81be70e64b2585e1b66098c59b5ff79109d193f2a308a"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "b552e08b3e8e7732cde74059b03834b3a09d2c174373a724b37fea2cf6b024d9"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "3ee80de7c8ccc6e77681f68c6f659733c0fd28d9b2c7d70d7e542326a581efd9"
+        }
+      ]
+    },
+    {
+      "product": "cola",
+      "requested_updates": 500,
+      "actual_updates": 512,
+      "checkpoint_index": 511,
+      "parent_index": -1,
+      "checkpoint_sha256": "e8f54c230ad2408fe8eabccb416f6683214fab493f20873a0e5d4fcea5f946db",
+      "trials": 55,
+      "counts": {
+        "R": 40,
+        "G": 8,
+        "L": 3,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 46
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+        "settled_sha256": "f67c2a08e2bacc3bbd9709be71ba9b14f95cd0eec3d7b0336fce7924f9aba862",
+        "start_pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 2,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "0c907654e87feeca321b10e63f2ee2dac312d23e28c142a4627dab34ac885fad"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "a72ebe750715d52a20dc4cf4ea034db40ecc31316657f86ef4c32c4c89a505b7"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "af06054bf855298a3aee540814d14110f4461f531c3988fa4458ce74a6cc7588"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "3f80159b6ee39b75102db0b3c3fee8d85baabb9f4390e64d2fb5802226ab57ef"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 3,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "c5d44b9a71a945b4589413433d8558b208c94d341293a2b773b27bb6c5f05f34"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 3,
+            "G": 1,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "2259abf54f73a0e8397a8b90be3bc6fa3628b5334aeb04517287a0260c1cf6a8"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "3400bba33d51f2f23ba2d64b8e27bcb0a20e3a8e979b783a8f594e53ed401fbf"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "e8ce17f3a6e7d74be508bd2216a4dd37aad27f5fde4cf26ffeca513c965036e7"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 3,
+            "G": 3,
+            "L": 2,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "6381900bc12e153126ba8142586ad5a23ee712ccef0d62ebb92ed131e9bb3f5e"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "3995872026797880c7375041c33e851e2255f54ac2fe6093895e346034c757c9"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "5481bb7fc57083ad23a7c8afa9a14aced2b76a26b3b9f8ae6bb2e38e25d69b77"
+        }
+      ]
+    },
+    {
+      "product": "cola",
+      "requested_updates": 1000,
+      "actual_updates": 1024,
+      "checkpoint_index": 1023,
+      "parent_index": -1,
+      "checkpoint_sha256": "a09654b9e733d247ffa1580019abe0f023f6705d6db6a24ebe2bbda53c75ca8d",
+      "trials": 55,
+      "counts": {
+        "R": 31,
+        "G": 23,
+        "L": 22,
+        "hold10": 19,
+        "clean_hold10": 8,
+        "neighbor_violation": 23
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+        "settled_sha256": "f67c2a08e2bacc3bbd9709be71ba9b14f95cd0eec3d7b0336fce7924f9aba862",
+        "start_pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "908e50cf278bdbeb4834e770e1e733bd7d4d89275165c31eeb9b8080eb932d1d"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "045bfb6e508d8da5ced8b208746b133c1afb50925145f6efed1478617c174b44"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "69eb56c323d26a2a781b21d3f7cdf2b62649927c5f33edcbbdeef587940fad12"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "4032a87fc6ad51bfc0c65ab61e500488b7fb7e99e8cbec3d20b12fc937c12978"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 4,
+            "G": 2,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "3ad393e8e87932d3e1dab890366e26433a0df71cea66e5333b7f049125e517be"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5e2fe8ee2aaf438be59c318f6ef8642e1363d1849ecece57a1578e9210af3614"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 2,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "aa561a59b1ec7af4b0c1dead91149946e75d70376112bd529e0001bff4800ec7"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "1750cc8994f046e4acefbf10bbb9e1646d148b10da5f980dbcb0033634c1acdf"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "3f6ef174e19e0b5b8df54e37a4996b8ca250873b144ad216a3286513c326406e"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "262070ddc0c0ef3fd2edd1c7b86c7c6465147ee0320e30e105d8921ae493352d"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "4e750240124084982644d8886f9c82630ba4780249dce8f2f57836d9dbe49f94"
+        }
+      ]
+    },
+    {
+      "product": "cola",
+      "requested_updates": 1500,
+      "actual_updates": 1537,
+      "checkpoint_index": 1536,
+      "parent_index": -1,
+      "checkpoint_sha256": "0d93d53b6c5cda2ae009c70cc83dcf2fd440df029b5250cb2a970f20f4d48e10",
+      "trials": 55,
+      "counts": {
+        "R": 30,
+        "G": 23,
+        "L": 22,
+        "hold10": 22,
+        "clean_hold10": 20,
+        "neighbor_violation": 12
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+        "settled_sha256": "f67c2a08e2bacc3bbd9709be71ba9b14f95cd0eec3d7b0336fce7924f9aba862",
+        "start_pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "f9d73ad37ce0cc45ffe36bd9145c8d5d28ca0a00fa7f910698dba3c3bea5226b"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "c7b8df856b6a6bfee7415fe5f60073e8287c2aac8761df8e4cecea134694636f"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "920420b3afcc92974065c47ffb5ea682e0fc5da21b3b54fababbeec2be130891"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "83b4ed13f79e0c8de143ec9e5fac1459cf74bbfd8a9c10677f0f2cff030b664a"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 3,
+            "G": 2,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "ac2e3b7269a3c461573d249ce78b425bb5477465bf8355c2cb0b9858bafc2bc5"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "842332352cf2681eb3b1f21c3bd27e12dcd2e6b3b70fe7391c1be9725f67c2eb"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 2,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "a659f92cb82cd1a93131957691f67c143459127b5d1d98f2b6aa7977102dc871"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "e93ec00870b5a74638894311e63c230711952b0a59ea2cd05eab47b5cdf4cd78"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "7bc796252ddd4dcde1bcc93d1980f60f3d41e01db59d4b437c53f2d1d4705301"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "37c8560d2e67d5354478769067fe7de1f1e7b53dede7e89ee6cb1ebeab8fe42f"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "cfb1334ff4f8bbc8de1dc3f52560c85bb48776690c1c9369efd3f5fc878ec6d3"
+        }
+      ]
+    },
+    {
+      "product": "cola",
+      "requested_updates": 2000,
+      "actual_updates": 2024,
+      "checkpoint_index": 2023,
+      "parent_index": -1,
+      "checkpoint_sha256": "9db8af5721bb7686e9b250a46d5a4899b9c0f2100b3b268ffb951dc3183779b3",
+      "trials": 55,
+      "counts": {
+        "R": 47,
+        "G": 40,
+        "L": 39,
+        "hold10": 34,
+        "clean_hold10": 18,
+        "neighbor_violation": 30
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+        "settled_sha256": "f67c2a08e2bacc3bbd9709be71ba9b14f95cd0eec3d7b0336fce7924f9aba862",
+        "start_pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "72e813d5a3667c6588a2951256124c4df5e5e549d272df73f27bea3e106386d6"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "71f51e8fac0a973ee21c30ba68ce152788e7540b2a3d685fdaf9265b4dc9a89d"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "0b4a8c998aefcbeb59d92586449e3a70f6103c49af8ee62b6edcf061e869c2a5"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 2,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "3da7f8243b8acdb7ce8e039b7eaa159c4c717cd3f4c7d5b3e31f9cce20921ec1"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 4,
+            "G": 3,
+            "L": 3,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "cb05ec88c03ee0257b55716581492994ee2a53e630ffadc4ebcf530e3ac11a85"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "e16589b1006595cfe046081674055800bdf617d61a81d63464068e894fa40482"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 3,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "1026c49ccc55a1b3b34f37681f5a83bc507fc491454127bda6e35fabead8b933"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "1ed0e9560394385b2a796e2d3197b20dae8c5632f05c80be49bc55f788f31acb"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "30091ca60ead8edfe5cd1f8898d123315b7a58d17775d14b705d77cece56400e"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "98b0ae59e79908b14033c7416647aaf77c369afc8e3c6137f765d2b0740952d8"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "8f026ff60d9022c6a63e5debf9f2d11a67a7744feaf23c32c4adafcc2ca0b12e"
+        }
+      ]
+    },
+    {
+      "product": "cola",
+      "requested_updates": 2500,
+      "actual_updates": 2524,
+      "checkpoint_index": 2523,
+      "parent_index": -1,
+      "checkpoint_sha256": "a654f304535a18808f6f9326f61a9500815f09894828d2f0227ba1a3d97a0c5a",
+      "trials": 55,
+      "counts": {
+        "R": 48,
+        "G": 45,
+        "L": 33,
+        "hold10": 23,
+        "clean_hold10": 15,
+        "neighbor_violation": 35
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5d99ee6dd9e63202edde57f0cfbf1bea18df7c85df6ffc6781164defea81e74f",
+        "settled_sha256": "f67c2a08e2bacc3bbd9709be71ba9b14f95cd0eec3d7b0336fce7924f9aba862",
+        "start_pose_sha256": "3d48a169febd024ebee1664d8e5faf366971865d2be6d9afdc2577f407aebdc5",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "406b7a93a7ad448cc8886bb518b85de16cd3ec2825bb8c389de6bb1b74a751e0"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "cd6a540a1697e8cf10a65c9a687148c282aadfc784d615eadfaa357922a71220"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "8daaa0f42c7c61cf7490c9485a81cf695c261a936b1218bf5d478f4ded5ff4a7"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "4dbb99a730005ba4a587a0740fc896265ad11ca6fa806114384e43878fd9db67"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "b2aa0bc11443acd9196f280631be4da5bd8ce1c4553c64ff99152d5eebdf5bbf"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "46b0efc96a72125c5c332b0434d2b96b545d1f411797f3fcd5ed41fd063d728a"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 1,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "09a78d6bfa3a277e87a2722678466f953c3324eaf134dd77d0fef7d1528de175"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "65fcaafa418bfc51f55bf3f5c4f96f49eb9faaca9113ba149e30efc9b227a3e4"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "6cc03cd29b5e94c293f23f6579b7294ea607a1174ac7d56357baf1c1ae54d8f1"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "6e889dcc64bbfd1fb10bd7326330b9140d0042447db11af56b8c070212288404"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "31f82ec5bdd250ebbb61aea756303ee7eeaba59a009ac8c8cf235703c0ffea39"
+        }
+      ]
+    },
+    {
+      "product": "havregryn",
+      "requested_updates": 500,
+      "actual_updates": 513,
+      "checkpoint_index": 512,
+      "parent_index": -1,
+      "checkpoint_sha256": "095e0e6c3d610dcea410240714ec8ff01b075d2f4741f6bbe03db078c651a787",
+      "trials": 55,
+      "counts": {
+        "R": 53,
+        "G": 50,
+        "L": 23,
+        "hold10": 22,
+        "clean_hold10": 2,
+        "neighbor_violation": 39
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "720d31c658f6daaf1803d5cd9776cca0afe7c76c974b810cf6e43244e6999a9b",
+        "settled_sha256": "ff5a4f990b85d321ecb7b71fc0a46782482c107e69e14dde76c44a785456f9f6",
+        "start_pose_sha256": "bc23ce9d0ae50f45c63cb6e4b5a42670449c193fb5bb8278e12d4cb362a4f3b9",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "fae0561e834badc0b24ec027520018c5eb66f08caacd8d290d46b1238e015d5b"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 4,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "80a90824fefbf91ceb1a917c7d45d355f78addfc4bcbb0af066c451d4e4e6ce4"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "59b4073a1a4662ac45bf1d41633cd2f37bed72f2f13d08dd507b60872748c17c"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "4cb77b244164527b82e12045dc1caf521ce3e368ec834f8413b9fa60d34045ff"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "9db7911153b06a4d39229a9e8620c7db3c17fa52698bb60d79aa56d8bc26a4a0"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "e145e36619350af655c0ddbea4ce9abd145bde7a7eac12c571d8ea88ae3d8f86"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "2cbcff2ec327f34e48ada043d8bb547a45edcac9f0d27dc8901c5317c59cbe95"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 3,
+            "hold10": 2,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "574a85ba649bfd93a73b1f9f838642c8ea3cb4b1e92331f16d293dc928b47446"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "0386e77b383a1e2123fcb4a9f2ecedcb97fa5231f0fb77dda1fecb571a5c0d83"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "163377c3e3c05eacef5b649a7a426b92938d264e85f5ea5060c3c3aff87cbe72"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "17f28734ba06498e6b319e1e62ac22ec41d71b867595f00de9b1b6e12cdfb560"
+        }
+      ]
+    },
+    {
+      "product": "havregryn",
+      "requested_updates": 1000,
+      "actual_updates": 1025,
+      "checkpoint_index": 1024,
+      "parent_index": -1,
+      "checkpoint_sha256": "3c354a467bb2417127ee47ea468be366796af0eadcf0b5ba0c801f2f59c63bba",
+      "trials": 55,
+      "counts": {
+        "R": 54,
+        "G": 54,
+        "L": 53,
+        "hold10": 52,
+        "clean_hold10": 30,
+        "neighbor_violation": 25
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "720d31c658f6daaf1803d5cd9776cca0afe7c76c974b810cf6e43244e6999a9b",
+        "settled_sha256": "ff5a4f990b85d321ecb7b71fc0a46782482c107e69e14dde76c44a785456f9f6",
+        "start_pose_sha256": "bc23ce9d0ae50f45c63cb6e4b5a42670449c193fb5bb8278e12d4cb362a4f3b9",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "b0b7b8ef8c91d6717071440c5b447745945af3f94e1178052ee20f29140541f6"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "cfe992e3858d1e7a34d232833b941d825406685c2cedc86dd3f5f6da6a47f2da"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "f1652190698d55908dbc55abcdb28431a1f8a8d745e3b0a35b54ff462af590d6"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "19088889824118d11fce1a5bd55c74d22ddb9bf49bd8a15ab73f525602e08ea5"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "3f0a86216b040cc3f3786f9b36a7fff29be6a4c722c84dd5ea9afd7ac77eed82"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "2259061e458bb9d88ab16b255029b911db2551e7a6f5d8163fa63fc2d37ab728"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "91b0ba27cd2c8f66190386955342e544ad8d5801da21dbd5ba9dff9b94de8bf7"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "ed1ba3285eccc373b6b9a791b08ea80f15ee1ec057b301dc2da073a02f8bb3ed"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "27c84b7c1edbdaa04806db672dcb30cf1b41d476fbd21502f30fe61a64513c58"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "aa0dfcb27dc1829d5bc0c0cdd75fe9af8fa169e038729041729d1b023864cf15"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "cb95bb54c279a215447c2d6ff29357e842ec27b74d20a0104b5d2cd7c8a4c2ab"
+        }
+      ]
+    },
+    {
+      "product": "havregryn",
+      "requested_updates": 1500,
+      "actual_updates": 1537,
+      "checkpoint_index": 1536,
+      "parent_index": -1,
+      "checkpoint_sha256": "1be74138b6c0447f34b90fa74c7f3e257361af312daa98071b310c1780e2c4e4",
+      "trials": 55,
+      "counts": {
+        "R": 54,
+        "G": 54,
+        "L": 53,
+        "hold10": 52,
+        "clean_hold10": 19,
+        "neighbor_violation": 36
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "720d31c658f6daaf1803d5cd9776cca0afe7c76c974b810cf6e43244e6999a9b",
+        "settled_sha256": "ff5a4f990b85d321ecb7b71fc0a46782482c107e69e14dde76c44a785456f9f6",
+        "start_pose_sha256": "bc23ce9d0ae50f45c63cb6e4b5a42670449c193fb5bb8278e12d4cb362a4f3b9",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "c06a8cc8d12493fb9fc358c2d73f84f3bdcade48981ca7727d1e54567107e945"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "c88cf5585ade4a2efa7ca2973312d34bbfa4045cea91d3d13c340cf4169367c9"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "14ab054061452ccdc19376a8cbf33603c022e0236073e29931932775e8ef77fb"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "8099d72af3efc7d69ae634d5704a43e95be496c83937f8de61a20c9989c49940"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "443fcc254e97a81f365e60485b5381acf14f44c9b1a72a7692925bfc4d51e7af"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "4f0ac1e7678d028c9ed5a974271f606687ee0617e0fb5679d64ff22490017dcb"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "e0e3e98279307ce5b1287180d49c60ddc5cba1ed384a1a1c5063aa9367311334"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "350cd0924d181f454b423deb77041d1181423d136430fdff0696f30a9892c3d8"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "6aebc867b562bfb84b88ebe47f23d7044fcc09fd28baa0692738c5ee68095e76"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "bdba6e38668dee959d0b5ca51273136a5fd917786bce3c0bbee513a94312288c"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "af3a3c31ebfe0519632f14de01353d0271980e94dc0809ff5f9c3e8902d7da8b"
+        }
+      ]
+    },
+    {
+      "product": "havregryn",
+      "requested_updates": 2000,
+      "actual_updates": 2000,
+      "checkpoint_index": 1999,
+      "parent_index": -1,
+      "checkpoint_sha256": "7c798c21100f6022106c9d28e1440eb4fb1dae691d297b3525cb004abaed7b34",
+      "trials": 55,
+      "counts": {
+        "R": 54,
+        "G": 54,
+        "L": 53,
+        "hold10": 53,
+        "clean_hold10": 30,
+        "neighbor_violation": 25
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "720d31c658f6daaf1803d5cd9776cca0afe7c76c974b810cf6e43244e6999a9b",
+        "settled_sha256": "ff5a4f990b85d321ecb7b71fc0a46782482c107e69e14dde76c44a785456f9f6",
+        "start_pose_sha256": "bc23ce9d0ae50f45c63cb6e4b5a42670449c193fb5bb8278e12d4cb362a4f3b9",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "1a5a72358a9bb6b448b69b7996fcc2f13d776f0d204f2ca213348ab45e10f844"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "ff566899ce5b31beea5f3463f8e275f6ad503f97ef1b7eaef14357ebfc26cb62"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "3770b0783bf263f9e831229696d173ffdd2cc51546f7411e8dfc70be353cb555"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8721090c0c2657dfb95b0a9eb376fabbd996134162f8ab8b84a80881044231d8"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "1e667f7d2c867d83d8b5757106d7776e656857985a6275a7526add6e46efc143"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "4892e346bdf5b584e0776df4bfa00fa07c247c29ed0a2e3e71cc53fa2610ce7b"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "60c009704e46da380ab27fd660eb7061727f2f333eb2db40eac11ebfa5bf6f10"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "ca37fd3bd4fe4db2563b589b72b028786fb78a2dbd2beabb1bb0d7e87629c6fb"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "24d78f2897301393015f550a4999815931082d794289a9743ba1f4185c989622"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "295f739f56eee31c0a701e4e5a4520c1260d868e233e68d5813ed3c203ffe974"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "e7ce82ea21739af271c5d7a6e5372b4c7304cb2df47e15394fd890040ada1e20"
+        }
+      ]
+    },
+    {
+      "product": "milk",
+      "requested_updates": 500,
+      "actual_updates": 513,
+      "checkpoint_index": 512,
+      "parent_index": -1,
+      "checkpoint_sha256": "252c1ea6f467d5a32adcf1e2a9f6969101f8d163e963361d4f9f47a43300fbdc",
+      "trials": 55,
+      "counts": {
+        "R": 43,
+        "G": 31,
+        "L": 28,
+        "hold10": 23,
+        "clean_hold10": 15,
+        "neighbor_violation": 36
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "e63701fe03b9ea099776c29cb7f3a80b122c52f180d54ddc19fbd72bbeed8efb",
+        "settled_sha256": "ff45dd06da6677dde9909158f575c441ac475a95a188ea6dae5805a4ae0a12b7",
+        "start_pose_sha256": "05fcea492e1cf743b8f70959d89528e857540e938b405f82d61bf24a7436f678",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "b4af5cbd1890be213b59cdbb123370ef4fa97d7cea0059c6defad57199c65d21"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "307305cfc0d04a132149a98b4b8ed555271d41ed4bcdeba65196fc7b1d9fdbce"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "5fcfbaf00342284a049f6fb4871d248d654ce9505311e0b044c0b2b54511fce9"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "78e559b73b1613b6fb77a352bebe9673ba84b42b1a6c86960faae44853b0c712"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "cc958b6b68cc892540e435a5d816126f1981a2c465c6c9289705c3b8416ce556"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "51cfab1b0dc9fd8a987ac7973190217bce019e9fe4b92897ec5a838f04c6bbcf"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 3,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "288eb8da961d99a1583c5fa5a873f360208093ea6e101f6f0d6c0a390891298a"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 3,
+            "G": 2,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "043a4973d4cfc4022b05b2954342f6b8cd71f98eaa308c5b5d3a31b84cb51e34"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 3,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 2,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "a7a299ab1a9855ca7dce635745acbd4bbc8e756ac683835d97efc2f3b113e63e"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 2,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "da7cd51161e0510f01a34c09c1100b1d41b867d249eb7d371f458cdaa01195ac"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 3,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "17d19eb9b6e75bba2924f806de5ee96268448f79a42ceb2c121d10ce3eb16b68"
+        }
+      ]
+    },
+    {
+      "product": "milk",
+      "requested_updates": 1000,
+      "actual_updates": 1025,
+      "checkpoint_index": 1024,
+      "parent_index": -1,
+      "checkpoint_sha256": "eb004901074ba3f0b9a1b57381008810d33021d5b91c5fbfa7bc31d7469c0626",
+      "trials": 55,
+      "counts": {
+        "R": 44,
+        "G": 37,
+        "L": 34,
+        "hold10": 27,
+        "clean_hold10": 23,
+        "neighbor_violation": 28
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "e63701fe03b9ea099776c29cb7f3a80b122c52f180d54ddc19fbd72bbeed8efb",
+        "settled_sha256": "ff45dd06da6677dde9909158f575c441ac475a95a188ea6dae5805a4ae0a12b7",
+        "start_pose_sha256": "05fcea492e1cf743b8f70959d89528e857540e938b405f82d61bf24a7436f678",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "343024a80949519df90eaa40674db30025ac07b88a92c5cab859f2d3df3713f0"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "26ae09b7937a31ac7653755e8e4ddd7446cca4b22d099da62b63a7f4a146a61f"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "1b79e3c9f74bd40a9026831a06934e72b7d5cd0ad74e2c7c7a13976fba9c8f89"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 1,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "0a603267f1c3add53491f319d91e4e0ca63c9cffdd988000cc0905ec05846992"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 2,
+            "G": 2,
+            "L": 2,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "a53a541697daed603302fa5562600ec9cf930f69397a3651d513da651fc9c4d8"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "526d01e5385fc4482557ed0618ec48e004cc750f3a61472fcf77c7a47c1ed0fc"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "5fd4ffa6e4d5c0cfb9cb1c17ca215b4e2327dc58f0d823ae0d76b6b0a066f21d"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 4,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "7f1aeb04c1e1ac628e81e5dadf2b265e458efed1ee0bc08ddc7569b15894f1e4"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 2,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "7df7d1ac8db4e4456ba75b095c82de461b09d23c126abbff379a1d49fe0fd808"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "3645690d76c772710acfea3f88a8e34dbe2c1a183bde4d620d1e7b145592b292"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "6835b4b6582b1d32725711ebdb9f4cf47446ca133ccbdf64c686c4185ec49217"
+        }
+      ]
+    },
+    {
+      "product": "milk",
+      "requested_updates": 1500,
+      "actual_updates": 1537,
+      "checkpoint_index": 1536,
+      "parent_index": -1,
+      "checkpoint_sha256": "d0d9e47159e8747084ce66aefd3f66bf71b8479c6d95f80e18a961c92238019d",
+      "trials": 55,
+      "counts": {
+        "R": 42,
+        "G": 38,
+        "L": 35,
+        "hold10": 32,
+        "clean_hold10": 19,
+        "neighbor_violation": 36
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "e63701fe03b9ea099776c29cb7f3a80b122c52f180d54ddc19fbd72bbeed8efb",
+        "settled_sha256": "ff45dd06da6677dde9909158f575c441ac475a95a188ea6dae5805a4ae0a12b7",
+        "start_pose_sha256": "05fcea492e1cf743b8f70959d89528e857540e938b405f82d61bf24a7436f678",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "2c0cd42758f6a626bb581b8a6bff3ebc0126f49120a8b8d1e403a10f7ce0978c"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "6cb40c0717d2ff5ba8ef29063633abe15790fa50746ca7a9618d6973d4b30160"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "29c97d6766d2a1e39734bdece05c8362feed8676ac1d188e1dec776970fb9e4f"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 2,
+            "L": 2,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "0e87c9da440553f9befba0a5c1be45d18f712480114acf68ea51b2ed84cc654f"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 2,
+            "G": 2,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "a9f9944efbd906c483c624009c598d8f2b6079d9e36432e580d94d35269c9f89"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "c92080cda26c454713925eca9fbe88d77c4284a7ed6e52b1c35ba9d68ae8d42e"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "96f9d89dad49d82a9008ce0796c78dc40631734b85da6870c68b7f144e5f4b32"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 2,
+            "G": 2,
+            "L": 2,
+            "hold10": 2,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "5fd9b93cfcdc65218f0762e4df1c43499046eb5243aed068311998c56aaf19e8"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "2ec70731f1644d128e0a0380cf62b87d24f7a9de87985e8bc89b141f25b706d9"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "8d9499a2e8cf23f71be28aae9605f23eb32868fdefa480a25591afe47ad71262"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 4,
+            "L": 3,
+            "hold10": 2,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "a4070a48a5f8a62e3e0df9f867ff7a5a002ea6f6bc92d6344fb64c03747f63d0"
+        }
+      ]
+    },
+    {
+      "product": "milk",
+      "requested_updates": 2000,
+      "actual_updates": 2000,
+      "checkpoint_index": 1999,
+      "parent_index": -1,
+      "checkpoint_sha256": "f2d56c17a4228c0ac11bff125b9ffc287be21a250f54084c9602b0fa22682681",
+      "trials": 55,
+      "counts": {
+        "R": 46,
+        "G": 43,
+        "L": 41,
+        "hold10": 32,
+        "clean_hold10": 29,
+        "neighbor_violation": 25
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "e63701fe03b9ea099776c29cb7f3a80b122c52f180d54ddc19fbd72bbeed8efb",
+        "settled_sha256": "ff45dd06da6677dde9909158f575c441ac475a95a188ea6dae5805a4ae0a12b7",
+        "start_pose_sha256": "05fcea492e1cf743b8f70959d89528e857540e938b405f82d61bf24a7436f678",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 4,
+            "G": 4,
+            "L": 4,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "99cc033b1dcea77b8029f52445a0e82453172765dfe242c2f33813b41a57f979"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "20ea7e6ed2647e4e002e76ff57738dc440e95a90c333c8279c7613be40e638f2"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "1a4125a346df8b0f6d5b1ef283f6942054b022b6d9befb69afbe3fba52bb9550"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 3,
+            "L": 3,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "2c8c45c7eac3faf740a93619e1add4a09d447ecdce827749e14775c4c1c61094"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 2,
+            "G": 2,
+            "L": 2,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "2c80be7e89221fbd9c6df5211c0d22e83d43b66ddecaf997a607e2ad4f564fc5"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "a8488b46c0919c6e46c757ae070f3ee488bfd083bc12ef1aed39582a1b8f16bb"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 3,
+            "G": 3,
+            "L": 2,
+            "hold10": 1,
+            "clean_hold10": 0,
+            "neighbor_violation": 5
+          },
+          "trace_sha256": "a61b30c19ee78741225aff95a86ba85570a3df34a74d74e68bc5900a424a4082"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 2,
+            "G": 2,
+            "L": 2,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "87f72dc2cbc780866ee6539ad0a8cd51ca598553864329fe3630aa66a1be91dc"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 3,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "7a078fc40d4adef8f10183c111c2a5166b6bd44f8476ab2805ca837f8c633fd9"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 4,
+            "hold10": 3,
+            "clean_hold10": 3,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "0c1f3c8f835493dc03c936c9ea84decb96b671a6e033ecdb2d55523e1f322d99"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 4,
+            "L": 4,
+            "hold10": 2,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "e55c70df3c43256291ff6ba6c57606a4dff36a1026d0280d855764f8c31b6a9f"
+        }
+      ]
+    },
+    {
+      "product": "nutella",
+      "requested_updates": 500,
+      "actual_updates": 513,
+      "checkpoint_index": 1024,
+      "parent_index": 511,
+      "checkpoint_sha256": "bc84c0b3bb345d0df5ea8ef7bfba59f35a72d7411ac105284935c9d5e94d99d9",
+      "trials": 55,
+      "counts": {
+        "R": 18,
+        "G": 16,
+        "L": 16,
+        "hold10": 13,
+        "clean_hold10": 12,
+        "neighbor_violation": 4
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "1d928a55169a773d24f9d7e778e441f97a855061256af9dff422b3f736dbd6fb",
+        "settled_sha256": "c30080c4a8826d60526ee41d6e73552ecb475b05151e8230487d5496e70f6d0e",
+        "start_pose_sha256": "2b34752c619c1e230df9041f3e3dbcfdf5008355793e541ee03dffa2b2af88b6",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "0bba32cba834c5983b86d7a899b7da56e337ae339428bc8f1ded0f99889b2d5f"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "05842aac12eae72812c7b8d006e34545a02e6696eb26f733ffa3542859886f93"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8140bf58ff41eafe292ee37a97526d5e12ca014a8b621f104ee8aa46a6c0ec33"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 3,
+            "clean_hold10": 2,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "e6b14346d412b037bb686570e6e6b7ed1352820cbcbddf35d79eeddc4e301014"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "f1113cc08d38e0259df12ac635bfc4faf03fa2d9b6f2f5c1a8351d11dcd8a5e2"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "d8f1774ef1b2b146301ea6bde8b82b090ecaf8f6e14f8fb20165b5e40064aceb"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 1,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "4da87ecadca373c0f08cb39fa3a7dd916dc1e194d7d387b1b5f039bfefbd4881"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "70d5760d544e761415147d77a236340e2b37f78090b2fdc74753100538149a55"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 2,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "a75e26cf6dde41b73d27b992759cfc4917c78af45583991dd86784e7a97c5524"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8fe5bc06928341257370029f3e00e653cb5d68eecbd0cbde14128ffa2e3832e5"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "ae52a341ae63ba747d02527e3a25f7ba91f8c6b2b13dae66df400fcbe369bc31"
+        }
+      ]
+    },
+    {
+      "product": "nutella",
+      "requested_updates": 1000,
+      "actual_updates": 1025,
+      "checkpoint_index": 1536,
+      "parent_index": 511,
+      "checkpoint_sha256": "eb0bb2bae348b61e3535e58058abfbcabf6d8549c656fdbe937533ff551b2d64",
+      "trials": 55,
+      "counts": {
+        "R": 30,
+        "G": 21,
+        "L": 21,
+        "hold10": 21,
+        "clean_hold10": 21,
+        "neighbor_violation": 0
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "1d928a55169a773d24f9d7e778e441f97a855061256af9dff422b3f736dbd6fb",
+        "settled_sha256": "c30080c4a8826d60526ee41d6e73552ecb475b05151e8230487d5496e70f6d0e",
+        "start_pose_sha256": "2b34752c619c1e230df9041f3e3dbcfdf5008355793e541ee03dffa2b2af88b6",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "1240b87c96f78f5de388c91c6c8192aab057e8c47ff7018b82304f735fb7116b"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "9c815272e04bdfa2be0a5e2f936501c239621b6fd5fafeead0cceb1c5af4e3c0"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "c8e72a3d2b3a555e3e8b10a92de6df6bfcd263679620e31a4128bf8ec0e16f74"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "dbb89faf906ee858c95400548197d9e005e011e3210784207948d3f4b996c8fd"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8062474a833643b4e0d2cb0ae362eb61356da13657ee351baaac454a6b48645a"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "028ba454ab25a95efbd20cde8df564b6e4de9acf8468467308291fcda5123f68"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "6b6c7c37d8de21eb75388d201ea17ed6413e60ae78062ff1217f8e5b5d7707c1"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "adb2af39d372ada698e5020e53e168a89aeb165501480af94f0afc1a0f4d078e"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 1,
+            "L": 1,
+            "hold10": 1,
+            "clean_hold10": 1,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "15e995b56aeb2d1760c351ff00d6ad8017a10b803bf461e396cda1d42c2e97f3"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "489f058a4a86ad95acace9b1ef214cbe68b02c3e0920e449c13b18bc26afd698"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "a1e4c449980cf756b56b7653de218778f46c5ab8994836419797ea265c16233b"
+        }
+      ]
+    },
+    {
+      "product": "nutella",
+      "requested_updates": 1500,
+      "actual_updates": 1505,
+      "checkpoint_index": 2016,
+      "parent_index": 511,
+      "checkpoint_sha256": "d5f5de647e0b182ae870ff5994552816d09e0c6874fb4b77a0d4430e8f3df9ae",
+      "trials": 55,
+      "counts": {
+        "R": 35,
+        "G": 35,
+        "L": 35,
+        "hold10": 34,
+        "clean_hold10": 34,
+        "neighbor_violation": 1
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "1d928a55169a773d24f9d7e778e441f97a855061256af9dff422b3f736dbd6fb",
+        "settled_sha256": "c30080c4a8826d60526ee41d6e73552ecb475b05151e8230487d5496e70f6d0e",
+        "start_pose_sha256": "2b34752c619c1e230df9041f3e3dbcfdf5008355793e541ee03dffa2b2af88b6",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "19b80aa210ca110b96d2ae6af3de8bbb298a74436c7a455daf0606af7e6ca5e9"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "ae4170c0548b7721b99854cef49a531751b32ddb5b0c89d51702bbfeafd4539c"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "6d16fd64afddfc613b8230f974fc11b3ae3d93f3120f0b81276369305f9f6cb7"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "54b942b3694541ae341ba4f089ad9dfd160a337592edbc8a4a81b5c5ed966325"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "98cc28b6008d78f0434ab008670e4ac6aaec27c9998bbdbccd86baa56ce7593a"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "64fd5c8c024355fa927678e0400b923dda9414e3d8d7df62cfacccd6756afecb"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "a4f21670b411ade541e185245ee0a5a0f0d9423c0d5ea6e6394deee503fb4e49"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "c07ff9152bfb4e0018a637b784bd706eebcf8d8b966147199d741e1566b6d381"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5104743ac84bd76ad510fc051ad0bbac7647156e3256c48927207b2a38639a3f"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "020110aae5c036ebcef636a1af15d49970003accc4139c18fec9d8ef8ca43a3e"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "feedd8af410bf6a0b28da3a679c5b0f95814b76de9c31e85ce0cd9f5442b242c"
+        }
+      ]
+    },
+    {
+      "product": "nutella",
+      "requested_updates": 1882,
+      "actual_updates": 1882,
+      "checkpoint_index": 2393,
+      "parent_index": 511,
+      "checkpoint_sha256": "4b88251455faa3c2f7b84750e4fd7e0a62c8fd933b8eb14199a12e3e9ee8d861",
+      "trials": 55,
+      "counts": {
+        "R": 51,
+        "G": 50,
+        "L": 50,
+        "hold10": 49,
+        "clean_hold10": 48,
+        "neighbor_violation": 2
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "1d928a55169a773d24f9d7e778e441f97a855061256af9dff422b3f736dbd6fb",
+        "settled_sha256": "c30080c4a8826d60526ee41d6e73552ecb475b05151e8230487d5496e70f6d0e",
+        "start_pose_sha256": "2b34752c619c1e230df9041f3e3dbcfdf5008355793e541ee03dffa2b2af88b6",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "9bf2d3d920520049803885a69eb136b3f3beca1b129ad88cf459c3b266d4f760"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5999801cdc42c7185025dd802942312164de99eda50b2fa9594cb01d8f2a26fd"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "62e6bf743f02f1482703d63fab278c4e5b018c574b51cfd695d0436b11a9f856"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "ee01529da4541ff3caca0dfbe4040a677d7ad70253614015386684fe470944ec"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8f63d44d5d08ea001c16c4cb9fceb3aa7ff2e9dbcb8ef7770d5b4078567e761f"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "126f53b14817d3a15f8371dcb0e2a275d28e2d6e26e16557c677f590cc8f406f"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "f593c4ca5b1378d5ddd5de84df47ef8bd82d6b25eb956490238c830a02da244a"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8c6664dc7431689fc31cdd39c72de59e2d4f2fe46adb84131fab400e14c8d5aa"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "8cd596cedccf6514b3ab50aae8ee4e5c017858005752c598237de574767f6c59"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 4,
+            "clean_hold10": 4,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "33568942c0180dff637ccff1ce2a28b86d8d114686291aa5e3450d3d9d671021"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 5,
+            "G": 5,
+            "L": 5,
+            "hold10": 5,
+            "clean_hold10": 5,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "aa11a4979eb51cf3b0f6e8d08c6973666546df9448463419e41a44326a6cdcff"
+        }
+      ]
+    },
+    {
+      "product": "oreo",
+      "requested_updates": 500,
+      "actual_updates": 513,
+      "checkpoint_index": 512,
+      "parent_index": -1,
+      "checkpoint_sha256": "dd7d49ccdbaa47e6626c6615b3935060ba83dae34bda75dbe7f7a6350f6950e3",
+      "trials": 55,
+      "counts": {
+        "R": 6,
+        "G": 0,
+        "L": 0,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 8
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5bfce677e0bd9a8b7c171ccdb1fab1955de632aab6fee8ae1e85f8f26bd2649b",
+        "settled_sha256": "3245c6f33075a5907e43452ccbe3bbc0596484cc417fbfe2472d86cf81b5de9b",
+        "start_pose_sha256": "75c7e40eb325e5d883cec2782f8ee0c2eb27b3c203fc69a8242ef28dde78d173",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "0176a4b5f63907d3e09b822146782306954e22862ff4595c8626b394528df321"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "931edd8ec5799caa3b5d9211624ce8e196dabda747f90a8dd786ef01b21529b3"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "7bf2573964e0b33c5fa0200451defb00788ac6adf4b930d3ff549b68fdd20751"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "4144e63e48ebd42a439ddb51ebd140d2e2de2e280d3b98b3103022771e372e02"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "dee5f19b4c3259210d43cff037ec61ec7bb330113078c19103837730bdb1a457"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "4e40ddfb67aeb8d11c241772456db18f6d668a03040cb723495e482e2bca5099"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "ef3eb06f2b23b691791941b3ded784f7905e84094fd2168d7880d66a894487ea"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "c0e461280a936a53be0424ef80149dab4b8de9e97e35a70e11589ad7943a9f51"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 1,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "b3d386373921a427512e08efff878e2c67028f1069327f116122221c6489154c"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "a218fc6808a60e22fc505fdfbcdcbb358ad92d637287b21822cf853f0d896f34"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "3c1ec0033826f836d5c7fb50f41c5dc6d7816c08b22326930a3629848fadbfbb"
+        }
+      ]
+    },
+    {
+      "product": "oreo",
+      "requested_updates": 1000,
+      "actual_updates": 1025,
+      "checkpoint_index": 1024,
+      "parent_index": -1,
+      "checkpoint_sha256": "e2dc0e20b55a5c7562154bd6d2facce52f4d449131f96f52150fd77b54e9d04a",
+      "trials": 55,
+      "counts": {
+        "R": 4,
+        "G": 0,
+        "L": 0,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 11
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5bfce677e0bd9a8b7c171ccdb1fab1955de632aab6fee8ae1e85f8f26bd2649b",
+        "settled_sha256": "3245c6f33075a5907e43452ccbe3bbc0596484cc417fbfe2472d86cf81b5de9b",
+        "start_pose_sha256": "75c7e40eb325e5d883cec2782f8ee0c2eb27b3c203fc69a8242ef28dde78d173",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "fb52ae839335ea6a33de6c1f1cb054e6f9fa2f7463c08d2687a0e89f630b4075"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "64f35e70d0b54d90dcef9c573bb67b3ef8459c5adb132149c03833e9f866a623"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "1b3f8434b3b60a3d6f96d261b12a97921dff855ac5a3a7797f3e2dd8bda9454f"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "9171aeae7a7a719c232f672cdb43db79158e680a12941de0a3eff84cc29c837a"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "fd8bcac307b54ad53e5052e63f6e7b12f271eb3015dafd58df83646f000867cc"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5252bd935c807727496202e624ac25eb912ca0f34e7771c42ed8391786b2af07"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "ff5d6dd8e5b2eff1899bc721830bb8f34f1ad285e4ba582a385f0906c5680661"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "397407f01af89c2f2fcbca4f6c5cdd2fde7bb875d77b8135b3c6d8093d0aefc2"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "41a129f8d58be0699ab8ec427a0782283234a0843f0e1a07a294188527511ceb"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5e1c1464ed78327f404f7d81f90e197bf7d97d718bc0d6432eab946e4b36c78b"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "909ee90ac3655696205ab483c4022d9c4bd5c7b7a1e3dae8f367e7a47849d273"
+        }
+      ]
+    },
+    {
+      "product": "oreo",
+      "requested_updates": 1500,
+      "actual_updates": 1537,
+      "checkpoint_index": 1536,
+      "parent_index": -1,
+      "checkpoint_sha256": "23e26dc87c7b6e24b4984a72110517e37489b5b2daa3b9b9152cf052b102949d",
+      "trials": 55,
+      "counts": {
+        "R": 4,
+        "G": 0,
+        "L": 0,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 9
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5bfce677e0bd9a8b7c171ccdb1fab1955de632aab6fee8ae1e85f8f26bd2649b",
+        "settled_sha256": "3245c6f33075a5907e43452ccbe3bbc0596484cc417fbfe2472d86cf81b5de9b",
+        "start_pose_sha256": "75c7e40eb325e5d883cec2782f8ee0c2eb27b3c203fc69a8242ef28dde78d173",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "cb5a1946d5d6367d3ef787078d0305e62503d49f29dee21963c7c7591f062d06"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "6084a1e361263586d7e21ec10dfa7622819458aed129e6f41238367364671c29"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "fab207d5872f59bf04c6ae13677e4b776bc284249ea6fc6b2da53f869a8c0b57"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "3cf512abbaa73a9b5c8de41e34563c0272114f41fa0ec3fa2d83bca414b02e26"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "59e58d08a26ae913aec37148a97208cb060fabadd89122dd718f6298ae6455d5"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "9d6d257430cc6a874cdd4ab40e4e039ea2633b2b76f4b178ff406231bdfc8e90"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "46f8e86c778746a70005c7a26c104cbbdb39eba83e135f02c75db0a4e8e66280"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "12543aaa0d2f03abc8617a708e9cd1db43dafa3ccc5ba3b0bea1573714617673"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "c6b99fe013661afad7c92dfd8b95ca72593812beaa14d63df9347bdb764e9cdb"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "2f31c450c03ca6c2ed1c71b3536b9a0bf31a2cf2ba56c1b9fa8b1bff6221bb13"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "cef79d4005612a10af886a20efb4fcb34f9bb2e11d0100dcad35587fb35ba70a"
+        }
+      ]
+    },
+    {
+      "product": "oreo",
+      "requested_updates": 2000,
+      "actual_updates": 2000,
+      "checkpoint_index": 1999,
+      "parent_index": -1,
+      "checkpoint_sha256": "b10a0a1aa21d8ec271598ba19d5a6ca99f01c4501a4281e21ca7c31c08e6ab5e",
+      "trials": 55,
+      "counts": {
+        "R": 4,
+        "G": 0,
+        "L": 0,
+        "hold10": 0,
+        "clean_hold10": 0,
+        "neighbor_violation": 14
+      },
+      "protocol": {
+        "width": 5,
+        "poses": [
+          [
+            1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2,
+            -0.52,
+            0.0,
+            0.0
+          ],
+          [
+            3,
+            -0.26,
+            0.0,
+            0.0
+          ],
+          [
+            4,
+            0.26,
+            0.0,
+            0.0
+          ],
+          [
+            5,
+            0.52,
+            0.0,
+            0.0
+          ],
+          [
+            6,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          [
+            7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            8,
+            0.0,
+            0.0,
+            -0.05
+          ],
+          [
+            9,
+            0.0,
+            0.0,
+            0.05
+          ],
+          [
+            10,
+            -0.35,
+            0.04,
+            0.04
+          ],
+          [
+            11,
+            0.35,
+            -0.04,
+            -0.04
+          ]
+        ],
+        "layout_sha256": "5bfce677e0bd9a8b7c171ccdb1fab1955de632aab6fee8ae1e85f8f26bd2649b",
+        "settled_sha256": "3245c6f33075a5907e43452ccbe3bbc0596484cc417fbfe2472d86cf81b5de9b",
+        "start_pose_sha256": "75c7e40eb325e5d883cec2782f8ee0c2eb27b3c203fc69a8242ef28dde78d173",
+        "max_steps": 400,
+        "evaluator_sha256": "9bf86030a2e4cc08f1ae325d5740011c917a50973ef0978392111ec610b134a0",
+        "scorer_sha256": "5cc9e7c05aee5f82a647f650e8ef1914facb1da397e58f7547e9d28f99bff099"
+      },
+      "per_pose": [
+        {
+          "pose": 1,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "79aadf6281a5d55c28a6140e6387a88ce313b74292ddb63e4ad80a55a57f86ce"
+        },
+        {
+          "pose": 2,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "aaee61d2536f98ca00cfc3b696afc7084ce4546bdabc0e9074aafae6c051f8fe"
+        },
+        {
+          "pose": 3,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "9b51597138b09939757db21f45b36bcc484cef684dc7ae14a0f09525346326aa"
+        },
+        {
+          "pose": 4,
+          "counts": {
+            "R": 4,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 1
+          },
+          "trace_sha256": "73d8f6c3623a5f390054ac5d6f94d9746f961a7c21409c4708ed35cfca79ac00"
+        },
+        {
+          "pose": 5,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 3
+          },
+          "trace_sha256": "8d2bfef758eb1cd38bb703c5cdd7a32adde134b37d82a84ea3d9b385088e5863"
+        },
+        {
+          "pose": 6,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "5f4e7eabe6efa08937ed5fe7afdc3c0662938df9999b030d070982727127cdd8"
+        },
+        {
+          "pose": 7,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 4
+          },
+          "trace_sha256": "00b3c718b8fe3cfd768f6b7c4990415eb64081881620db2153b997bf41d4410a"
+        },
+        {
+          "pose": 8,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "af154b4af6f179986206593a4a0786ebf0b7e20ae8de6eab2a9ebb8a5ee8788d"
+        },
+        {
+          "pose": 9,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "c00eb915a26ab28e673d46acc3ba2aef79d7213c85839bb3497a3a98d67db8bc"
+        },
+        {
+          "pose": 10,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 0
+          },
+          "trace_sha256": "e9255e8da6c2f14f8cd283378b5f1435a7e45ce20e4f09e3748de8106218b71d"
+        },
+        {
+          "pose": 11,
+          "counts": {
+            "R": 0,
+            "G": 0,
+            "L": 0,
+            "hold10": 0,
+            "clean_hold10": 0,
+            "neighbor_violation": 2
+          },
+          "trace_sha256": "1090243a0aa6313a7a7c0839a984722ea493a86f3b24e94bff01af47e7a26a8e"
+        }
+      ]
+    }
+  ]
+}
