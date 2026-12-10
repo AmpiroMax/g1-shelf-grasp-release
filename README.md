@@ -9,11 +9,11 @@
 ```sh
 GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/AmpiroMax/g1-shelf-grasp-release.git
 cd g1-shelf-grasp-release
-git lfs pull --include='dataset/shards/oreo-crowded.tar'
-tar -xf dataset/shards/oreo-crowded.tar -C dataset
+git lfs fetch --include='dataset/shards/oreo-crowded.tar'
+python dataset/extract_release.py --product oreo --layout crowded
 ```
 
-Для полного набора выполните `git lfs pull` и распакуйте каждый архив в `dataset/`. Файлы окажутся под `dataset/data/<товар>/`, как ожидает загрузчик. Git LFS скачивает около 11,5 ГБ по всем 18 шардам.
+Пример извлекает 500 эпизодов Oreo на плотной полке. Для полного набора выполните `git lfs fetch` и `python dataset/extract_release.py`. Распаковщик читает архивы из хранилища Git LFS, сверяет SHA-256 архивов и эпизодов и кладёт файлы в `dataset/data/<товар>/`. Все 18 архивов занимают около 11,5 ГБ. `--verify-only` проверяет загруженные архивы без распаковки.
 
 Зафиксированный набор доступен под тегом [dataset-v1.0](https://github.com/AmpiroMax/g1-shelf-grasp-release/tree/dataset-v1.0).
 

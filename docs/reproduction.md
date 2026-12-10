@@ -105,7 +105,14 @@ python ppo/plot_milestones.py snapshot.json ppo-milestones.png
 
 ## SFT
 
-Распакуйте требуемые шарды из `dataset/shards`. Тренеры принимают пути к исходным весам и установкам моделей. Варианты `crowded`, `loose` и `single` содержат по 3 000 эпизодов, `crowded_single` — 6 000, `mix` — 9 000.
+Загрузите и проверьте требуемые шарды перед обучением. Варианты `crowded`, `loose` и `single` содержат по 3 000 эпизодов, `crowded_single` — 6 000, `mix` — 9 000. Тренеры принимают пути к исходным весам и установкам моделей.
+
+```sh
+git lfs fetch --include='dataset/shards/*-crowded.tar'
+python dataset/extract_release.py --layout crowded
+```
+
+Для `crowded_single` скачайте обе выкладки через `--include='dataset/shards/*-crowded.tar,dataset/shards/*-single.tar'`. Для `mix` скачайте все шарды командой `git lfs fetch`. При повторном запуске распаковщик сверяет контрольную сумму каждого уже существующего эпизода.
 
 - `sft/train_smolvla.py --help` — 30 000 шагов, батч 32, BF16, проверка SHA-256 манифеста и наличия файлов.
 - `sft/build_groot_view.py --help` — представление LeRobot с правой наручной камерой в профиле `right_wrist_ccw90_letterbox_v1`.

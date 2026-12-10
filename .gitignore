@@ -4,6 +4,7 @@ __pycache__/
 checkpoints/
 runs/
 assets/local/
+dataset/data/
 ppo/runtime/logs/
 ppo/runtime/parents/
 ppo/results/
