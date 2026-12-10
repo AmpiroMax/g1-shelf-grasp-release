@@ -24,9 +24,9 @@ from pathlib import Path
 
 import numpy as np
 
-_VLA = Path(__file__).resolve().parents[1]
-if str(_VLA) not in sys.path:
-    sys.path.insert(0, str(_VLA))
+_GRASP = Path(__file__).resolve().parents[2] / "grasp"
+if str(_GRASP) not in sys.path:
+    sys.path.insert(0, str(_GRASP))
 import lerobot_layout as L  # noqa: E402
 from unifolm_bridge import fig6d_to_inspire12, inspire12_to_fig6d  # noqa: E402
 

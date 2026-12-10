@@ -33,3 +33,19 @@ def for_eval(study):
             metadata['sha256'] != hashlib.sha256(path.read_bytes()).hexdigest()):
         raise ValueError(f'Octo checkpoint and normalizer do not match in {study}')
     return path
+
+
+def record_completion(study, view_receipt, normalizer, steps):
+    output = study / 'octo_weights/dense'
+    trained = json.loads((output / 'complete.json').read_bytes())
+    weights = output / 'weights.npz'
+    if trained['steps'] != steps or trained['episodes'] != view_receipt['episodes'] or not weights.is_file():
+        raise ValueError(f'Incomplete Octo checkpoint: {output}')
+    if (normalizer['layout'] != view_receipt['layout'] or normalizer['corpus_sha256'] != view_receipt['corpus_sha256']
+            or normalizer['sha256'] != hashlib.sha256((study / 'sft_normalizer.json').read_bytes()).hexdigest()):
+        raise ValueError(f'Normalization differs from the training view: {study}')
+    receipt = dict(view_receipt, model='octo', checkpoint=str(weights), steps=steps, normalizer=normalizer)
+    target = study / 'complete.json'
+    temporary = target.with_suffix('.partial')
+    temporary.write_text(json.dumps(receipt, indent=2) + '\n')
+    temporary.replace(target)

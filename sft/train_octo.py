@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "components"))
 
 
 def main(args):
-    from octo_statistics import snapshot
+    from octo_statistics import record_completion, snapshot
 
     view = args.view
     work = args.output
@@ -64,15 +64,15 @@ def main(args):
         [sys.executable, "-Bu", str(runtime / "octo_matched_train.py"), str(work), "dense", "--steps", str(budget)],
         env=env, check=True,
     )
-    final = work / "octo_weights/dense"
-    if json.loads((final / "complete.json").read_text())["steps"] != budget:
-        raise RuntimeError(f"Incomplete Octo checkpoint: {final}")
+    record_completion(work, receipt, normalizer, budget)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ("view", "output", "initialization", "input-python"):
+    for name in ("view", "output", "initialization"):
         parser.add_argument(f"--{name}", type=lambda value: Path(value).resolve(), required=True)
+    # A venv interpreter can be a symlink to a Python without the decoder packages.
+    parser.add_argument("--input-python", type=lambda value: Path(value).expanduser().absolute(), required=True)
     parser.add_argument("--probe", action="store_true")
     parser.add_argument("--smoke", action="store_true")
     main(parser.parse_args())
