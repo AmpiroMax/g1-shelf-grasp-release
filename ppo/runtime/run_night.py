@@ -1,84 +1,26 @@
 """Run each reward ablation from scratch and evaluate the fixed shelf pose grid."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
-import json
 import os
 from pathlib import Path
-import re
 import subprocess
 import sys
 import time
-from zoneinfo import ZoneInfo
 
-from verify_hold55 import read, score, sha
+from dense_experiment import BOHR_GPU1, read, train_and_score, write_status
 
 
 ROOT = Path(__file__).resolve().parent
-BOHR_GPU1 = 'GPU-924938f2-9823-a53e-6abe-7c07b5e6b14c'
 UPDATES = 1000
 VARIANTS = ('common_only', 'abs_ge_1_keep_time')
 
 
-def write_status(path, **fields):
-    state = read(path) if path.exists() else {}
-    state.update(fields, updated_at=datetime.now(ZoneInfo('Europe/Moscow')).isoformat())
-    temp = path.with_suffix('.tmp')
-    temp.write_text(json.dumps(state, indent=2) + '\n')
-    temp.replace(path)
-
-
 def run(sku, variant, spec, work):
-    path = work / 'status.json'
-    log_path = work / 'train.log'
-    executable = sys.executable
-    cmd = [executable, '-Bu', str(ROOT/'train_scene.py'), '--headless', '--device', 'cuda:0',
-           '--object', sku, '--run_name', f'{sku}_{variant}', '--arch', 'lstm', '--config', 'C1',
-           '--rnn', '384', '--seed', '42', '--num_envs', '1024', '--max_iterations', str(UPDATES),
-           '--manifest', str(ROOT/spec['manifest']), '--pose', str(ROOT/spec['pose'])]
-    for k, v in (spec['env'] | spec['variants'][variant]).items():
-        value = ROOT / v if k == 'curr_anchor' else v
-        cmd.extend(('--env', f'{k}={value}'))
-    for option in ('num_steps_per_env=24', 'aux_fwd_coef=0.0', 'aux_sysid_coef=0.0'):
-        cmd.extend(('--ppo', option))
-    env = dict(os.environ, PHYSICS_RECEIPT=str(work/'physics.json'))
     try:
-        with log_path.open('x') as log:
-            train = subprocess.Popen(cmd, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT)
-            write_status(path, stage='training', pid=train.pid, command=cmd,
-                         initialization='random', weights=spec['variants'][variant])
-            if train.wait():
-                raise RuntimeError(f'Training exited with {train.returncode}, see {log_path.name}')
-        steps = [int(x) for x in re.findall(r'Learning iteration (\d+)/', log_path.read_text())]
-        assert steps == list(range(UPDATES)), steps[-5:]
-        checkpoint, = (ROOT/'logs').glob(f'*_C1_{sku}_{variant}/model_999.pt')
-        config = read(checkpoint.parent/'experiment.json')
-        assert config['seed'] == 42 and config['num_envs'] == 1024
-        weights = dict(v.split('=', 1) for v in config['env_overrides'])
-        assert {k:float(weights[k]) for k in spec['variants'][variant]} == spec['variants'][variant]
-        assert sha(ROOT/'scene_env.py') == config['reward_source_sha256']
-        digest = sha(checkpoint)
-
-        assessment = work/'evaluation'
-        assessment.mkdir()
-        for name in ('evaluate_final_no_grad.py', 'september_gates.py'):
-            (assessment/name).symlink_to(ROOT/name)
-        command = [executable, '-Bu', str(ROOT/'evaluate_final_no_grad.py'), '--object', sku,
-                   '--checkpoint', str(checkpoint), '--out', str(assessment), '--device', 'cuda:0', '--headless']
-        env['PHYSICS_RECEIPT'] = str(assessment/'physics.json')
-        with (assessment/'eval.log').open('x') as log:
-            worker = subprocess.Popen(command, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT)
-            write_status(path, stage='evaluating', pid=worker.pid, checkpoint=str(checkpoint),
-                         checkpoint_sha256=digest, completed_updates=UPDATES)
-            if worker.wait():
-                raise RuntimeError(f'Evaluation exited with {worker.returncode}, see evaluation/eval.log')
-        result = score(assessment)
-        assert result['protocol']['weights_sha256'] == digest
-        assert result['n'] == 55 and [row['pose'] for row in result['poses']] == list(range(1,12))
-        write_status(work/'result.json', **result)
-        write_status(path, stage='complete', counts=result['counts'], attempts=result['n'])
+        train_and_score(sku, spec, work, work/'status.json', run_name=f'{sku}_{variant}', rewards=spec['variants'][variant],
+                        updates=UPDATES, num_envs=1024)
     except Exception as error:
-        write_status(path, stage='error', error=repr(error))
+        write_status(work/'status.json', stage='error', error=repr(error))
         print(sku, variant, repr(error), file=sys.stderr, flush=True)
 
 
