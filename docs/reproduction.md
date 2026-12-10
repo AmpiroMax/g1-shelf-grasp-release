@@ -6,18 +6,10 @@
 
 Проверочные запуски PPO и исполнение хватов прошли на Linux x86-64 с Python 3.11.15, Isaac Sim 5.1.0, Isaac Lab 2.3.2.post1, `rsl-rl-lib` 3.0.1, PyTorch 2.7.0+cu128 и NumPy 1.26.0. В проверенном каталоге Unitree зафиксирована ревизия `e30c25b1dffdf92ada1d6c8c1fe9a47bdde0fecc`.
 
-Файлы RoboBenchMart можно подготовить в отдельном каталоге. При наличии `catalog.json` код сцен берёт нужные USD из этого каталога без импорта RoboBenchMart. Экспортёр копирует слои и зависимости, на которые ссылаются сцены, сохраняет SHA-256 и повторно разрешает зависимости в новой копии. Он использует OpenUSD из окружения Isaac. В `assets/robobench-manifest.json` зафиксированы SHA-256 131 файла проверенного набора.
+Скопируйте ассеты из своей копии RoboBenchMart. По умолчанию скрипт берёт 131 файл из релизного манифеста, проверяет их SHA-256 и создаёт каталог для автономной загрузки сцен. Для этого достаточно Python 3.11 или новее. Для другой версии сцены передайте один или несколько `--manifest путь/scene.json`: в этом режиме требуется OpenUSD, а список зависимостей вычисляется по USD и повторно проверяется после копирования.
 
 ```sh
-python assets/prepare_robobench.py \
-  --source /path/to/authorized/RoboBenchMart \
-  --output assets/local/robobench \
-  --manifest ppo/runtime/scenes/barilla/scene.json \
-  --manifest ppo/runtime/scenes/milk/scene.json \
-  --manifest ppo/runtime/scenes/havregryn/scene.json \
-  --manifest ppo/runtime/scenes/oreo/scene.json \
-  --manifest ppo/runtime/scenes/nutella/scene.json \
-  $(find ppo/recorded ppo/native/recipes -name scene.json -exec printf '%s %s\n' --manifest {} \;)
+python assets/prepare_robobench.py --source /path/to/authorized/RoboBenchMart --output assets/local/robobench
 export RBM_ROOT="$PWD/assets/local/robobench"
 ```
 
@@ -91,7 +83,7 @@ python ppo/train_havregryn.py --parent /path/to/Barilla/model_500.pt --parent-in
 python ppo/train_oreo.py train --checkpoint /path/to/Barilla/model_500.pt --parent-index 500 --parent-evaluation /path/to/Barilla/results.json --output runs/oreo
 ```
 
-Команда принимает полный чекпоинт Barilla с состоянием оптимизатора. Для запуска требуется хотя бы один ненулевой показатель в оценке Barilla. Параметр `--parent-evaluation` позволяет переиспользовать проверенный замер того же чекпоинта. При старте от индекса 500 мягкая фаза Oreo заканчивается на 1300, строгая на 2000. В каждой фазе 320 сред с горизонтом 96 тактов. `restore-parent` восстанавливает веса от чекпоинта Barilla с индексом 400. `evaluate` запускает независимый замер, а `smoke` выполняет одно обновление в восьми средах.
+Oreo поддерживает и общий синтаксис: `python ppo/train_oreo.py --parent /path/to/Barilla/model_500.pt --parent-index 500 --output runs/oreo --dry-run` выводит команды обеих фаз без Isaac и GPU. Команда принимает полный чекпоинт Barilla с состоянием оптимизатора. Для запуска требуется хотя бы один ненулевой показатель в оценке Barilla. Параметр `--parent-evaluation` позволяет переиспользовать проверенный замер того же чекпоинта. При старте от индекса 500 мягкая фаза Oreo заканчивается на 1300, строгая на 2000. В каждой фазе 320 сред с горизонтом 96 тактов. `restore-parent` восстанавливает веса от чекпоинта Barilla с индексом 400. `evaluate` запускает независимый замер, а `smoke` выполняет одно обновление в восьми средах.
 
 В независимом замере исправленный чекпоинт Oreo `model_750.pt` дал 55 подводов, 50 хватов, 49 подъёмов и 41 удержание из 55. В этом замере порог подъёма равен 4 см. Для трёхсоседних серий порог составляет 2 см. При отдельной записи на Боре тот же чекпоинт Oreo дал 38/55 при 4 см. Покадровый пересчёт этой записи при 2 см дал 40/55. Обычная оценка сохраняет в `hold_trace.npz` активность попытки, обхват, отсутствие опоры и высоту с поправкой на наклон на каждом такте. Команда `python ppo/rescore_hold.py /path/to/audit --height-m 0.02` пересчитывает подъём и удержание по этой записи или по полному `reward_trace.npz`. Она проверяет исходную серию удержания каждой попытки по `results.json`. Для новых записей также сверяются хеши чекпоинта и начального состояния, а исходный порог считывается из самой записи. [Результаты по записям](native-hold-rescore.json)
 

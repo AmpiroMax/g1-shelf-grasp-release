@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import shutil
+import tempfile
 
 
 CATALOG = {
@@ -51,24 +52,33 @@ def closure(source, entrypoints):
     return files
 
 
-def export(source, output, manifests):
-    entrypoints = set(manifest_assets(manifests)) | {Path(path) for path in CATALOG.values()}
-    files = closure(source, entrypoints)
+def export(source, output, manifests=None):
     if output.exists():
         raise FileExistsError(output)
-    output.mkdir(parents=True)
-    hashes = {}
-    for relative in sorted(files):
-        target = output / relative
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source / relative, target)
-        with target.open("rb") as stream:
-            hashes[str(relative)] = hashlib.file_digest(stream, "sha256").hexdigest()
-    copied_closure = closure(output, entrypoints)
-    if copied_closure != files:
-        raise RuntimeError("The materialized bundle resolves a different USD dependency graph")
-    (output / "catalog.json").write_text(json.dumps(CATALOG, indent=2) + "\n")
-    (output / "manifest.json").write_text(json.dumps(hashes, indent=2) + "\n")
+    expected = json.loads(Path(__file__).with_name("robobench-manifest.json").read_text())
+    if manifests:
+        entrypoints = set(manifest_assets(manifests)) | {Path(path) for path in CATALOG.values()}
+        files = closure(source, entrypoints)
+    else:
+        files = set(map(Path, expected))
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output.parent) as temp:
+        bundle = Path(temp) / "bundle"
+        hashes = {}
+        for relative in sorted(files):
+            target = bundle / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source / relative, target)
+            with target.open("rb") as stream:
+                digest = hashlib.file_digest(stream, "sha256").hexdigest()
+            if not manifests and digest != expected[str(relative)]:
+                raise ValueError(f"RoboBenchMart asset differs from the release: {relative}")
+            hashes[str(relative)] = digest
+        if manifests and closure(bundle, entrypoints) != files:
+            raise RuntimeError("The materialized bundle resolves a different USD dependency graph")
+        (bundle / "catalog.json").write_text(json.dumps(CATALOG, indent=2) + "\n")
+        (bundle / "manifest.json").write_text(json.dumps(hashes, indent=2) + "\n")
+        bundle.rename(output)
     print(f"Verified {len(files)} exported files in {output}")
 
 
@@ -76,6 +86,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--manifest", type=Path, action="append", required=True)
+    parser.add_argument("--manifest", type=Path, action="append",
+                        help="Resolve a custom scene with OpenUSD; default: copy the verified release assets.")
     args = parser.parse_args()
     export(args.source.resolve(), args.output.resolve(), args.manifest)
