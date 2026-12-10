@@ -1,0 +1,98 @@
+{
+  "seed": 502,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_SWEET_Nutella_2_0_0",
+    "prefix": "food.SWEET.Nutella",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+    "pos": [
+      0.36473993261952425,
+      -0.2558111315890595,
+      0.981
+    ],
+    "yaw": -1.5978853897488745,
+    "dims": [
+      0.09218369424343109,
+      0.06559230759739876,
+      0.1030000001192094
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_SWEET_Nutella_2_0_0_left",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.3647399326195243,
+        -0.14988464142779628,
+        0.981
+      ],
+      "yaw": -1.5978853897488745,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_0_right",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.3647399326195243,
+        -0.3617376217503227,
+        0.981
+      ],
+      "yaw": -1.5978853897488745,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_0_back",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.4448050397993143,
+        -0.2558111315890595,
+        0.981
+      ],
+      "yaw": -1.5978853897488745,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

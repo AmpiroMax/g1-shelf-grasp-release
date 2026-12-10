@@ -16,6 +16,8 @@ def main(args):
     manifest = args.release / "manifest.jsonl"
     data = args.release / "data"
     selection = read_release(data, PRODUCTS, args.layout, manifest)
+    if args.smoke:
+        selection = dict(list(selection.items())[:2])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     corpus = {"root": str(data), "sha256": digest(manifest)}
     paths = {"finetune": ROOT / "finetune", "ffmpeg": args.ffmpeg}
@@ -28,4 +30,5 @@ if __name__ == "__main__":
     parser.add_argument("--release", type=lambda value: Path(value).resolve(), default=ROOT.parent / "dataset")
     parser.add_argument("--output", type=lambda value: Path(value).resolve(), required=True)
     parser.add_argument("--ffmpeg", type=Path, default=Path("ffmpeg"))
+    parser.add_argument("--smoke", action="store_true", help="Convert only two episodes to test the input pipeline")
     main(parser.parse_args())

@@ -44,12 +44,13 @@ def launch(sku):
     for phase in selected:
         exp, receipt = read(phase / "experiment.json"), read(phase / "receipt.json")
         runtime = args.output / phase.name / "runtime"
-        variant = "capped" if exp.get("reward_source_sha256") else "base"
+        variant = receipt.get("source_variant", "capped" if exp.get("reward_source_sha256") else "base")
         sources = root / "sources"
         original = sources / f"{variant}_scene_env.py"
         with original.open("rb") as stream:
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        if digest != exp.get("reward_source_sha256", digest):
+        expected_digest = receipt.get("reward_source_sha256", exp.get("reward_source_sha256", digest))
+        if digest != expected_digest:
             raise RuntimeError(f"Reward source checksum mismatch: {phase}")
         command = stage_command(sku, phase, runtime, exp, receipt, parent)
         if args.dry_run:
@@ -97,7 +98,7 @@ def stage_command(sku, phase, runtime, exp, receipt, parent):
     for flag, values in (("--env", exp["env_overrides"]), ("--ppo", exp["ppo_overrides"])):
         for term in values:
             key, value = term.split("=", 1)
-            if key == "curr_anchor":
+            if key in {"curr_anchor", "base_pose_grid"}:
                 value = str(phase / value)
             command.extend((flag, f"{key}={value}"))
     return command

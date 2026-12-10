@@ -31,8 +31,9 @@ def main():
     p.add_argument('study',type=Path)
     p.add_argument('branch')
     p.add_argument('--cpu-check',action='store_true')
+    p.add_argument('--steps',type=int,choices=(1,12000),default=12000)
     args=p.parse_args()
-    total=12000
+    total=args.steps
     accum=8
     microbatch=4
     source=args.study.resolve()
@@ -47,7 +48,7 @@ def main():
             for k in flatten_dict(params)}
     assert set(groups.values())=={'frozen','train'}
     # In the smoke test use a nonzero LR immediately so the optimizer update can be observed.
-    schedule=3e-4 if args.cpu_check else optax.warmup_cosine_decay_schedule(0,3e-4,2000,total)
+    schedule=3e-4 if args.cpu_check or total==1 else optax.warmup_cosine_decay_schedule(0,3e-4,2000,total)
     transforms={'train':optax.chain(optax.clip_by_global_norm(1.),optax.adamw(schedule,weight_decay=.01)),
                 'frozen':optax.set_to_zero()}
     # Accumulate per-microbatch gradients before clipping and applying weight decay.

@@ -633,7 +633,7 @@ class Probe:
         self.body = r.find_joints(L.G1_BODY_JOINT_NAMES, preserve_order=True)[0]
         self.lhand = r.find_joints(LEFT_HAND_JOINT_NAMES, preserve_order=True)[0]
         self.rhand = r.find_joints(RIGHT_HAND_JOINT_NAMES, preserve_order=True)[0]
-        tf = json.loads((_GP.GRASP_ROOT / "vla" / "wbt_tool_frames.json").read_text())
+        tf = json.loads(Path(__file__).with_name("wbt_tool_frames.json").read_text())
         self.tool = {}
         for side in ("left", "right"):
             bid = r.find_bodies([tf[side]["body"]])[0][0]

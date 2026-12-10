@@ -7,11 +7,15 @@
 Релиз содержит **9 000 эпизодов из 3 000 начальных состояний**, по 500 состояний на каждый из шести товаров. Каждый старт представлен в трёх выкладках `crowded`, `loose` и `single`. В [манифесте](dataset/manifest.jsonl) одна строка соответствует старту, а поле `views` связывает три эпизода и их SHA-256. В [индексе шардов](dataset/shards.json) указаны размеры и SHA-256 18 архивов. Каждый архив содержит 500 файлов NPZ.
 
 ```sh
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/AmpiroMax/g1-shelf-grasp-release.git
+cd g1-shelf-grasp-release
 git lfs pull --include='dataset/shards/oreo-crowded.tar'
 tar -xf dataset/shards/oreo-crowded.tar -C dataset
 ```
 
 Для полного набора выполните `git lfs pull` и распакуйте каждый архив в `dataset/`. Файлы окажутся под `dataset/data/<товар>/`, как ожидает загрузчик. Git LFS скачивает около 11,5 ГБ по всем 18 шардам.
+
+Зафиксированный набор доступен под тегом [dataset-v1.0](https://github.com/AmpiroMax/g1-shelf-grasp-release/tree/dataset-v1.0).
 
 Каждый эпизод хранит три RGB-вида при 25 Гц, наблюдения робота и действия, физические команды при 50 Гц и сведения о старте. В видеопотоке `mp4_head_right_left` кадры головы, правого и левого запястий расположены горизонтально.
 

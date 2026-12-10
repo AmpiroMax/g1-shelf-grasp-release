@@ -1,0 +1,21 @@
+{
+  "source": "unitreerobotics/G1_WBT_Inspire_Pick_Up_Drinks / data/chunk-000/file-002.parquet",
+  "source_sha256": "86679b13ed82830f8ac1e3f00cf83bd20d31d4627a6e57cf84cb20e8d6018da7",
+  "reference_urdf": "unitreerobotics/unitree_ros / g1_29dof_rev_1_0_with_inspire_hand_DFQ.urdf",
+  "method": "URDF FK, 3000 seed-42 frames per side, 1500 fit + 1500 holdout; recorded base pose reproduces gripper_base coordinates, pelvis-relative pose does not",
+  "model_reference": "scene-local world / recorded state_base_pose kinematic reference, not pelvis-relative",
+  "left": {
+    "body": "left_wrist_yaw_link",
+    "offset_m": [0.16588877397026788, 0.0007512919457612092, 0.0],
+    "quat_wxyz": [1.0, 0.0, 0.0, 0.0],
+    "holdout_mean_mm": 1.0702320263439424,
+    "holdout_p95_mm": 2.073123152483269
+  },
+  "right": {
+    "body": "right_wrist_yaw_link",
+    "offset_m": [0.16557203309372284, 0.0011675256714777302, 0.0],
+    "quat_wxyz": [1.0, 0.0, 0.0, 0.0],
+    "holdout_mean_mm": 1.541189457027219,
+    "holdout_p95_mm": 3.4633168150563183
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "run": "20261210_000909_C1_cola_extra_poses_plus500",
+  "resume_index": 2023,
+  "final_index": 2523,
+  "weights_sha256": "a654f304535a18808f6f9326f61a9500815f09894828d2f0227ba1a3d97a0c5a",
+  "reward_source_sha256": "1987ece818e0595f64e4b69f6a525c042addc2a549bd32065d622f8073d1fd83",
+  "source_variant": "cola_grid"
+}

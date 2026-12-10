@@ -50,7 +50,7 @@ def checkpoint_index(path):
     return int(path.stem.removeprefix("model_"))
 
 
-def evaluate(runtime, root, sku, requested, checkpoint):
+def evaluate(runtime, root, sku, requested, checkpoint, *, parent_index=-1):
     out = root / sku / f"requested_{requested:04d}"
     result = out / "result.json"
     if result.is_file():
@@ -80,7 +80,9 @@ def evaluate(runtime, root, sku, requested, checkpoint):
     entry = {
         "product": sku,
         "requested_updates": requested,
-        "actual_updates": checkpoint_index(checkpoint) + 1,
+        "actual_updates": checkpoint_index(checkpoint) - parent_index,
+        "checkpoint_index": checkpoint_index(checkpoint),
+        "parent_index": parent_index,
         "checkpoint_sha256": digest,
         "checkpoint": str(checkpoint),
         "evaluation": str(attempt),

@@ -15,6 +15,9 @@ def main(args):
     receipt = json.loads((args.view / "queue_data.json").read_text())
     if receipt["camera"] != "right_wrist_ccw90_letterbox_v1":
         raise ValueError("The training view uses a different wrist camera transform")
+    expected = {"crowded": 3000, "loose": 3000, "single": 3000, "crowded_single": 6000, "mix": 9000}
+    if not args.smoke and receipt["episodes"] != expected[receipt["layout"]]:
+        raise ValueError("The chosen training view is incomplete")
     launch = [
         "--dataset-path", str(args.view), "--embodiment-tag", "NEW_EMBODIMENT",
         "--modality-config-path", str(ROOT / "groot/g1_ft_modality.py"),
@@ -30,10 +33,11 @@ def main(args):
         [sys.executable, "-Bu", "gr00t/data/stats.py", *launch],
         cwd=args.source, env={**env, "CUDA_VISIBLE_DEVICES": ""}, check=True,
     )
+    budget = 1 if args.smoke else 12_000
     command = [
         sys.executable, "-Bu", str(ROOT / "groot/launch_finetune_local.py"), *launch,
-        "--base-model-path", str(args.base), "--output-dir", str(args.output), "--max-steps", "12000",
-        "--save-steps", "2000", "--save-total-limit", "2", "--global-batch-size", "16",
+        "--base-model-path", str(args.base), "--output-dir", str(args.output), "--max-steps", str(budget),
+        "--save-steps", str(1 if args.smoke else 2000), "--save-total-limit", "2", "--global-batch-size", "16",
         "--gradient-accumulation-steps", "2", "--learning-rate", "1e-4", "--dataloader-num-workers", "4",
         "--color-jitter-params", "brightness", "0.3", "contrast", "0.4",
         "saturation", "0.5", "hue", "0.08",
@@ -41,9 +45,9 @@ def main(args):
     if args.resume:
         command.append("--resume-from-checkpoint")
     subprocess.run(command, cwd=args.source, env=env, check=True)
-    checkpoint = args.output / "checkpoint-12000"
+    checkpoint = args.output / f"checkpoint-{budget}"
     state = json.loads((checkpoint / "trainer_state.json").read_text())
-    if state["global_step"] != 12000:
+    if state["global_step"] != budget:
         raise RuntimeError(f"Incomplete GR00T checkpoint: {checkpoint}")
 
 
@@ -53,4 +57,5 @@ if __name__ == "__main__":
         parser.add_argument(f"--{name}", type=lambda value: Path(value).resolve(), required=True)
     parser.add_argument("--qwen", type=lambda value: Path(value).resolve())
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--smoke", action="store_true")
     main(parser.parse_args())

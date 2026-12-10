@@ -1,0 +1,8 @@
+{
+  "run": "20261210_000859_C1_nutella_extra_poses_plus500",
+  "resume_index": 1893,
+  "final_index": 2393,
+  "weights_sha256": "4b88251455faa3c2f7b84750e4fd7e0a62c8fd933b8eb14199a12e3e9ee8d861",
+  "reward_source_sha256": "215518d7fb1bc4fc161f5518dc4bb9e5c147ee3b177a51eef6997021f1e90808",
+  "source_variant": "nutella_grid"
+}

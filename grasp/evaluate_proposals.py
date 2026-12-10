@@ -13,6 +13,43 @@ ROOT = Path(__file__).resolve().parent
 BOHR_GPU1 = "GPU-924938f2-9823-a53e-6abe-7c07b5e6b14c"
 
 
+def referenced_file(value, *roots):
+    source = Path(os.path.expandvars(value)).expanduser()
+    candidates = [source] if source.is_absolute() else [root / source for root in roots]
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate.resolve()
+    raise FileNotFoundError(f"Could not resolve {value!r} relative to {roots!r}")
+
+
+def portable_task(task, output, asset_root):
+    experiment = json.loads(task.read_text())
+    pose = referenced_file(experiment["start_pose"], task.parent)
+    source = referenced_file(experiment["scene_manifest"], task.parent)
+    scene = json.loads(source.read_text())
+    if asset_root:
+        for item in [scene["target"], *scene["neighbors"]]:
+            usd = item["usd"]
+            _, delimiter, relative = usd.partition("/assets_usd/")
+            if delimiter:
+                target = Path(asset_root) / "assets_usd" / relative
+                if not target.is_file():
+                    raise FileNotFoundError(target)
+                item["usd"] = str(target)
+    scene_path = output / "scene.json"
+    scene_path.write_text(json.dumps(scene, indent=2))
+    values = []
+    for value in experiment.get("env_overrides", []):
+        key, separator, raw = value.partition("=")
+        if key == "curr_anchor" and separator and raw:
+            value = f"{key}={referenced_file(raw, task.parent, pose.parent)}"
+        values.append(value)
+    experiment.update(scene_manifest=str(scene_path), start_pose=str(pose), env_overrides=values)
+    task_path = output / "experiment.json"
+    task_path.write_text(json.dumps(experiment, indent=2))
+    return task_path
+
+
 def main(args):
     env = dict(os.environ)
     if not env.get("CUDA_VISIBLE_DEVICES") or "," in env["CUDA_VISIBLE_DEVICES"]:
@@ -28,6 +65,7 @@ def main(args):
             if not path.is_file():
                 raise FileNotFoundError(path)
     args.output.mkdir(parents=True)
+    task = portable_task(args.task, args.output, env.get("RBM_ROOT"))
     for entry in args.inputs.iterdir():
         if entry.name in {"sources.json", "proposals", "clouds"} or (entry.suffix == ".npz" and entry.stem.isdigit()):
             (args.output / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
@@ -41,7 +79,7 @@ def main(args):
     )
     subprocess.run(
         [sys.executable, "-Bu", str(ROOT / "main.py"), "--checkpoint", str(args.checkpoint),
-         "--task_exp", str(args.task), "--out", str(args.output), "--paired_eval",
+         "--task_exp", str(task), "--out", str(args.output), "--paired_eval",
          "--episodes", str(len(tasks)), "--num_envs", str(len(tasks)), "--headless", "--device", "cuda:0",
          "--keep", "all", "--preview", "0", "--seed", str(args.seed), "--soft", "0",
          "--instruction", args.instruction, "--render_hw", "240", "320", "--save_hw", "180", "240",
