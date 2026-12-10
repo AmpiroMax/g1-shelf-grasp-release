@@ -2,6 +2,29 @@
   "havregryn": {
     "parent_sha256": "f29bc6dc7da831467b64a2476e028538f7087caf5d9112f77877d78c449596e1",
     "soft_end_index": 1100,
+    "historical_hold10_reference": {
+      "archive": "validation_poses_2026-09-01.zip",
+      "member": "validation_poses_2026-09-01/poses_2026-09-01/boxwide/summary.json",
+      "summary_sha256": "d929c090aac3775ad6a9aa561cb200e69efe21efb615fc4744083a97d1c9d820",
+      "checkpoint_path_in_archive": "/home/patratsky/model_zoo/boxwide_rlonly/model.pt",
+      "height_m": 0.04,
+      "hold_ticks": 10,
+      "trials": 55,
+      "successes": 45,
+      "by_pose": [
+        5,
+        5,
+        4,
+        3,
+        1,
+        5,
+        5,
+        5,
+        5,
+        5,
+        2
+      ]
+    },
     "strict_checkpoints": [
       {
         "product": "havregryn",
@@ -21,6 +44,12 @@
           "G": 52,
           "L": 50,
           "SR": 49
+        },
+        "counts_at_4cm": {
+          "R": 55,
+          "G": 52,
+          "L": 50,
+          "SR": 48
         },
         "attempts": [
           {
@@ -677,6 +706,12 @@
           "L": 51,
           "SR": 48
         },
+        "counts_at_4cm": {
+          "R": 55,
+          "G": 53,
+          "L": 51,
+          "SR": 48
+        },
         "attempts": [
           {
             "pose": 1,
@@ -1282,6 +1317,12 @@
           "G": 54,
           "L": 53,
           "SR": 48
+        },
+        "counts_at_4cm": {
+          "R": 54,
+          "G": 54,
+          "L": 52,
+          "SR": 47
         },
         "attempts": [
           {
