@@ -72,14 +72,15 @@ PHYSICS_RECEIPT="$PWD/runs/cola-common/evaluation/physics.json" \
 | `ppo/train_oreo.py` | Barilla `model_500.pt` | Две фазы до 1300 и 2000. Замер выполнен на чекпоинте 750 мягкой фазы |
 
 ```sh
-python ppo/train_barilla.py --through-parent --output runs/barilla
-python ppo/train_milk.py --parent /path/to/Barilla/model_500.pt --parent-index 500 \
-  --parent-evaluation /path/to/Barilla/results.json --end-index 1500 --output runs/milk
-python ppo/train_havregryn.py --parent /path/to/Barilla/model_500.pt --parent-index 500 \
-  --parent-evaluation /path/to/Barilla/results.json --output runs/havregryn
+python ppo/train_barilla.py --end-index 500 --output runs/barilla
+parent_dir=runs/barilla/eval_500
+python ppo/train_milk.py --parent "$parent_dir/model_500.pt" --parent-index 500 \
+  --parent-evaluation "$parent_dir/results.json" --end-index 1500 --output runs/milk
+python ppo/train_havregryn.py --parent "$parent_dir/model_500.pt" --parent-index 500 \
+  --parent-evaluation "$parent_dir/results.json" --output runs/havregryn
 ```
 
-Без `--through-parent` запуск Barilla идёт до индекса 2500. Для восстановления от архивного `model_400.pt` передайте `--parent`. При переносе загружаются модель и оптимизатор. PPO сохраняет чекпоинты на индексах, кратных 250, и в конце фазы. После каждой фазы скрипт оценивает её последний чекпоинт и сохранённые индексы с шагом 500 на общей сетке из 55 попыток. Для проверки команд без Isaac добавьте `--dry-run`.
+Команда выше обучает Barilla с нуля до индекса 500 и записывает проверенные веса и их замер в `runs/barilla/eval_500/`. При наличии готовой пары `model_500.pt` и `results.json` укажите её каталог в `parent_dir` и переходите к командам переноса. Без ограничения конечного индекса Barilla обучается до 2500, с `--through-parent` — до 1000. В обеих фазах родительской политики Barilla вероятность старта на дуге к якорю равна 0,30. Для остальных стартов сдвиг по каждой горизонтальной оси выбирается в пределах ±5 см, поворот в пределах ±0,52 рад. Для восстановления от архивного `model_400.pt` передайте `--parent`. При переносе загружаются модель и оптимизатор. PPO сохраняет чекпоинты на индексах, кратных 250, и в конце фазы. После каждой фазы скрипт оценивает её последний чекпоинт и сохранённые индексы с шагом 500 на общей сетке из 55 попыток. Для проверки команд без Isaac добавьте `--dry-run`.
 
 Для Oreo, молока и HavreGryn включён `approach_new_minimum=1` в обеих фазах. Вес подвода равен 3. После первого такта и до подтверждённого хвата считается положительный прирост относительно наименьшего расстояния от кончиков пальцев до поверхности товара за эпизод. Минимум обновляется и при скорости товара от 5 см/с, когда за сам подвод награда равна нулю. Смена формулы исключает повторное начисление за уже пройденный отрезок.
 
