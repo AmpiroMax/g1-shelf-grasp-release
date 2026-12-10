@@ -1,0 +1,15 @@
+--- capped_train_scene.py
++++ base_train_scene.py
+@@ -152,12 +152,6 @@
+         "policy_arch": args_cli.arch,
+         "tf": {"window": args_cli.tf_window, "layers": args_cli.tf_layers, "heads": args_cli.tf_heads, "ff": args_cli.tf_ff},
+     }
+-    import inspect, hashlib
+-    actual = Path(inspect.getsourcefile(type(env.unwrapped))).resolve()
+-    assert actual == Path(__file__).with_name("scene_env.py").resolve()
+-    assert env.unwrapped.cfg.grasp_reward_budget == 80
+-    exp["reward_source_sha256"] = hashlib.sha256(actual.read_bytes()).hexdigest()
+-    exp["grasp_reward_budget"] = env.unwrapped.cfg.grasp_reward_budget
+     (log_dir / "experiment.json").write_text(json.dumps(exp, indent=1))
+     for f in (args_cli.manifest, args_cli.pose):
+         shutil.copy(_GP.resolve_data(f), log_dir / Path(f).name)

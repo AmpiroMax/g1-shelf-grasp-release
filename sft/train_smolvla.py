@@ -6,9 +6,12 @@ import subprocess
 import sys
 
 
+from release_view import LAYOUT_SIZES
+
+
 ROOT = Path(__file__).resolve().parent
 RELEASE = ROOT.parent / "dataset"
-LAYOUTS = ("crowded", "loose", "single", "crowded_single", "mix")
+LAYOUTS = tuple(LAYOUT_SIZES)
 PRODUCTS = ("cola", "nutella", "barilla", "havregryn", "milk", "oreo")
 
 

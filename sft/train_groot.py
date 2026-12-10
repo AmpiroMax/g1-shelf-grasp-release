@@ -8,16 +8,14 @@ import subprocess
 import sys
 
 
+from release_view import read_view
+
+
 ROOT = Path(__file__).resolve().parent / "finetune"
 
 
 def main(args):
-    receipt = json.loads((args.view / "queue_data.json").read_text())
-    if receipt["camera"] != "right_wrist_ccw90_letterbox_v1":
-        raise ValueError("The training view uses a different wrist camera transform")
-    expected = {"crowded": 3000, "loose": 3000, "single": 3000, "crowded_single": 6000, "mix": 9000}
-    if not args.smoke and receipt["episodes"] != expected[receipt["layout"]]:
-        raise ValueError("The chosen training view is incomplete")
+    read_view(args.view, allow_partial=args.smoke)
     launch = [
         "--dataset-path", str(args.view), "--embodiment-tag", "NEW_EMBODIMENT",
         "--modality-config-path", str(ROOT / "groot/g1_ft_modality.py"),

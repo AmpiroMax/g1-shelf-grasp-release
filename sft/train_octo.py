@@ -9,6 +9,9 @@ import subprocess
 import sys
 
 
+from release_view import read_view
+
+
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components"))
 
@@ -18,12 +21,7 @@ def main(args):
 
     view = args.view
     work = args.output
-    receipt = json.loads((view / "queue_data.json").read_text())
-    if receipt["camera"] != "right_wrist_ccw90_letterbox_v1":
-        raise ValueError("The training view uses a different wrist camera transform")
-    expected = {"crowded": 3000, "loose": 3000, "single": 3000, "crowded_single": 6000, "mix": 9000}
-    if not args.smoke and not args.probe and receipt["episodes"] != expected[receipt["layout"]]:
-        raise ValueError("The chosen training view is incomplete")
+    receipt = read_view(view, allow_partial=args.smoke or args.probe)
     work.mkdir(parents=True, exist_ok=True)
     runtime = work / "runtime"
     runtime.mkdir(exist_ok=True)

@@ -1,0 +1,11 @@
+--- capped_scene_env.py
++++ base_scene_env.py
+@@ -1068,7 +1068,7 @@
+         r_armshelf = cfg.pen_arm_shelf * arm_touch.float()
+ 
+         # бонус за полный обхват пятью пальцами (фильтрованные контакты)
+-        r_five = cfg.rew_all_five * (contacts.all(dim=-1) & valid_grasp & in_budget).float()
++        r_five = cfg.rew_all_five * (contacts.all(dim=-1) & valid_grasp).float()
+ 
+         # штраф за горизонтальное волочение: в хвате объект должен идти ВВЕРХ.
+         # Считаем избыток горизонтальной скорости над вертикальной.

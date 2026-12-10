@@ -1,0 +1,25 @@
+--- capped_train_scene.py
++++ nutella_grid_train_scene.py
+@@ -152,12 +152,6 @@
+         "policy_arch": args_cli.arch,
+         "tf": {"window": args_cli.tf_window, "layers": args_cli.tf_layers, "heads": args_cli.tf_heads, "ff": args_cli.tf_ff},
+     }
+-    import inspect, hashlib
+-    actual = Path(inspect.getsourcefile(type(env.unwrapped))).resolve()
+-    assert actual == Path(__file__).with_name("scene_env.py").resolve()
+-    assert env.unwrapped.cfg.grasp_reward_budget == 80
+-    exp["reward_source_sha256"] = hashlib.sha256(actual.read_bytes()).hexdigest()
+-    exp["grasp_reward_budget"] = env.unwrapped.cfg.grasp_reward_budget
+     (log_dir / "experiment.json").write_text(json.dumps(exp, indent=1))
+     for f in (args_cli.manifest, args_cli.pose):
+         shutil.copy(_GP.resolve_data(f), log_dir / Path(f).name)
+@@ -206,6 +200,9 @@
+                   f"прогрев критика {train_cfg['algorithm'].get('actor_freeze_iters', 0)} ит.", flush=True)
+ 
+     runner.learn(num_learning_iterations=args_cli.max_iterations, init_at_random_ep_len=True)
++    counts = env.unwrapped._base_pose_counts.tolist()
++    from start_audit import store
++    store('training_pose_mix.json', dict(grid=counts[:-2], uniform=counts[-2], anchor=counts[-1]))
+     env.close()
+ 
+ 

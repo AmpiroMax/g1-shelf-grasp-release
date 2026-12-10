@@ -19,6 +19,22 @@ def read(path):
     return json.loads(path.read_text())
 
 
+def recorded_source(variant, module, expected_digest):
+    sources = ROOT / "recorded/sources"
+    name = f"{variant}_{module}.py"
+    archived_digest = read(sources / "sha256.json")[name]
+    base = (sources / f"capped_{module}.py").resolve(strict=True)
+    if variant == "capped":
+        content = base.read_bytes()
+    else:
+        delta = sources / f"{variant}_{module}.patch"
+        content = subprocess.check_output(["patch", "-s", "-f", "-F", "0", "-o", "-", str(base), str(delta)])
+    digest = hashlib.sha256(content).hexdigest()
+    if digest != archived_digest or (expected_digest is not None and digest != expected_digest):
+        raise ValueError(f"Recorded source checksum mismatch: {name}")
+    return content, digest
+
+
 def launch(sku, *, ablations=()):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=lambda value: Path(value).resolve(), required=True)
@@ -50,18 +66,10 @@ def launch(sku, *, ablations=()):
         exp, receipt = read(phase / "experiment.json"), read(phase / "receipt.json")
         runtime = args.output / phase.name / "runtime"
         variant = receipt.get("source_variant", "capped" if exp.get("reward_source_sha256") else "base")
-        sources = root / "sources"
-        original = sources / f"{variant}_scene_env.py"
-        with original.open("rb") as stream:
-            digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        expected_digest = receipt.get("reward_source_sha256", exp.get("reward_source_sha256", digest))
-        if digest != expected_digest:
-            raise RuntimeError(f"Reward source checksum mismatch: {phase}")
-        trainer = sources / f"{receipt.get('training_source_variant', variant)}_train_scene.py"
-        with trainer.open("rb") as stream:
-            trainer_digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        if trainer_digest != receipt.get("training_source_sha256", trainer_digest):
-            raise RuntimeError(f"Training source checksum mismatch: {phase}")
+        original, digest = recorded_source(variant, "scene_env", receipt.get(
+            "reward_source_sha256", exp.get("reward_source_sha256")))
+        trainer, trainer_digest = recorded_source(receipt.get("training_source_variant", variant),
+                                                 "train_scene", receipt.get("training_source_sha256"))
         command = stage_command(sku, phase, runtime, exp, receipt, parent)
         if args.dry_run:
             print(json.dumps({"phase": phase.name, "command": command, "reward_source_sha256": digest,
@@ -73,8 +81,8 @@ def launch(sku, *, ablations=()):
         runtime.mkdir(parents=True)
         for path in (ROOT / "runtime").glob("*.py"):
             shutil.copyfile(path, runtime / path.name)
-        shutil.copyfile(original, runtime / "scene_env.py")
-        shutil.copyfile(trainer, runtime / "train_scene.py")
+        (runtime / "scene_env.py").write_bytes(original)
+        (runtime / "train_scene.py").write_bytes(trainer)
         env = dict(os.environ, PHYSICS_RECEIPT=str(runtime.parent / "physics.json"))
         with (runtime.parent / "train.log").open("x") as log:
             print(json.dumps(command), file=log, flush=True)

@@ -5,6 +5,9 @@ from pathlib import Path
 import sys
 
 
+from release_view import LAYOUT_SIZES
+
+
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components"))
 
@@ -26,7 +29,7 @@ def main(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--layout", choices=("crowded", "loose", "single", "crowded_single", "mix"), required=True)
+    parser.add_argument("--layout", choices=LAYOUT_SIZES, required=True)
     parser.add_argument("--release", type=lambda value: Path(value).resolve(), default=ROOT.parent / "dataset")
     parser.add_argument("--output", type=lambda value: Path(value).resolve(), required=True)
     parser.add_argument("--ffmpeg", type=Path, default=Path("ffmpeg"))

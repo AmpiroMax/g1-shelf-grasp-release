@@ -1,0 +1,59 @@
+--- capped_scene_env.py
++++ nutella_grid_scene_env.py
+@@ -57,6 +57,7 @@
+     start_pose: str = ""              # путь к start_pose JSON (7 суставов руки)
+     # старт-куррикулум: доля эпизодов стартует на CEM-дуге к якорю-хвату,
+     # чтобы разведка увидела окрестность обхвата (для широких объектов)
++    base_pose_grid: str = ""       # optional fixed starts overlaid on free resets
+     curr_anchor: str = ""             # путь к grasp_anchor JSON; "" = выкл
+     curr_frac: float = 0.0            # доля эпизодов на дуге
+     curr_alpha_max: float = 0.9       # макс. продвижение к якорю (1 = сам якорь)
+@@ -314,6 +315,13 @@
+             assert d["joint_names"] == RIGHT_ARM_JOINT_NAMES, "joint order mismatch"
+             self._start_arm_q = torch.tensor(
+                 d["arm_q"], dtype=torch.float32, device=self.device)   # (7,)
++        self._base_pose_grid = None
++        if cfg.base_pose_grid:
++            plan = _GP.jloads(_GP.resolve_data(cfg.base_pose_grid).read_text())
++            self._base_pose_grid = torch.tensor([row[1:] for row in plan["poses"]], device=self.device)
++            self._base_pose_weights = torch.tensor(plan["weights"], dtype=torch.float32, device=self.device)
++            self._base_pose_probability = plan["fraction_of_free"]
++            self._base_pose_counts = torch.zeros(len(plan["poses"]) + 2, dtype=torch.long, device=self.device)
+         self._anchor_arm_q = None
+         if cfg.curr_anchor:
+             a = _GP.jloads(_GP.resolve_data(cfg.curr_anchor).read_text())
+@@ -538,13 +546,23 @@
+             free = (~on_arc).float()          # якорным базу не крутим
+             yaw = (torch.rand(n, device=dev) * 2 - 1) \
+                 * self.cfg.robot_yaw_range * free
++            shift = (torch.rand(n, 2, device=dev) * 2 - 1) \
++                * self.cfg.robot_pos_range * free.unsqueeze(1)
++            if self._base_pose_grid is not None:
++                selected = (~on_arc) & (torch.rand(n, device=dev) < self._base_pose_probability)
++                ids = torch.multinomial(self._base_pose_weights, n, replacement=True)
++                poses = self._base_pose_grid[ids]
++                yaw = torch.where(selected, poses[:, 0], yaw)
++                shift = torch.where(selected[:, None], poses[:, 1:], shift)
++                uniform = len(self._base_pose_grid)
++                bins = torch.where(selected, ids, uniform + on_arc.long())
++                self._base_pose_counts.scatter_add_(0, bins, torch.ones_like(ids))
+             half = yaw * 0.5
+             qz = torch.stack([torch.cos(half), torch.zeros_like(half),
+                               torch.zeros_like(half), torch.sin(half)], dim=-1)
+             new_q = quat_mul(qz, base[:, 3:7])
+             pos = base[:, :3]
+-            pos[:, :2] += (torch.rand(n, 2, device=dev) * 2 - 1) \
+-                * self.cfg.robot_pos_range * free.unsqueeze(1)
++            pos[:, :2] += shift
+             self.robot.write_root_pose_to_sim(
+                 torch.cat([pos + org, new_q], dim=-1), env_ids=env_ids)
+             self.robot.write_root_velocity_to_sim(
+@@ -1068,7 +1086,7 @@
+         r_armshelf = cfg.pen_arm_shelf * arm_touch.float()
+ 
+         # бонус за полный обхват пятью пальцами (фильтрованные контакты)
+-        r_five = cfg.rew_all_five * (contacts.all(dim=-1) & valid_grasp & in_budget).float()
++        r_five = cfg.rew_all_five * (contacts.all(dim=-1) & valid_grasp).float()
+ 
+         # штраф за горизонтальное волочение: в хвате объект должен идти ВВЕРХ.
+         # Считаем избыток горизонтальной скорости над вертикальной.
