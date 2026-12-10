@@ -1,0 +1,1010 @@
+{
+  "seed": 804,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_MILK_BetaniaMilk_2_0_0",
+    "prefix": "food.MILK.BetaniaMilk",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+    "pos": [
+      0.3661574899089566,
+      -0.3512470895597328,
+      0.981
+    ],
+    "yaw": 0.8552980078580408,
+    "dims": [
+      0.07581019774079323,
+      0.07637999206781387,
+      0.2039999955185074
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.3533210192500068,
+        0.5923894456732913,
+        0.981
+      ],
+      "yaw": 1.4002490092697988,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.42299075268859576,
+        0.5989885709379124,
+        0.981
+      ],
+      "yaw": 0.10127238383666981,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.48485618746264936,
+        0.5989913863491431,
+        0.981
+      ],
+      "yaw": -1.4741507110613528,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.5520610643158653,
+        0.594601533517032,
+        0.981
+      ],
+      "yaw": -2.978559214426018,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.6120270001837721,
+        0.5995127821745198,
+        0.981
+      ],
+      "yaw": -4.479993957568238,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_5",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.682846993577333,
+        0.6002364263934185,
+        0.981
+      ],
+      "yaw": -0.7054454196539544,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 5
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_0_6",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.7439448216310802,
+        0.593907519360654,
+        0.981
+      ],
+      "yaw": 0.7591317328458729,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 6
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.34878226224228825,
+        0.49349121428445175,
+        0.981
+      ],
+      "yaw": 0.9457791832369882,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.41328517843028284,
+        0.49985442539192915,
+        0.981
+      ],
+      "yaw": 0.9401473415806008,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.4856449727053711,
+        0.4989798666385254,
+        0.981
+      ],
+      "yaw": -1.4555846890386155,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.5454384053438157,
+        0.5004618962386645,
+        0.981
+      ],
+      "yaw": 0.0128526355967864,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.6188702701972378,
+        0.49948826756275105,
+        0.981
+      ],
+      "yaw": 0.7380348831126682,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_5",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.6823621115813202,
+        0.4944184162504456,
+        0.981
+      ],
+      "yaw": 1.1622521044088412,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 5
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_1_6",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.7464940611039237,
+        0.4922669605208966,
+        0.981
+      ],
+      "yaw": -2.0134637655665064,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 6
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.35522693761672586,
+        0.39190852519344455,
+        0.981
+      ],
+      "yaw": -0.13026602511736485,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.41709580245487843,
+        0.3986789961507445,
+        0.981
+      ],
+      "yaw": -4.109222265577343,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.48228878725464347,
+        0.39307144896461804,
+        0.981
+      ],
+      "yaw": -3.6162244687806933,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.5493997621379346,
+        0.40092926977790916,
+        0.981
+      ],
+      "yaw": -3.7486596437481725,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.6184939707064538,
+        0.40000720200753753,
+        0.981
+      ],
+      "yaw": -1.4146674793163183,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_5",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.673964774762234,
+        0.39142744928198175,
+        0.981
+      ],
+      "yaw": 0.2976265212175768,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 5
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaZeroSugarByte_2_2_6",
+      "prefix": "food.DRINKS_SODA.Coca-ColaZeroSugarByte",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/coca-_cola_zero_sugar_byte_no_base_rotated/coca-_cola_zero_sugar_byte_no_base_rotated.usd",
+      "pos": [
+        0.7403500898242348,
+        0.4017638913416016,
+        0.981
+      ],
+      "yaw": -3.6107616097601523,
+      "dims": [
+        0.045233383774757385,
+        0.04523342289030552,
+        0.11500000105844754
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 6
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_0_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.36177110961489833,
+        0.28345560542283654,
+        0.981
+      ],
+      "yaw": 0.8999379934201501,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_0_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.4390124693116522,
+        0.2791857150658224,
+        0.981
+      ],
+      "yaw": -0.008498526030243703,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_0_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.5265509687145984,
+        0.2738575032486844,
+        0.981
+      ],
+      "yaw": -2.78571504691495,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_0_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6011842497398803,
+        0.28025135870185425,
+        0.981
+      ],
+      "yaw": -3.933934456337587,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_0_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6929202155465288,
+        0.2794726299949185,
+        0.981
+      ],
+      "yaw": -1.3837642306157814,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_1_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.36399844645322366,
+        0.159613968010858,
+        0.981
+      ],
+      "yaw": -3.721169028833485,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_1_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.44745726524066526,
+        0.16817632431660626,
+        0.981
+      ],
+      "yaw": -0.03917333691133429,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_1_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.5273988257235507,
+        0.1646254942730812,
+        0.981
+      ],
+      "yaw": -2.574551338999892,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_1_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6077933850132293,
+        0.16273067003917477,
+        0.981
+      ],
+      "yaw": 0.283508553273502,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_1_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6852243382973741,
+        0.16461662574923622,
+        0.981
+      ],
+      "yaw": 0.6435619866746167,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_2_0",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.35689044362617806,
+        0.0435637830063319,
+        0.981
+      ],
+      "yaw": 1.4678846714047413,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_2_1",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.4452408396741112,
+        0.044069469381534866,
+        0.981
+      ],
+      "yaw": -1.4147017811150047,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_2_2",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.5277636766374988,
+        0.0501678015028559,
+        0.981
+      ],
+      "yaw": -0.6600263258215548,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_2_3",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6017066860878831,
+        0.04293410840944159,
+        0.981
+      ],
+      "yaw": 1.2954169066807442,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Coca_ColaOriginal0_33L_2_2_4",
+      "prefix": "food.DRINKS_SODA.Coca-ColaOriginal0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/old_coca_cola_can_rotated/old_coca_cola_can_rotated.usd",
+      "pos": [
+        0.6915371245272182,
+        0.051207912147515564,
+        0.981
+      ],
+      "yaw": -1.8190857283444237,
+      "dims": [
+        0.06183181703090668,
+        0.061831820756196976,
+        0.11500000312924386
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 4
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_0_0",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.3649008091329823,
+        -0.04358682690425554,
+        0.981
+      ],
+      "yaw": 1.0200158471816092,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_0_1",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.47573296508535023,
+        -0.04325883606172761,
+        0.981
+      ],
+      "yaw": -2.4426376679564457,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_0_2",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.57151277192874,
+        -0.044269638952722276,
+        0.981
+      ],
+      "yaw": -4.305176080831253,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_0_3",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.673890005272105,
+        -0.03979068821967938,
+        0.981
+      ],
+      "yaw": -3.0600528014973065,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_1_0",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.372906848426322,
+        -0.17432149426758478,
+        0.981
+      ],
+      "yaw": -2.9692552280939988,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_1_1",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.4732332884043343,
+        -0.175153802519508,
+        0.981
+      ],
+      "yaw": 0.3918423828018147,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_1_2",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.5656304083374717,
+        -0.18074206466201756,
+        0.981
+      ],
+      "yaw": -3.695772879138576,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_STRONG_ALCO_SwabianCraftingGingerGin_2_1_3",
+      "prefix": "food.STRONG_ALCO.SwabianCraftingGingerGin",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/ginger_gin_rotated/ginger_gin_rotated.usd",
+      "pos": [
+        0.6736707795587822,
+        -0.17167390942072985,
+        0.981
+      ],
+      "yaw": -0.13142081142828577,
+      "dims": [
+        0.08069656789302826,
+        0.08053860068321228,
+        0.20999999344906337
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_1",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.4608156903164075,
+        -0.35224938285111085,
+        0.981
+      ],
+      "yaw": 1.3630189420828351,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_2",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.5653714954360555,
+        -0.35378789636466823,
+        0.981
+      ],
+      "yaw": -3.8801266279897346,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_3",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.653335490872982,
+        -0.3509913693389204,
+        0.981
+      ],
+      "yaw": -2.745117252914151,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_1_0",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.36724389957597997,
+        -0.4775565628866018,
+        0.981
+      ],
+      "yaw": -0.5175236614590366,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_1_1",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.4628720983899691,
+        -0.4743283523098268,
+        0.981
+      ],
+      "yaw": -3.8172317831344564,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_1_2",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.5608998645500016,
+        -0.48016626894627856,
+        0.981
+      ],
+      "yaw": 0.3760826423002488,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_1_3",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.6514460397576836,
+        -0.4825125921849974,
+        0.981
+      ],
+      "yaw": 1.565221884210227,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 1.5,
+    "shelf_friction": 1.5
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

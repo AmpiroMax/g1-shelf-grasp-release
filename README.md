@@ -35,6 +35,9 @@ tar -xf dataset/shards/oreo-crowded.tar -C dataset
 
 ## Код
 
+- PPO по товарам: [Coca-Cola](ppo/train_cola.py), [Nutella](ppo/train_nutella.py), [Barilla](ppo/train_barilla.py), [молоко](ppo/train_milk.py), [Oreo](ppo/train_oreo.py), [HavreGryn](ppo/train_havregryn.py).
+- SFT на релизном корпусе: [GR00T](sft/train_groot.py), [Octo](sft/train_octo.py), [SmolVLA](sft/train_smolvla.py).
+- [Исполнение предсказаний позы](grasp/evaluate_proposals.py) для DexGraspNet 2.0, GraspTTA и ISAGrasp.
 - [Замеры PPO](ppo/evaluate_milestones.py) сохраняют запрошенный и фактический номер обновления и SHA-256 весов. Для исторических прогонов берётся первый доступный чекпоинт после границы.
 - [Упаковка корпуса](dataset/package_release.py) проверяет 9 000 SHA-256 и балансировку набора, группирует файлы по товарам и выкладкам и регистрирует их в Git LFS.
 

@@ -28,6 +28,7 @@ parser.add_argument("--num_envs", type=int, default=1024)
 parser.add_argument("--max_iterations", type=int, default=3000)
 parser.add_argument("--run_name", type=str, default="")
 parser.add_argument("--resume", type=str, default=None)
+parser.add_argument("--require-full-resume", action="store_true")
 parser.add_argument("--logger", type=str, default="tensorboard")
 parser.add_argument("--seed", type=int, default=42)
 parser.add_argument("--object", type=str, default="cola_can")   # для train_cfg
@@ -162,6 +163,8 @@ def main():
         try:
             runner.load(args_cli.resume)
         except (RuntimeError, KeyError):
+            if args_cli.require_full_resume:
+                raise
             # BC-претрейн содержит только актора (memory_a + actor); критик,
             # нормализаторы и aux-головы остаются в начальной инициализации
             import torch as _t
