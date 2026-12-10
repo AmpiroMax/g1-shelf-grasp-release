@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-
+from device import check_training_device
 from release_view import read_view
 
 
@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent / "finetune"
 
 
 def main(args):
+    check_training_device()
     read_view(args.view, allow_partial=args.smoke)
     launch = [
         "--dataset-path", str(args.view), "--embodiment-tag", "NEW_EMBODIMENT",

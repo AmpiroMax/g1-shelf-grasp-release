@@ -8,7 +8,7 @@ import shutil
 import subprocess
 import sys
 
-
+from device import check_training_device
 from release_view import read_view
 
 
@@ -17,6 +17,8 @@ sys.path.insert(0, str(ROOT / "components"))
 
 
 def main(args):
+    if not args.probe:
+        check_training_device()
     from octo_statistics import record_completion, snapshot
 
     view = args.view
@@ -52,7 +54,7 @@ def main(args):
     (work / "matching.json").write_text(json.dumps(matching))
     subprocess.run(
         [str(args.input_python), str(runtime / "octo_matched_input.py"), str(work), "dense", str(runtime), "--probe"],
-        check=True,
+        env={**os.environ, "CUDA_VISIBLE_DEVICES": ""}, check=True,
     )
     if args.probe:
         return

@@ -5,7 +5,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-
+from device import check_training_device
 from release_view import LAYOUT_SIZES
 
 
@@ -16,6 +16,7 @@ PRODUCTS = ("cola", "nutella", "barilla", "havregryn", "milk", "oreo")
 
 
 def main(args):
+    check_training_device()
     command = [
         sys.executable, "-Bu", str(ROOT / "components/train_sft.py"),
         "--matched-layout", args.layout, "--matched-manifest", str(args.release / "manifest.jsonl"),
