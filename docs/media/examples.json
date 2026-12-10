@@ -1,0 +1,17 @@
+{
+  "cola": {
+    "start_id": "6cf1f144074da76081a1fff8290771a36c68120bfd7b002cbeb36de116f19837",
+    "episode": "cola/68b64956e1a1180d4b75ffeae27dfd0471e4c46e9f6d2f1b04036f6cf64fa5b8.npz",
+    "sha256": "68b64956e1a1180d4b75ffeae27dfd0471e4c46e9f6d2f1b04036f6cf64fa5b8"
+  },
+  "nutella": {
+    "start_id": "862d69d623f9394dd94475fbc5d22b6b4ccee26b736676d6e00eccb11b6ba024",
+    "episode": "nutella/94892677f9600def8418516c66468af8c0207febeaba115247ff3a76042414bb.npz",
+    "sha256": "94892677f9600def8418516c66468af8c0207febeaba115247ff3a76042414bb"
+  },
+  "oreo": {
+    "start_id": "4a4d1c3938b66c493413619c292c46b69e9bd07f32eef3cb89c9b7d0d7685593",
+    "episode": "oreo/d066c30e6e3d8032db88c6b33044daf61640cc6058976ae6e2ce1fba157f62ec.npz",
+    "sha256": "d066c30e6e3d8032db88c6b33044daf61640cc6058976ae6e2ce1fba157f62ec"
+  }
+}

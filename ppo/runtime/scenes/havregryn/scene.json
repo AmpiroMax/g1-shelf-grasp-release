@@ -1,0 +1,98 @@
+{
+  "seed": 803,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_COOKING_HavreGrynOats_2_0_0",
+    "prefix": "food.COOKING.HavreGrynOats",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/package_of_oats_havre_gryn_rotated/package_of_oats_havre_gryn_rotated.usd",
+    "pos": [
+      0.3920206025665385,
+      -0.03942786731196019,
+      0.981
+    ],
+    "yaw": -1.5889323604827055,
+    "dims": [
+      0.08288966119289398,
+      0.11728966236114502,
+      0.21999999880790713
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_COOKING_HavreGrynOats_2_0_0_left",
+      "prefix": "food.COOKING.HavreGrynOats",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/package_of_oats_havre_gryn_rotated/package_of_oats_havre_gryn_rotated.usd",
+      "pos": [
+        0.3920206025665385,
+        0.08357521505819412,
+        0.981
+      ],
+      "yaw": -1.5889323604827055,
+      "dims": [
+        0.08288966119289398,
+        0.11728966236114502,
+        0.21999999880790713
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_COOKING_HavreGrynOats_2_0_0_right",
+      "prefix": "food.COOKING.HavreGrynOats",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/package_of_oats_havre_gryn_rotated/package_of_oats_havre_gryn_rotated.usd",
+      "pos": [
+        0.3920206025665385,
+        -0.1624309496821145,
+        0.981
+      ],
+      "yaw": -1.5889323604827055,
+      "dims": [
+        0.08288966119289398,
+        0.11728966236114502,
+        0.21999999880790713
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_COOKING_HavreGrynOats_2_0_0_back",
+      "prefix": "food.COOKING.HavreGrynOats",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/package_of_oats_havre_gryn_rotated/package_of_oats_havre_gryn_rotated.usd",
+      "pos": [
+        0.5487941835294905,
+        -0.03942786731196019,
+        0.981
+      ],
+      "yaw": -1.5889323604827055,
+      "dims": [
+        0.08288966119289398,
+        0.11728966236114502,
+        0.21999999880790713
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

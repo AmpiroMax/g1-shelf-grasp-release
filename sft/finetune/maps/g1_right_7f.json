@@ -1,0 +1,52 @@
+{
+  "name": "g1_inspire_right_7f",
+  "comment": "G1 + Inspire, правая рука: датасет cola_7f_s1 (record_lerobot.py, учитель C1_f7sftr_pick_D_s1). Поля state/action = vla/lerobot_layout.py (22/13), как у SmolVLA.",
+  "fps": 25,
+  "image_hw": [240, 320],
+  "cameras": {"head": "img_head", "wrist_right": "img_wrist_right", "wrist_left": "img_wrist_left"},
+  "instruction": "Pick up the cola can from the shelf.",
+
+  "state": [
+    {"name": "right_arm", "src": "body_q", "joints": "RIGHT_ARM"},
+    {"name": "right_hand", "src": "fig6d_right"},
+    {"name": "right_ee", "src": "ee_right_pelvis", "tf": "xyzquat_to_xyzrot6d"}
+  ],
+  "action": [
+    {"name": "right_arm", "src": "targets19", "select": "last", "cols": [0, 7],
+     "rep": "relative", "chunk_key": "right_arm_q"},
+    {"name": "right_hand", "src": "targets19", "select": "last", "cols": [7, 19], "tf": "inspire12_to_fig6d",
+     "rep": "absolute", "chunk_key": "fig6d_right", "chunk_clip": [0.0, 1.0]}
+  ],
+
+  "groot": {
+    "action_horizon": 16,
+    "video_delta_indices": [0],
+    "state_dropout_prob": 0.2
+  },
+
+  "wla": {
+    "comment": "UnifoLM_WBT: позы инструмента считаются кодом (FK целей руки + смещение инструмента wbt_tool_frames.json) в системе frame; остальные поля -- по spec. Ключи -- как в G1_WBT_Inspire.",
+    "fps": 30,
+    "image_hw": [336, 448],
+    "frame": "heading",
+    "waist_q": {"src": "body_q", "joints": "WAIST"},
+    "arm_q_action": {
+      "left": {"src": "body_q", "joints": "LEFT_ARM"},
+      "right": {"src": "targets19", "select": "last", "cols": [0, 7]}
+    },
+    "fields": {
+      "observation.state.left_fig6d": {"src": "fig6d_left"},
+      "observation.state.right_fig6d": {"src": "fig6d_right"},
+      "observation.state.waist_state_joint": {"src": "body_q", "joints": "WAIST"},
+      "observation.state.left_leg": {"src": "body_q", "joints": "LEFT_LEG"},
+      "observation.state.right_leg": {"src": "body_q", "joints": "RIGHT_LEG"},
+      "observation.state.state_base_rot": {"concat": [{"src": "gravity_b"}, {"src": "omega_b"}]},
+      "action.left_fig6d": {"src": "fig6d_left"},
+      "action.right_fig6d": {"src": "targets19", "select": "last", "cols": [7, 19], "tf": "inspire12_to_fig6d", "clip": [0.0, 1.0]},
+      "action.waist_action_joint": {"src": "body_q", "joints": "WAIST"},
+      "action.left_leg": {"src": "body_q", "joints": "LEFT_LEG"},
+      "action.right_leg": {"src": "body_q", "joints": "RIGHT_LEG"},
+      "action.base_command": {"concat": [{"const": [0.0, 0.0, 0.0]}, {"src": "pelvis_height"}]}
+    }
+  }
+}

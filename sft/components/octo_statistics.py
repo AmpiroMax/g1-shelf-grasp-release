@@ -1,0 +1,35 @@
+"""Preserve the exact G1 scales from the view consumed by Octo during SFT."""
+import hashlib
+import json
+from pathlib import Path
+
+
+def snapshot(study, view):
+    metadata = json.loads((view / 'queue_data.json').read_bytes())
+    stats = (view / 'meta/stats.json').read_bytes()
+    scales = json.loads(stats)
+    for name, width in [('action', 13), ('observation.state', 22)]:
+        for field in ('mean', 'std'):
+            values = scales[name][field]
+            if len(values) != width:
+                raise ValueError(f'{name}.{field} has {len(values)} values, expected {width}')
+    path = study / 'sft_normalizer.json'
+    if path.exists() and path.read_bytes() != stats:
+        raise ValueError(f'Normalization changed for {study}')
+    if not path.exists():
+        tmp = path.with_suffix('.partial')
+        tmp.write_bytes(stats)
+        tmp.replace(path)
+    return dict(corpus_sha256=metadata['corpus_sha256'], layout=metadata['layout'],
+                sha256=hashlib.sha256(stats).hexdigest())
+
+
+def for_eval(study):
+    receipt = json.loads((study / 'complete.json').read_bytes())
+    metadata = receipt['normalizer']
+    path = study / 'sft_normalizer.json'
+    if (metadata['corpus_sha256'] != receipt['corpus_sha256'] or
+            metadata['layout'] != receipt['layout'] or
+            metadata['sha256'] != hashlib.sha256(path.read_bytes()).hexdigest()):
+        raise ValueError(f'Octo checkpoint and normalizer do not match in {study}')
+    return path

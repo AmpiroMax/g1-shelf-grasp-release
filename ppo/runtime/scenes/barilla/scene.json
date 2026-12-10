@@ -1,0 +1,98 @@
+{
+  "seed": 802,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_0",
+    "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+    "pos": [
+      0.3950356364363506,
+      0.4496254295955778,
+      0.981
+    ],
+    "yaw": -1.5605645405174668,
+    "dims": [
+      0.07573424279689789,
+      0.12075914815068245,
+      0.18000001058472348
+    ],
+    "board": 2,
+    "col": 1,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_0_left",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.3950356364363506,
+        0.5645912683752372,
+        0.981
+      ],
+      "yaw": -1.5605645405174668,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_0_right",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.3950356364363506,
+        0.3346595908159183,
+        0.981
+      ],
+      "yaw": -1.5605645405174668,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_0_back",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.5545633466034205,
+        0.4496254295955778,
+        0.981
+      ],
+      "yaw": -1.5605645405174668,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

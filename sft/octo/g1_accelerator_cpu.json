@@ -1,0 +1,13 @@
+{
+  "device": "TFRT_CPU_0",
+  "jax": "0.4.20",
+  "loss": 53.05410385131836,
+  "loss_after_gradient_step": 52.99562454223633,
+  "gradient_norm": 584.972412109375,
+  "token_shape": [
+    1,
+    2,
+    1,
+    384
+  ]
+}

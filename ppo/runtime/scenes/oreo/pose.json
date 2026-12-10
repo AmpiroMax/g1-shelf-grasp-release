@@ -1,0 +1,25 @@
+{
+ "joint_names": [
+  "right_shoulder_pitch_joint",
+  "right_shoulder_roll_joint",
+  "right_shoulder_yaw_joint",
+  "right_elbow_joint",
+  "right_wrist_roll_joint",
+  "right_wrist_pitch_joint",
+  "right_wrist_yaw_joint"
+ ],
+ "arm_q": [
+  -0.3754849135875702,
+  -0.6679709553718567,
+  -0.07905907928943634,
+  -0.5892065763473511,
+  -0.18033084273338318,
+  0.6617713570594788,
+  0.13938991725444794
+ ],
+ "cem_loss": -7.0,
+ "zero_noise_ok_frac": 0.890625,
+ "train_noise_ok_frac": 0.833984375,
+ "valid_grasp_zero": 0.8203125,
+ "manifest": "scene_boxnarrow.json"
+}

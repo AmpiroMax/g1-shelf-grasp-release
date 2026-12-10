@@ -1,0 +1,98 @@
+{
+  "seed": 804,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_MILK_BetaniaMilk_2_0_0",
+    "prefix": "food.MILK.BetaniaMilk",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+    "pos": [
+      0.3661574899089566,
+      -0.3512470895597328,
+      0.981
+    ],
+    "yaw": 0.8552980078580408,
+    "dims": [
+      0.07581019774079323,
+      0.07637999206781387,
+      0.2039999955185074
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_0_left",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.3661574899089566,
+        -0.23192330950474682,
+        0.981
+      ],
+      "yaw": 0.8552980078580408,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_0_right",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.3661574899089566,
+        -0.4705708696147187,
+        0.981
+      ],
+      "yaw": 0.8552980078580408,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_MILK_BetaniaMilk_2_0_0_back",
+      "prefix": "food.MILK.BetaniaMilk",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/brazilian_milk_bottle/brazilian_milk_bottle.usd",
+      "pos": [
+        0.48553755016120426,
+        -0.3512470895597328,
+        0.981
+      ],
+      "yaw": 0.8552980078580408,
+      "dims": [
+        0.07581019774079323,
+        0.07637999206781387,
+        0.2039999955185074
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}
