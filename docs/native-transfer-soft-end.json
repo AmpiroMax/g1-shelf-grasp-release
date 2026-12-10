@@ -574,6 +574,32 @@
       "air_height_10": 17,
       "lift_once": 0,
       "hold_10": 0
+    },
+    "parameter_change_from_barilla": {
+      "actor_lstm": {
+        "parameters": 1999872,
+        "relative_l2": 0.32792495361695106
+      },
+      "actor_mlp": {
+        "parameters": 133907,
+        "relative_l2": 0.15845378069025962
+      },
+      "critic_lstm": {
+        "parameters": 2018304,
+        "relative_l2": 0.2920122962724332
+      },
+      "critic_mlp": {
+        "parameters": 131585,
+        "relative_l2": 0.2446714098391928
+      },
+      "forward": {
+        "parameters": 50312,
+        "relative_l2": 0.46067847085398567
+      },
+      "system_id": {
+        "parameters": 49538,
+        "relative_l2": 0.0
+      }
     }
   },
   {
@@ -1151,6 +1177,32 @@
       "air_height_10": 40,
       "lift_once": 1,
       "hold_10": 1
+    },
+    "parameter_change_from_barilla": {
+      "actor_lstm": {
+        "parameters": 1999872,
+        "relative_l2": 0.35552708298069513
+      },
+      "actor_mlp": {
+        "parameters": 133907,
+        "relative_l2": 0.16508539087811516
+      },
+      "critic_lstm": {
+        "parameters": 2018304,
+        "relative_l2": 0.4294783258932258
+      },
+      "critic_mlp": {
+        "parameters": 131585,
+        "relative_l2": 0.2966157614303887
+      },
+      "forward": {
+        "parameters": 50312,
+        "relative_l2": 0.4733287524349242
+      },
+      "system_id": {
+        "parameters": 49538,
+        "relative_l2": 0.0
+      }
     }
   },
   {
@@ -1728,6 +1780,32 @@
       "air_height_10": 49,
       "lift_once": 4,
       "hold_10": 4
+    },
+    "parameter_change_from_barilla": {
+      "actor_lstm": {
+        "parameters": 1999872,
+        "relative_l2": 0.38239890688064176
+      },
+      "actor_mlp": {
+        "parameters": 133907,
+        "relative_l2": 0.18187323163820368
+      },
+      "critic_lstm": {
+        "parameters": 2018304,
+        "relative_l2": 0.44098682603291994
+      },
+      "critic_mlp": {
+        "parameters": 131585,
+        "relative_l2": 0.30437172622496333
+      },
+      "forward": {
+        "parameters": 50312,
+        "relative_l2": 0.49852665090040565
+      },
+      "system_id": {
+        "parameters": 49538,
+        "relative_l2": 0.0
+      }
     }
   }
 ]
