@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "manifest_sha256": "6edf0f72f0c240a9055ade681a7f22cf0d2b642e3d7dac5570a2a5bf2cb6f9dd",
+  "counts": {
+    "barilla": 500,
+    "nutella": 500,
+    "milk": 500,
+    "cola": 500,
+    "havregryn": 500,
+    "oreo": 500
+  },
+  "files": 9000,
+  "criterion": "september_hold10",
+  "started_from": "b2f1c4064b7f1f5e5c8a6575bfabc3c20c925190505d947f990b685606854224"
+}

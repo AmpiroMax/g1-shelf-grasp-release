@@ -1,0 +1,95 @@
+{
+  "manifest_sha256": "6edf0f72f0c240a9055ade681a7f22cf0d2b642e3d7dac5570a2a5bf2cb6f9dd",
+  "shards": {
+    "barilla-crowded.tar": {
+      "sha256": "07a7f536c6d473fe7157ac8dd6e7e2a6b949b6f09d6a71a21f26f0bb7eb9b827",
+      "bytes": 771112960,
+      "episodes": 500
+    },
+    "barilla-loose.tar": {
+      "sha256": "a216455c61fa5f2c6cd4757d9f6977f037aedb8ba4ac19d0941c93123970b327",
+      "bytes": 761559040,
+      "episodes": 500
+    },
+    "barilla-single.tar": {
+      "sha256": "54036978630332348e8068e0663acb1c8c3fcadd6426de3cee7c63f252d61771",
+      "bytes": 626882560,
+      "episodes": 500
+    },
+    "cola-crowded.tar": {
+      "sha256": "9728ea36c0a75b8d58ca71fce9bb954aefe7e7867acde0b3a84043b8200648b4",
+      "bytes": 624547840,
+      "episodes": 500
+    },
+    "cola-loose.tar": {
+      "sha256": "d06f5ba09cdef91fb77351e78edee6f017e928b0c7a3ea4367ea1126f74fa0a8",
+      "bytes": 608532480,
+      "episodes": 500
+    },
+    "cola-single.tar": {
+      "sha256": "0874f82d176071852eff1d22b657de51287d2a2f90f8cb71a44b2efe1b8a28d5",
+      "bytes": 523724800,
+      "episodes": 500
+    },
+    "havregryn-crowded.tar": {
+      "sha256": "423dc1e05998584561b97f1a6399bef7fb40891e0ff7e0dd4d405de53cbe5f27",
+      "bytes": 788070400,
+      "episodes": 500
+    },
+    "havregryn-loose.tar": {
+      "sha256": "b44e18663a63466e96b2dbeec54ef3bcef831f5fc58f72ed49046dd66757aa93",
+      "bytes": 773775360,
+      "episodes": 500
+    },
+    "havregryn-single.tar": {
+      "sha256": "5ab16f974826ab8a095d32554c586df760e8241275c4cd86fc2c7fc2aff59a75",
+      "bytes": 687134720,
+      "episodes": 500
+    },
+    "milk-crowded.tar": {
+      "sha256": "4c646ccb5d0faf3502d696fe68172b3258effb9cef83e31ddcd06f7e0374cba8",
+      "bytes": 676270080,
+      "episodes": 500
+    },
+    "milk-loose.tar": {
+      "sha256": "0d10de667e0404e7420811e295e0ca027abdfd266b28e467a234a0fb2683c076",
+      "bytes": 648007680,
+      "episodes": 500
+    },
+    "milk-single.tar": {
+      "sha256": "052886b9aa7774529cc61b6577d6dc36ac55d1e2692bfa9e076bb89e7b6241ce",
+      "bytes": 562739200,
+      "episodes": 500
+    },
+    "nutella-crowded.tar": {
+      "sha256": "cd4cbdc965f575db7b0ff0d6d1a0addea0e898a3195ad135d354b0a2b30db1a0",
+      "bytes": 356935680,
+      "episodes": 500
+    },
+    "nutella-loose.tar": {
+      "sha256": "4e17ab5c7952c9260ca7aa388f9d3dc41461d03b45289fb556592733faade0b9",
+      "bytes": 338124800,
+      "episodes": 500
+    },
+    "nutella-single.tar": {
+      "sha256": "0661fb6bc8bc1a9834a8cf3993cc42c73ef09d9fcf29e0e83134499a0dae3fe1",
+      "bytes": 291174400,
+      "episodes": 500
+    },
+    "oreo-crowded.tar": {
+      "sha256": "d67965245543d5448cc3d3ef114bfb69e57be9b30e4780e0050999a7bd63aeaf",
+      "bytes": 872765440,
+      "episodes": 500
+    },
+    "oreo-loose.tar": {
+      "sha256": "2e44cf0483898e693af8ef8e7941376d40a89d3b566e83adf69c3a7faa318393",
+      "bytes": 882063360,
+      "episodes": 500
+    },
+    "oreo-single.tar": {
+      "sha256": "be49b827213a228aca5e0eef4541b1a2aec5f1005c685637bc3350d8f6c19688",
+      "bytes": 688291840,
+      "episodes": 500
+    }
+  }
+}
