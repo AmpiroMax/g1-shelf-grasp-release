@@ -843,7 +843,8 @@ def main():
             squat = SquatPrelude(env, *args.squat_pick, tuck=args.squat_tuck)
 
     if args.paired_eval:
-        assert args.episodes == N and args.keep == "none" and not args.legs and not args.place_script
+        paired_keep = ("none", "all") if os.environ.get("SHELF_POSE_METHOD") else ("none",)
+        assert args.episodes == N and args.keep in paired_keep and not args.legs and not args.place_script
         assert not args.label_port and not args.noise
         env.reset(seed=args.seed)
         play.verify_start(env)
