@@ -1,138 +1,132 @@
-# Передача шести PPO-экспертов
+ШЕСТЬ PPO-ЭКСПЕРТОВ: ПЕРЕДАЧА И ОЦЕНКА НА ДЕКАРТЕСЕ
 
-Состояние на 11 декабря 2026 года. Код — https://github.com/AmpiroMax/g1-shelf-grasp-release. Репозиторий приватный. Коллеге нужен доступ к нему и SSH-доступ к серверам либо копия весов.
+Все перечисленные далее файлы находятся на Декартесе. Для выполнения оценки доступ к Бору, GitHub или ноутбуку не нужен. Ассеты робота и Python-окружение уже установлены на Декартесе в каталогах, указанных ниже.
 
-Эксперты получают состояние симулятора, включая суставы, положение товара и контакты. Изображения для инференса этих PPO-политик не используются. Реализация сети, среды и оценки входит в репозиторий.
+1. ПОДКЛЮЧЕНИЕ
 
-## Выбранные веса
+С ноутбука с настроенным SSH-конфигом:
+ssh descartes22
 
-В каждой оценке 55 стартов, 11 положений робота × 5 повторов начальных углов руки. SR — подтверждённый хват, отсутствие опоры на полку, подъём от 2 см и удержание этих условий 10 последовательных тактов. Для молока, HavreGryn и Oreo высота учитывает поправку на наклон из их среды. Профили контактов предметно-зависимые. У Cola и Nutella три соседа; остальные четыре оцениваются на исходных полках с большим числом соседей. Показатели ниже относятся к этим зафиксированным условиям.
+Без локального SSH-псевдонима:
+ssh -p 2224 patratsky@193.124.112.124
 
-| Товар | Чекпоинт | Сервер | Удержание 10 | Соседей |
-|---|---:|---|---:|---:|
-| Coca-Cola | 2023 | Декартес | 34/55 | 3 |
-| Nutella | 2393 | Декартес | 49/55 | 3 |
-| Barilla | 750 | Декартес | 47/55 | 31 |
-| Молоко | 2000 | Декартес | 39/55 | 51 |
-| Oreo | 750 | Декартес | 40/55 | 26 |
-| HavreGryn | 1600 | Декартес | 48/55, повтор 49/55 | 41 |
+Нужен авторизованный SSH-ключ. Учётные данные в комплект не входят.
 
-Coca-Cola 2023 выбрана по 34 удержаниям, более поздняя 2523 дала 23. Молоко 2000 получено продолжением 1500 ещё на 500 обновлений с прежними настройками строгой фазы. До продолжения было 26/55, в повторе 29/55. Barilla 750 получена восстановлением от сохранённой архивной Barilla 400.
+2. ГДЕ ЧТО ЛЕЖИТ
 
-### Полные пути к файлам
+Основной каталог: /home/patratsky/expert_handoff_20261211
+Инструкция: /home/patratsky/expert_handoff_20261211/README.txt
+Настройки окружения: /home/patratsky/expert_handoff_20261211/env.sh
+Запуск оценки: /home/patratsky/expert_handoff_20261211/evaluate.sh
+Единый Python-вход: /home/patratsky/expert_handoff_20261211/code/ppo/evaluate_expert.py
+Код экспертов, среды и PPO: /home/patratsky/expert_handoff_20261211/code/ppo
+Описание воспроизведения обучения: /home/patratsky/expert_handoff_20261211/code/docs/reproduction.md
+Реестр весов, путей и SHA-256: /home/patratsky/expert_handoff_20261211/code/ppo/evaluation_profiles/weights.json
 
-**cola**, SSH `descartes22`
+Конфигурации выбранных замеров: /home/patratsky/expert_handoff_20261211/code/ppo/evaluation_profiles
+В подкаталогах cola, nutella, barilla, milk, oreo, havregryn:
+- scene.json — товар, полка и соседи;
+- pose.json — исходная поза робота;
+- experiment.json — параметры среды и политики для оценки.
+Сетка 11 положений и повторов реализована в программах оценки:
+- Coca-Cola и Nutella: code/ppo/runtime/evaluate_final_no_grad.py;
+- остальные четыре: code/ppo/native/evaluation/score_grid.py.
+Эти относительные пути отсчитываются от основного каталога.
 
-```text
-/home/patratsky/grasp_out/paired_experts_24h_20261208/logs/20261209_191031_C1_cola_cap_three_neighbors_plus1000/model_2023.pt
-```
+Рецепты обучения и исходники: code/ppo/native/recipes, code/ppo/recorded, code/ppo/runtime.
+Конфигурации оценки относятся к выбранным весам; не заменяйте их другими тренировочными сценами при воспроизведении результатов.
 
-**nutella**, SSH `descartes22`
+3. ШЕСТЬ ЧЕКПОИНТОВ
 
-```text
-/home/patratsky/expert_handoff_20261211/checkpoints/nutella/model_2393.pt
-```
+Coca-Cola: /home/patratsky/expert_handoff_20261211/checkpoints/cola/model_2023.pt
+Nutella: /home/patratsky/expert_handoff_20261211/checkpoints/nutella/model_2393.pt
+Barilla: /home/patratsky/expert_handoff_20261211/checkpoints/barilla/model_750.pt
+Молоко: /home/patratsky/expert_handoff_20261211/checkpoints/milk/model_2000.pt
+Oreo: /home/patratsky/expert_handoff_20261211/checkpoints/oreo/model_750.pt
+HavreGryn: /home/patratsky/expert_handoff_20261211/checkpoints/havregryn/model_1600.pt
 
-**barilla**, SSH `descartes22`
+Это выбранные PPO-политики по состоянию симулятора, не VLA. На вход идут численные наблюдения среды; изображения для инференса этих экспертов не требуются. Код политики и среды входит в комплект. Число в имени файла — индекс сохранения, не единый сопоставимый бюджет обучения разных объектов.
 
-```text
-/home/patratsky/grasp_out/milk_barilla1000_reproduction_20261210/run/barilla_fr3/runtime/logs/scene437/20261210_224908_C1_barilla_fr3/model_750.pt
-```
+4. АССЕТЫ И УСТАНОВЛЕННОЕ ОКРУЖЕНИЕ
 
-**milk**, SSH `descartes22`
+Ассеты товаров и полки: /home/patratsky/grasp_out/g1_shelf_release_assets/native_archive_20261210/assets
+Робот и интеграция Unitree: /home/patratsky/dexterious/unitree_sim_isaaclab
+Python: /home/patratsky/miniconda3/envs/robobench/bin/python
+Isaac Lab RL: /home/patratsky/miniconda3/envs/robobench/lib/python3.11/site-packages/isaaclab/source/isaaclab_rl
 
-```text
-/home/patratsky/grasp_out/milk_strict_continue1500_20261210/runtime/logs/scene437/20261210_233658_C1_milk_strict/model_2000.pt
-```
+Окружение: Linux, Python 3.11, Isaac Sim 5.1.0, Isaac Lab 2.3.2.post1, rsl-rl-lib 3.0.1, PyTorch 2.7.0+cu128, NumPy 1.26.0. env.sh задаёт эти пути и GPU 0 Декартеса. Датасет SFT для оценки не нужен.
 
-**oreo**, SSH `descartes22`
+5. КАК ЗАПУСТИТЬ
 
-```text
-/home/patratsky/expert_handoff_20261211/checkpoints/oreo/model_750.pt
-```
+После SSH-подключения:
+cd /home/patratsky/expert_handoff_20261211
 
-**havregryn**, SSH `descartes22`
+Проверить файлы и SHA-256 без Isaac и GPU:
+bash evaluate.sh cola --prepare-only
 
-```text
-/home/patratsky/expert_handoff_20261211/checkpoints/havregryn/model_1600.pt
-```
+Провести физическую оценку одного объекта:
+bash evaluate.sh cola
+bash evaluate.sh nutella
+bash evaluate.sh barilla
+bash evaluate.sh milk
+bash evaluate.sh oreo
+bash evaluate.sh havregryn
 
-Контрольные суммы, серверы и пути сохранены в [weights.json](../ppo/evaluation_profiles/weights.json). Рядом лежат сцены, позы и параметры оценки.
+Каждая команда запускает один полный замер. Для последовательной оценки всех шести:
+for product in cola nutella barilla milk oreo havregryn; do
+  bash evaluate.sh "$product" || break
+done
 
-## Подготовка
+Для запуска всех шести с сохранением работы после закрытия SSH:
+tmux new -s experts-eval
+cd /home/patratsky/expert_handoff_20261211
+for product in cola nutella barilla milk oreo havregryn; do
+  bash evaluate.sh "$product" || break
+done
 
-```sh
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/AmpiroMax/g1-shelf-grasp-release.git
-cd g1-shelf-grasp-release
-```
+Отсоединение от tmux: Ctrl+B, затем D. Возврат: tmux attach -t experts-eval.
 
-Скопируйте нужные веса. Следующая команда скачивает молоко. Для остальных замените сервер, путь и каталог назначения по таблице.
+По умолчанию результат получает новый каталог runs/ТОВАР-ДАТА-ВРЕМЯ-PID. Для своего каталога:
+bash evaluate.sh milk /home/patratsky/expert_handoff_20261211/runs/milk-check-01
 
-```sh
-mkdir -p checkpoints/milk
-rsync -at --partial descartes22:/home/patratsky/grasp_out/milk_strict_continue1500_20261210/runtime/logs/scene437/20261210_233658_C1_milk_strict/model_2000.pt checkpoints/milk/
-```
+Указанный каталог ещё не должен существовать. Проверка --prepare-only тоже создаёт каталог, поэтому не используйте его затем повторно для физической оценки.
 
-Для оценки требуются веса и ассеты. Загрузка 9 000 обучающих эпизодов для оценки не нужна.
+Прямой запуск без shell-обёртки:
+source /home/patratsky/expert_handoff_20261211/env.sh
+"$PPO_PYTHON" "$EXPERT_ROOT/code/ppo/evaluate_expert.py" --product milk --checkpoint "$EXPERT_ROOT/checkpoints/milk/model_2000.pt" --output "$EXPERT_ROOT/runs/milk-direct-01"
 
-Окружение — Linux, Python 3.11, Isaac Sim 5.1.0, Isaac Lab 2.3.2.post1, rsl-rl-lib 3.0.1, PyTorch 2.7.0+cu128, NumPy 1.26.0. Нужен также Unitree с USD робота, использован commit e30c25b1dffdf92ada1d6c8c1fe9a47bdde0fecc. [Подробности окружения и подготовки ассетов](reproduction.md#среда-ppo-и-исполнение-хватов).
+6. ЧТО СЧИТАЕТ ОЦЕНКА
 
-На другой машине отделённые ассеты готовятся из доступной копии RoboBenchMart.
+55 попыток на объект: 11 положений робота × 5 повторов. Положения: прямо; -30°, -15°, +15°, +30°; x -5 см, x +5 см, y -5 см, y +5 см; -20° со сдвигом (+4,+4) см; +20° со сдвигом (-4,-4) см.
 
-```sh
-python assets/prepare_robobench.py --source /path/to/RoboBenchMart --output assets/local/robobench
-export RBM_ROOT="$PWD/assets/local/robobench"
-export UNITREE_SIM_ROOT=/path/to/unitree_sim_isaaclab
-export PYTHONPATH="$UNITREE_SIM_ROOT:/path/to/isaaclab/source/isaaclab_rl"
-export CUDA_VISIBLE_DEVICES=0
-export OMNI_KIT_ACCEPT_EULA=YES OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-PPO_PYTHON=/path/to/isaac-environment/bin/python
-```
+Метрики: R — подвод; G — хват; L — подъём; SR — удержание. SR требует подтверждённого хвата, отсутствия опоры на полку, подъёма от 2 см и выполнения этих условий 10 последовательных тактов. Для молока, HavreGryn и Oreo высота учитывает поправку на наклон из их среды. Контактные условия задаются профилем объекта. Нарушения допуска соседей не являются дополнительным условием мягкого SR.
 
-Выберите исправную GPU вашей машины. На Боре разрешена только физическая GPU 1. Для уже установленных окружений используйте настройки ниже.
+У Coca-Cola и Nutella три соседа; у Barilla 31, молока 51, Oreo 26, HavreGryn 41. Это разные сохранённые сцены, а не сравнение всех экспертов на единой трёхсоседней полке.
 
-### Декартес
+Ранее полученные результаты выбранных весов, SR из 55:
+Coca-Cola 2023: 34/55.
+Nutella 2393: 49/55.
+Barilla 750: 47/55.
+Молоко 2000: 39/55.
+Oreo 750: 40/55.
+HavreGryn 1600: 48/55; независимый повтор 49/55.
 
-```sh
-export UNITREE_SIM_ROOT=/home/patratsky/dexterious/unitree_sim_isaaclab
-export PYTHONPATH="$UNITREE_SIM_ROOT:/home/patratsky/miniconda3/envs/robobench/lib/python3.11/site-packages/isaaclab/source/isaaclab_rl"
-export RBM_ROOT=/home/patratsky/grasp_out/g1_shelf_release_assets/native_archive_20261210/assets
-export CUDA_VISIBLE_DEVICES=0
-export OMNI_KIT_ACCEPT_EULA=YES OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-PPO_PYTHON=/home/patratsky/miniconda3/envs/robobench/bin/python
-```
+Новый физический прогон может немного отличаться. При сборке комплекта проверены контрольные суммы, пути к ассетам и подготовка запуска без GPU; полный новый физический замер не выполнялся.
 
-### Бор
+7. ГДЕ ИСКАТЬ РЕЗУЛЬТАТЫ
 
-```sh
-export UNITREE_SIM_ROOT=/home/patratsky/shelf_replay/unitree
-export PYTHONPATH="$UNITREE_SIM_ROOT:/home/patratsky/shelf_replay/env/lib/python3.11/site-packages/isaaclab/source/isaaclab_rl"
-export RBM_ROOT=/mnt/nfs/patratsky/experts_from_barilla_500_bohr_20261210/input/assets
-export CUDA_VISIBLE_DEVICES=GPU-924938f2-9823-a53e-6abe-7c07b5e6b14c
-export LD_LIBRARY_PATH=/mnt/nfs/patratsky/shelf_gpu_userspace_580.178.04
-export OMNI_KIT_ACCEPT_EULA=YES OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-PPO_PYTHON=/home/patratsky/shelf_replay/env/bin/python
-```
+Каталоги запусков: /home/patratsky/expert_handoff_20261211/runs
+В каждом завершённом физическом замере:
+- summary.json — trials и counts.R, counts.G, counts.L, counts.SR;
+- eval.log — журнал;
+- launch.json — фактическая команда и SHA-256;
+- scene.json, pose.json, experiment.json — использованные конфигурации.
 
-На Декартесе доступны все шесть выбранных чекпоинтов и необходимые USD всех шести сцен. Nutella, Oreo и HavreGryn скопированы с Бора с проверкой SHA-256; исходные файлы на Боре сохранены. Подготовка оценки перенесённых весов на Декартесе проверена флагом --prepare-only, без запуска физической симуляции.
+SR в процентах = 100 × counts.SR / trials.
+Для Coca-Cola/Nutella подробности по позам: pose01.json ... pose11.json.
+Для четырёх остальных: results.json, hold_trace.npz, summary_2cm.json.
+Появление summary.json означает, что программа завершила замер и проверила полноту 55 попыток. В каталогах --prepare-only его нет.
 
-## Оценка
+8. ЧТО ПЕРЕДАТЬ КОЛЛЕГЕ
 
-Все команды выполняются из корня репозитория с интерпретатором настроенного окружения. В примерах веса скачаны в checkpoints/. Вместо этого можно передать полный серверный путь из таблицы.
-
-```sh
-"$PPO_PYTHON" ppo/evaluate_expert.py --product cola --checkpoint checkpoints/cola/model_2023.pt --output runs/eval-cola
-"$PPO_PYTHON" ppo/evaluate_expert.py --product nutella --checkpoint checkpoints/nutella/model_2393.pt --output runs/eval-nutella
-"$PPO_PYTHON" ppo/evaluate_expert.py --product barilla --checkpoint checkpoints/barilla/model_750.pt --output runs/eval-barilla
-"$PPO_PYTHON" ppo/evaluate_expert.py --product milk --checkpoint checkpoints/milk/model_2000.pt --output runs/eval-milk
-"$PPO_PYTHON" ppo/evaluate_expert.py --product oreo --checkpoint checkpoints/oreo/model_750.pt --output runs/eval-oreo
-"$PPO_PYTHON" ppo/evaluate_expert.py --product havregryn --checkpoint checkpoints/havregryn/model_1600.pt --output runs/eval-havregryn
-```
-
-Каждый --output должен быть новым каталогом. Дополнительный флаг --prepare-only проверяет SHA-256 весов и наличие USD и записывает фактическую команду без загрузки Isaac. Он создаёт каталог, поэтому полноценную оценку после такой проверки запускайте с другим --output.
-
-Оценка сохраняет summary.json с числом попыток и счётчиками R, G, L, SR, журнал eval.log, копии сцены и позы, SHA-256 весов. SR в процентах равен 100 × counts.SR / trials. Максимум — 400 тактов на попытку. Coca-Cola и Nutella записывают результаты по позам в pose01.json…pose11.json и покадровые признаки в NPZ. Остальные четыре записывают results.json, hold_trace.npz и summary_2cm.json. Повторные физические прогоны могут давать немного различающиеся результаты.
-
-Подготовка всех шести запусков проверена на серверах без использования GPU, контрольные суммы файлов сверены. Общий входной скрипт вызывает существующие программы оценки. Новые физические прогоны через этот вход при подготовке инструкции не выполнялись.
-
-Для самостоятельного запуска коллеге нужны доступ к приватной репе, файлы весов, ассеты сцены и робота и указанное окружение.
+Для работы на Декартесе достаточно SSH-доступа и этой инструкции. Все файлы оценки, шесть весов, ассеты и установленное окружение уже на сервере. Исходные веса сохранены. Для переноса на другую машину дополнительно потребуются копии ассетов, интеграции Unitree и совместимое окружение Isaac; один каталог с чекпоинтами этого не заменяет.

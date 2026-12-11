@@ -1,7 +1,7 @@
 {
   "cola": {
     "host": "descartes22",
-    "checkpoint": "/home/patratsky/grasp_out/paired_experts_24h_20261208/logs/20261209_191031_C1_cola_cap_three_neighbors_plus1000/model_2023.pt",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/cola/model_2023.pt",
     "sha256": "9db8af5721bb7686e9b250a46d5a4899b9c0f2100b3b268ffb951dc3183779b3",
     "protocol": "three_neighbors",
     "neighbors": 3,
@@ -17,7 +17,7 @@
   },
   "barilla": {
     "host": "descartes22",
-    "checkpoint": "/home/patratsky/grasp_out/milk_barilla1000_reproduction_20261210/run/barilla_fr3/runtime/logs/scene437/20261210_224908_C1_barilla_fr3/model_750.pt",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/barilla/model_750.pt",
     "sha256": "58516ef1f236674625a4522a470be57117839b202f08ef61ca7f7c550537d4ad",
     "protocol": "native",
     "neighbors": 31,
@@ -25,7 +25,7 @@
   },
   "milk": {
     "host": "descartes22",
-    "checkpoint": "/home/patratsky/grasp_out/milk_strict_continue1500_20261210/runtime/logs/scene437/20261210_233658_C1_milk_strict/model_2000.pt",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/milk/model_2000.pt",
     "sha256": "a86b4f066413c7b067adfdaebd073fb37580844956fe97971254a1a70a8cb665",
     "protocol": "native",
     "neighbors": 51,
