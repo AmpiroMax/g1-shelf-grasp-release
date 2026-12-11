@@ -1,0 +1,535 @@
+{
+  "seed": 801,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_SWEET_OreoChocolatePieCookies_2_0_0",
+    "prefix": "food.SWEET.OreoChocolatePieCookies",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+    "pos": [
+      0.3798630049533613,
+      -0.23585010681461618,
+      0.981
+    ],
+    "yaw": -1.529025875420504,
+    "dims": [
+      0.06572294980287552,
+      0.10960135236382484,
+      0.18199999713640924
+    ],
+    "board": 2,
+    "col": 0,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_0_0",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.3657066069715317,
+        0.5874999497073599,
+        0.981
+      ],
+      "yaw": -3.7037241238616287,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_0_1",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.46982249599015546,
+        0.5785055932159,
+        0.981
+      ],
+      "yaw": -0.8958627965735504,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_0_2",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.5621695725692613,
+        0.580806253515426,
+        0.981
+      ],
+      "yaw": -1.3373364952313063,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_0_3",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.6626180518747695,
+        0.5852079248444328,
+        0.981
+      ],
+      "yaw": -1.7643762606897089,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_1_0",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.3648429504541526,
+        0.44541636622013453,
+        0.981
+      ],
+      "yaw": -0.1115300199220961,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_1_1",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.4659378411891001,
+        0.44980753375884147,
+        0.981
+      ],
+      "yaw": -4.509882742905836,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_1_2",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.558874288305077,
+        0.4545648332095789,
+        0.981
+      ],
+      "yaw": -1.579202205434325,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_1_3",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.6567779543925504,
+        0.45562181336846175,
+        0.981
+      ],
+      "yaw": 1.5349116009730928,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_2_0",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.37319443385280904,
+        0.3129124281665132,
+        0.981
+      ],
+      "yaw": 1.363744894020594,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 0
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_2_1",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.46519711590963475,
+        0.3149944794647697,
+        0.981
+      ],
+      "yaw": -1.528452786722697,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 1
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_2_2",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.5599122206144046,
+        0.3124615400101046,
+        0.981
+      ],
+      "yaw": 1.235022418255915,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 2
+    },
+    {
+      "entity": "food_YOGHURTS_AriddlNaturalYougurt_2_2_3",
+      "prefix": "food.YOGHURTS.AriddlNaturalYougurt",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/yogurt_aridll/yogurt_aridll.usd",
+      "pos": [
+        0.6682943256504353,
+        0.31978539894971725,
+        0.981
+      ],
+      "yaw": -1.2063498268524686,
+      "dims": [
+        0.07673407718539238,
+        0.07791782170534134,
+        0.0700000025686287
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 3
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_0_0",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.3828149196697528,
+        0.15965526885372608,
+        0.981
+      ],
+      "yaw": -3.515687995591974,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_0_1",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.5168434628735857,
+        0.1598723549255273,
+        0.981
+      ],
+      "yaw": -1.1117799476558514,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_0_2",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.6496257150549349,
+        0.15208515018015828,
+        0.981
+      ],
+      "yaw": 0.4327576123432406,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_1_0",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.3804848058258763,
+        0.002381726944627129,
+        0.981
+      ],
+      "yaw": -3.4963961615681987,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_1_1",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.5217485406336625,
+        4.016243406040725e-05,
+        0.981
+      ],
+      "yaw": -3.2337388688423965,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_QUICK_FOOD_Jin_RamenNoodles_2_1_2",
+      "prefix": "food.QUICK_FOOD.Jin-RamenNoodles",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/jin-ramen_cup_noodle_rotated/jin-ramen_cup_noodle_rotated.usd",
+      "pos": [
+        0.648536102037894,
+        0.0036454558752542733,
+        0.981
+      ],
+      "yaw": -4.526426499291519,
+      "dims": [
+        0.10222534090280533,
+        0.11221770197153091,
+        0.11499999425736618
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_0_1",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.5108442954444201,
+        -0.2373770613374787,
+        0.981
+      ],
+      "yaw": -1.5280747647355994,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_0_2",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.6482386269125315,
+        -0.240732914618297,
+        0.981
+      ],
+      "yaw": -1.5590433273304856,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_1_0",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.38040814383043725,
+        -0.35558014030512297,
+        0.981
+      ],
+      "yaw": -1.5767270768841775,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_1_1",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.5200764534866078,
+        -0.35479607434959354,
+        0.981
+      ],
+      "yaw": -1.6150799802509965,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_1_2",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.6437848846379558,
+        -0.35708758244597943,
+        0.981
+      ],
+      "yaw": -1.6017099907832784,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_2_0",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.38505961534311056,
+        -0.4795288064415393,
+        0.981
+      ],
+      "yaw": -1.6146299501691304,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_2_1",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.5177879658435918,
+        -0.48142727843664906,
+        0.981
+      ],
+      "yaw": -1.5661382350765922,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_OreoChocolatePieCookies_2_2_2",
+      "prefix": "food.SWEET.OreoChocolatePieCookies",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/box_oreo_rotated/box_oreo_rotated.usd",
+      "pos": [
+        0.6454719523477398,
+        -0.47603271902997724,
+        0.981
+      ],
+      "yaw": -1.552492752112426,
+      "dims": [
+        0.06572294980287552,
+        0.10960135236382484,
+        0.18199999713640924
+      ],
+      "board": 2,
+      "col": 2,
+      "depth": 2
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 1.5,
+    "shelf_friction": 1.5
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

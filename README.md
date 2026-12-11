@@ -69,6 +69,8 @@ python dataset/extract_release.py --product oreo --layout crowded
 
 ## Код
 
+[Веса шести экспертов и команды оценки для передачи коллеге](docs/expert-handoff.md).
+
 - Скрипты PPO для [Coca-Cola](ppo/train_cola.py), [Nutella](ppo/train_nutella.py), [Barilla](ppo/train_barilla.py), [молока](ppo/train_milk.py), [Oreo](ppo/train_oreo.py) и [HavreGryn](ppo/train_havregryn.py).
 - Скрипты SFT на релизном корпусе для [GR00T](sft/train_groot.py), [Octo](sft/train_octo.py) и [SmolVLA](sft/train_smolvla.py).
 - [Исполнение предсказаний позы](grasp/evaluate_proposals.py) для DexGraspNet 2.0, GraspTTA и ISAGrasp.

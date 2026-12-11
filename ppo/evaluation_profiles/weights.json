@@ -1,0 +1,50 @@
+{
+  "cola": {
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/grasp_out/paired_experts_24h_20261208/logs/20261209_191031_C1_cola_cap_three_neighbors_plus1000/model_2023.pt",
+    "sha256": "9db8af5721bb7686e9b250a46d5a4899b9c0f2100b3b268ffb951dc3183779b3",
+    "protocol": "three_neighbors",
+    "neighbors": 3,
+    "source_experiment_sha256": "2fa1761ec99c5f91c70270474274a029be7128249b567dcaf7f39090ba5af422"
+  },
+  "nutella": {
+    "host": "borh22",
+    "checkpoint": "/mnt/nfs/patratsky/nutella_from_cola_20261209/three_neighbors/continue_500_extra_poses_20261210/runtime/logs/20261210_000859_C1_nutella_extra_poses_plus500/model_2393.pt",
+    "sha256": "4b88251455faa3c2f7b84750e4fd7e0a62c8fd933b8eb14199a12e3e9ee8d861",
+    "protocol": "three_neighbors",
+    "neighbors": 3,
+    "source_experiment_sha256": "35f8a3b1325d2de5cb344b90cb778c6d3f5e99ff241bad31277942c59bddb0fc"
+  },
+  "barilla": {
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/grasp_out/milk_barilla1000_reproduction_20261210/run/barilla_fr3/runtime/logs/scene437/20261210_224908_C1_barilla_fr3/model_750.pt",
+    "sha256": "58516ef1f236674625a4522a470be57117839b202f08ef61ca7f7c550537d4ad",
+    "protocol": "native",
+    "neighbors": 31,
+    "source_experiment_sha256": "a863f7426615fe60fcfe4a069796bd121f341e1cc1bc0549f0243e6d6c9e0603"
+  },
+  "milk": {
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/grasp_out/milk_strict_continue1500_20261210/runtime/logs/scene437/20261210_233658_C1_milk_strict/model_2000.pt",
+    "sha256": "a86b4f066413c7b067adfdaebd073fb37580844956fe97971254a1a70a8cb665",
+    "protocol": "native",
+    "neighbors": 51,
+    "source_experiment_sha256": "7c8bb1d5c7e63369bf851697bb6157dfec61b4280debebeb3deb1a052a41b862"
+  },
+  "oreo": {
+    "host": "borh22",
+    "checkpoint": "/mnt/nfs/patratsky/experts_from_barilla_500_bohr_20261210/oreo_from_600/oreo_soft/runtime/logs/scene437/20261210_170223_C1_oreo_soft/model_750.pt",
+    "sha256": "dfaeb2c6e315782ce516af0745764f39d4f0db47fd9cd177d19339d5968880ad",
+    "protocol": "native",
+    "neighbors": 26,
+    "source_experiment_sha256": "fb8d287a2a687ef7c77f3b0bb211a3275bedd2bf5893f6b8cdb7ba658e8269f0"
+  },
+  "havregryn": {
+    "host": "borh22",
+    "checkpoint": "/mnt/nfs/patratsky/milk_havre_reward_audit_20261210/fixed_havregryn_96/havregryn_strict/runtime/logs/scene437/20261210_204337_C1_havregryn_strict/model_1600.pt",
+    "sha256": "46951cd68ba18ca09a87f59872a1f4c103f55b8ac4934e0e65549246d7a2189f",
+    "protocol": "native",
+    "neighbors": 41,
+    "source_experiment_sha256": "766845dd5ab517973ac0e2e6ed2b8369dcc43232adbcd884af31a0457824c122"
+  }
+}

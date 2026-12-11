@@ -1,0 +1,98 @@
+{
+  "seed": 601,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_drinks_cocaColaCan_2_1_0",
+    "prefix": "food.drinks.cocaColaCan",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/cocaColaCan/cocaColaCan.usd",
+    "pos": [
+      0.367908291923973,
+      0.4620059847067871,
+      0.981
+    ],
+    "yaw": 1.2679632507361713,
+    "dims": [
+      0.0722762867808342,
+      0.0722762867808342,
+      0.150000006075836
+    ],
+    "board": 2,
+    "col": 1,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_drinks_cocaColaCan_2_1_0_left",
+      "prefix": "food.drinks.cocaColaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/cocaColaCan/cocaColaCan.usd",
+      "pos": [
+        0.367908291923973,
+        0.5645480057387515,
+        0.981
+      ],
+      "yaw": 1.2679632507361713,
+      "dims": [
+        0.0722762867808342,
+        0.0722762867808342,
+        0.150000006075836
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_drinks_cocaColaCan_2_1_0_right",
+      "prefix": "food.drinks.cocaColaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/cocaColaCan/cocaColaCan.usd",
+      "pos": [
+        0.367908291923973,
+        0.35946396367482275,
+        0.981
+      ],
+      "yaw": 1.2679632507361713,
+      "dims": [
+        0.0722762867808342,
+        0.0722762867808342,
+        0.150000006075836
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_drinks_cocaColaCan_2_1_0_back",
+      "prefix": "food.drinks.cocaColaCan",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/cocaColaCan/cocaColaCan.usd",
+      "pos": [
+        0.47045031295593737,
+        0.4620059847067871,
+        0.981
+      ],
+      "yaw": 1.2679632507361713,
+      "dims": [
+        0.0722762867808342,
+        0.0722762867808342,
+        0.150000006075836
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 3.0,
+    "shelf_friction": 3.0
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}

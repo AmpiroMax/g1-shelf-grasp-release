@@ -1,0 +1,630 @@
+{
+  "seed": 802,
+  "board": 2,
+  "board_top_z": 0.978,
+  "shelf": {
+    "pos": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "yaw": -1.5707963267948966,
+    "asset_key": "fixtures.shelf_metal"
+  },
+  "target": {
+    "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_0",
+    "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+    "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+    "pos": [
+      0.3950356364363506,
+      0.4496254295955778,
+      0.981
+    ],
+    "yaw": -1.5605645405174668,
+    "dims": [
+      0.07573424279689789,
+      0.12075914815068245,
+      0.18000001058472348
+    ],
+    "board": 2,
+    "col": 1,
+    "depth": 0
+  },
+  "neighbors": [
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_0_0",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.38907505722711794,
+        0.5832718355877059,
+        0.981
+      ],
+      "yaw": -1.573976332083617,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_0_1",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.5289921881539654,
+        0.5800407484231361,
+        0.981
+      ],
+      "yaw": -1.5421151208838912,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_0_2",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.6701552094499053,
+        0.5872936795453993,
+        0.981
+      ],
+      "yaw": -1.5764633768045828,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_1",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.5261963948372897,
+        0.45302504593590637,
+        0.981
+      ],
+      "yaw": -1.5298804443937912,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_RICE_SPAGHETTI_BarillaFarfallePasta_2_1_2",
+      "prefix": "food.RICE_SPAGHETTI.BarillaFarfallePasta",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/day_205_dinner_rotated/day_205_dinner_rotated.usd",
+      "pos": [
+        0.6669312192760697,
+        0.4537316613413364,
+        0.981
+      ],
+      "yaw": -1.5539620585636877,
+      "dims": [
+        0.07573424279689789,
+        0.12075914815068245,
+        0.18000001058472348
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_0",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.3686811852439329,
+        0.32213379368193706,
+        0.981
+      ],
+      "yaw": -1.6585736621088336,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_1",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.4486034625404651,
+        0.33157161076491926,
+        0.981
+      ],
+      "yaw": -1.5534731831009811,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_2",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.5340544871398316,
+        0.3270717549498886,
+        0.981
+      ],
+      "yaw": -1.6916944346792648,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_3",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.6171568534458948,
+        0.3304528532159531,
+        0.981
+      ],
+      "yaw": -1.4602312731932128,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_0_4",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.7042653244149912,
+        0.3253140203782871,
+        0.981
+      ],
+      "yaw": -1.5659003624488497,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 4
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_0",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.36756306583431053,
+        0.17749743908252535,
+        0.981
+      ],
+      "yaw": -1.5857787538885844,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_1",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.4438996523868922,
+        0.18296538749617233,
+        0.981
+      ],
+      "yaw": -1.4852895953756793,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_2",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.5314158092284167,
+        0.1844334217846437,
+        0.981
+      ],
+      "yaw": -1.4350620922920185,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_3",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.6228011466905085,
+        0.18112982881966108,
+        0.981
+      ],
+      "yaw": -1.674876350365335,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_SWEET_Nutella_2_1_4",
+      "prefix": "food.SWEET.Nutella",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nutella_rotated/nutella_rotated.usd",
+      "pos": [
+        0.7106154704828671,
+        0.17758703029811101,
+        0.981
+      ],
+      "yaw": -1.5847279385575521,
+      "dims": [
+        0.09218369424343109,
+        0.06559230759739876,
+        0.1030000001192094
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_0_0",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.36405310868965235,
+        0.09524284524096618,
+        0.981
+      ],
+      "yaw": -2.64934327371732,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_0_1",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.44371304443452503,
+        0.09089911681342193,
+        0.981
+      ],
+      "yaw": -1.1160285560254328,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_0_2",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.5186385128467884,
+        0.09763822732772755,
+        0.981
+      ],
+      "yaw": -2.527970500504886,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_0_3",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.5973123879113765,
+        0.09041930103070737,
+        0.981
+      ],
+      "yaw": -2.0209288018688696,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_0_4",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.6805075435319873,
+        0.09100938704606862,
+        0.981
+      ],
+      "yaw": 0.2880165844371225,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 4
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_1_0",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.362891745888098,
+        -0.017140816930979814,
+        0.981
+      ],
+      "yaw": 0.774392113749685,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 0
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_1_1",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.44666556199281393,
+        -0.026205480551671184,
+        0.981
+      ],
+      "yaw": 0.9224343990094788,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 1
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_1_2",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.5166454658658914,
+        -0.01631672475176121,
+        0.981
+      ],
+      "yaw": -0.0069433240463085966,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 2
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_1_3",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.6060919636836395,
+        -0.019843632493181267,
+        0.981
+      ],
+      "yaw": -4.2858869256607175,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 3
+    },
+    {
+      "entity": "food_DRINKS_SODA_Pepsi0_33L_2_1_4",
+      "prefix": "food.DRINKS_SODA.Pepsi0.33L",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pepsi_can_rotated/pepsi_can_rotated.usd",
+      "pos": [
+        0.6874853239168666,
+        -0.027159153496294795,
+        0.981
+      ],
+      "yaw": 1.166379879523924,
+      "dims": [
+        0.06048507243394852,
+        0.06048507243394852,
+        0.11500000107110697
+      ],
+      "board": 2,
+      "col": 1,
+      "depth": 4
+    },
+    {
+      "entity": "food_STRONG_ALCO_PirateRumBottle_2_0_0",
+      "prefix": "food.STRONG_ALCO.PirateRumBottle",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pirate_rum_bottle_rotated/pirate_rum_bottle_rotated.usd",
+      "pos": [
+        0.3968606022204496,
+        -0.1854026139558112,
+        0.981
+      ],
+      "yaw": 1.0372617611512869,
+      "dims": [
+        0.11776037514209747,
+        0.12573350965976715,
+        0.20000000413371355
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_STRONG_ALCO_PirateRumBottle_2_0_1",
+      "prefix": "food.STRONG_ALCO.PirateRumBottle",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pirate_rum_bottle_rotated/pirate_rum_bottle_rotated.usd",
+      "pos": [
+        0.5328184774791023,
+        -0.18356398139403535,
+        0.981
+      ],
+      "yaw": -2.005138516898764,
+      "dims": [
+        0.11776037514209747,
+        0.12573350965976715,
+        0.20000000413371355
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_STRONG_ALCO_PirateRumBottle_2_0_2",
+      "prefix": "food.STRONG_ALCO.PirateRumBottle",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/pirate_rum_bottle_rotated/pirate_rum_bottle_rotated.usd",
+      "pos": [
+        0.6826133807032648,
+        -0.17903738913654865,
+        0.981
+      ],
+      "yaw": -3.119415478210497,
+      "dims": [
+        0.11776037514209747,
+        0.12573350965976715,
+        0.20000000413371355
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    },
+    {
+      "entity": "food_QUICK_FOOD_NissinCupNoodlesChicken_2_0_0",
+      "prefix": "food.QUICK_FOOD.NissinCupNoodlesChicken",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nissin_cup_noodles_-_chicken_flavour_rotated/nissin_cup_noodles_-_chicken_flavour_rotated.usd",
+      "pos": [
+        0.38143076080538657,
+        -0.41632980509823464,
+        0.981
+      ],
+      "yaw": -1.402248482987023,
+      "dims": [
+        0.10057070851325989,
+        0.10214127600193024,
+        0.11400000008940697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 0
+    },
+    {
+      "entity": "food_QUICK_FOOD_NissinCupNoodlesChicken_2_0_1",
+      "prefix": "food.QUICK_FOOD.NissinCupNoodlesChicken",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nissin_cup_noodles_-_chicken_flavour_rotated/nissin_cup_noodles_-_chicken_flavour_rotated.usd",
+      "pos": [
+        0.5046525314592053,
+        -0.41771954357420316,
+        0.981
+      ],
+      "yaw": -1.7398748767982521,
+      "dims": [
+        0.10057070851325989,
+        0.10214127600193024,
+        0.11400000008940697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 1
+    },
+    {
+      "entity": "food_QUICK_FOOD_NissinCupNoodlesChicken_2_0_2",
+      "prefix": "food.QUICK_FOOD.NissinCupNoodlesChicken",
+      "usd": "${RBM_ROOT}/assets_usd/preprocessed/nissin_cup_noodles_-_chicken_flavour_rotated/nissin_cup_noodles_-_chicken_flavour_rotated.usd",
+      "pos": [
+        0.6260914607239344,
+        -0.4202361208931631,
+        0.981
+      ],
+      "yaw": 0.3874832382327389,
+      "dims": [
+        0.10057070851325989,
+        0.10214127600193024,
+        0.11400000008940697
+      ],
+      "board": 2,
+      "col": 0,
+      "depth": 2
+    }
+  ],
+  "physics": {
+    "target_mass": 0.2,
+    "target_friction": 1.5,
+    "shelf_friction": 1.5
+  },
+  "frame": "robot-at-origin, shelf at +x 0.55, same as grasp_env"
+}
