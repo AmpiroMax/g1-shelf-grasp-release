@@ -8,8 +8,8 @@
     "source_experiment_sha256": "2fa1761ec99c5f91c70270474274a029be7128249b567dcaf7f39090ba5af422"
   },
   "nutella": {
-    "host": "borh22",
-    "checkpoint": "/mnt/nfs/patratsky/nutella_from_cola_20261209/three_neighbors/continue_500_extra_poses_20261210/runtime/logs/20261210_000859_C1_nutella_extra_poses_plus500/model_2393.pt",
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/nutella/model_2393.pt",
     "sha256": "4b88251455faa3c2f7b84750e4fd7e0a62c8fd933b8eb14199a12e3e9ee8d861",
     "protocol": "three_neighbors",
     "neighbors": 3,
@@ -32,16 +32,16 @@
     "source_experiment_sha256": "7c8bb1d5c7e63369bf851697bb6157dfec61b4280debebeb3deb1a052a41b862"
   },
   "oreo": {
-    "host": "borh22",
-    "checkpoint": "/mnt/nfs/patratsky/experts_from_barilla_500_bohr_20261210/oreo_from_600/oreo_soft/runtime/logs/scene437/20261210_170223_C1_oreo_soft/model_750.pt",
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/oreo/model_750.pt",
     "sha256": "dfaeb2c6e315782ce516af0745764f39d4f0db47fd9cd177d19339d5968880ad",
     "protocol": "native",
     "neighbors": 26,
     "source_experiment_sha256": "fb8d287a2a687ef7c77f3b0bb211a3275bedd2bf5893f6b8cdb7ba658e8269f0"
   },
   "havregryn": {
-    "host": "borh22",
-    "checkpoint": "/mnt/nfs/patratsky/milk_havre_reward_audit_20261210/fixed_havregryn_96/havregryn_strict/runtime/logs/scene437/20261210_204337_C1_havregryn_strict/model_1600.pt",
+    "host": "descartes22",
+    "checkpoint": "/home/patratsky/expert_handoff_20261211/checkpoints/havregryn/model_1600.pt",
     "sha256": "46951cd68ba18ca09a87f59872a1f4c103f55b8ac4934e0e65549246d7a2189f",
     "protocol": "native",
     "neighbors": 41,

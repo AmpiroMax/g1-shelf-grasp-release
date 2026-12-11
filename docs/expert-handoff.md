@@ -11,11 +11,11 @@
 | Товар | Чекпоинт | Сервер | Удержание 10 | Соседей |
 |---|---:|---|---:|---:|
 | Coca-Cola | 2023 | Декартес | 34/55 | 3 |
-| Nutella | 2393 | Бор | 49/55 | 3 |
+| Nutella | 2393 | Декартес | 49/55 | 3 |
 | Barilla | 750 | Декартес | 47/55 | 31 |
 | Молоко | 2000 | Декартес | 39/55 | 51 |
-| Oreo | 750 | Бор | 40/55 | 26 |
-| HavreGryn | 1600 | Бор | 48/55, повтор 49/55 | 41 |
+| Oreo | 750 | Декартес | 40/55 | 26 |
+| HavreGryn | 1600 | Декартес | 48/55, повтор 49/55 | 41 |
 
 Coca-Cola 2023 выбрана по 34 удержаниям, более поздняя 2523 дала 23. Молоко 2000 получено продолжением 1500 ещё на 500 обновлений с прежними настройками строгой фазы. До продолжения было 26/55, в повторе 29/55. Barilla 750 получена восстановлением от сохранённой архивной Barilla 400.
 
@@ -27,10 +27,10 @@ Coca-Cola 2023 выбрана по 34 удержаниям, более позд�
 /home/patratsky/grasp_out/paired_experts_24h_20261208/logs/20261209_191031_C1_cola_cap_three_neighbors_plus1000/model_2023.pt
 ```
 
-**nutella**, SSH `borh22`
+**nutella**, SSH `descartes22`
 
 ```text
-/mnt/nfs/patratsky/nutella_from_cola_20261209/three_neighbors/continue_500_extra_poses_20261210/runtime/logs/20261210_000859_C1_nutella_extra_poses_plus500/model_2393.pt
+/home/patratsky/expert_handoff_20261211/checkpoints/nutella/model_2393.pt
 ```
 
 **barilla**, SSH `descartes22`
@@ -45,16 +45,16 @@ Coca-Cola 2023 выбрана по 34 удержаниям, более позд�
 /home/patratsky/grasp_out/milk_strict_continue1500_20261210/runtime/logs/scene437/20261210_233658_C1_milk_strict/model_2000.pt
 ```
 
-**oreo**, SSH `borh22`
+**oreo**, SSH `descartes22`
 
 ```text
-/mnt/nfs/patratsky/experts_from_barilla_500_bohr_20261210/oreo_from_600/oreo_soft/runtime/logs/scene437/20261210_170223_C1_oreo_soft/model_750.pt
+/home/patratsky/expert_handoff_20261211/checkpoints/oreo/model_750.pt
 ```
 
-**havregryn**, SSH `borh22`
+**havregryn**, SSH `descartes22`
 
 ```text
-/mnt/nfs/patratsky/milk_havre_reward_audit_20261210/fixed_havregryn_96/havregryn_strict/runtime/logs/scene437/20261210_204337_C1_havregryn_strict/model_1600.pt
+/home/patratsky/expert_handoff_20261211/checkpoints/havregryn/model_1600.pt
 ```
 
 Контрольные суммы, серверы и пути сохранены в [weights.json](../ppo/evaluation_profiles/weights.json). Рядом лежат сцены, позы и параметры оценки.
@@ -114,7 +114,7 @@ export OMNI_KIT_ACCEPT_EULA=YES OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 PPO_PYTHON=/home/patratsky/shelf_replay/env/bin/python
 ```
 
-В каталогах ассетов каждого сервера подтверждено наличие файлов для размещённых на нём трёх экспертов. Для переноса остальных экспертов на этот сервер подготовьте полный каталог через prepare_robobench.py.
+На Декартесе доступны все шесть выбранных чекпоинтов и необходимые USD всех шести сцен. Nutella, Oreo и HavreGryn скопированы с Бора с проверкой SHA-256; исходные файлы на Боре сохранены. Подготовка оценки перенесённых весов на Декартесе проверена флагом --prepare-only, без запуска физической симуляции.
 
 ## Оценка
 
